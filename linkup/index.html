@@ -158,8 +158,8 @@ function push(){render();if(NET.host&&!NET.solo&&!NET.local)send({k:"st",G,LOB,n
 function act(a){if(NET.host||NET.solo||NET.local)return hostAct(a,meIdx());send({k:"act",id:ME.id,a})}
 function hostAct(a,pi){if(a.t==="place")doPlace(pi,a.s);if(a.t==="call")doCall(pi);if(a.t==="prove")doProve(pi,a.p)}
 function onMsg(p){if(!p||typeof p!=="object")return;
-  if(!NET.host){if(p.k==="st"){NET.last=Date.now();NET.off=Date.now()-p.now;const was=G&&G.phase;G=p.G;LOB=p.LOB;if(G&&was!==G.phase){UI.placed=[];UI.paint=null;if(G.phase==="prove")G.path=G.path||{}}render()}return}
-  if(p.k==="hello"){if(!LOB.players.some(x=>x.id===p.id)&&LOB.players.length<2&&!G){LOB.players.push({id:p.id,nick:cleanNick(p.nick)||"손님"});sfx(660,.1)}push();return}
+  if(!NET.host){if(p.k==="st"){NET.last=Date.now();NET.off=Date.now()-p.now;const j=JSON.stringify([p.G,p.LOB]);if(j===NET.lastJ)return;NET.lastJ=j;const was=G&&G.phase;G=p.G;LOB=p.LOB;if(G&&was!==G.phase){UI.placed=[];UI.paint=null;if(G.phase==="prove")G.path=G.path||{}}render()}return}
+  if(p.k==="hello"){if(!LOB.players.some(x=>x.id===p.id)&&LOB.players.length<2&&!G){LOB.players.push({id:p.id,nick:cleanNick(p.nick)||"손님"});sfx(660,.1);if(LOB.pub)LOB.autoAt=Date.now()+3000}push();return}
   if(p.k==="act"&&G){const pi=G.players.findIndex(x=>x.id===p.id);if(pi>=0)hostAct(p.a,pi)}
   if(p.k==="bye"){if(!G)LOB.players=LOB.players.filter(x=>x.id!==p.id);else{const pi=G.players.findIndex(x=>x.id===p.id);if(pi>=0&&G.phase!=="end")finish(1-pi,"상대가 나갔어요")}push()}}
 setInterval(()=>{if(NET.host&&!NET.solo&&!NET.local&&NET.ch)send({k:"st",G,LOB,now:Date.now()});if(!NET.host&&NET.ch&&!G&&(!LOB||!LOB.players.some(p=>p.id===ME.id)))send({k:"hello",id:ME.id,nick:ME.nick});
