@@ -9,7 +9,7 @@
 <meta property="og:title" content="두뇌 서바이벌 — 틈새 오락실">
 <meta property="og:description" content="최대 6명 · 셈 탑 · 눈치 경매 · 다수결 함정 · 금고 거래 · 꼴찌는 탈락">
 <meta property="og:image" content="https://breakpocket.com/brain/cover.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:type" content="website"><meta property="og:url" content="https://breakpocket.com/brain/"><meta name="twitter:card" content="summary_large_image">
-<meta name="theme-color" content="#0E0C1A">
+<meta name="theme-color" content="#F5F3EE">
 <link rel="icon" href="/icon-192.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -133,6 +133,57 @@ input.in:focus{outline:2px solid var(--grape);outline-offset:0}
 .mtx{width:100%;border-collapse:collapse;font-size:13px;margin-top:8px;color:var(--mute)}
 .mtx td{border:1px solid var(--line);padding:6px;text-align:center}
 @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+
+/* v453 밝고 또렷한 판 — 종이 바탕 · 먹색 글자 · 보라 한 가지 강조 */
+:root{--bg:#F5F3EE;--bg2:#FFFFFF;--card:#FFFFFF;--line:rgba(25,27,34,.1);--ink:#191B22;--mute:#6B7080;--gold:#B7791F;--coral:#E2483A;--mint:#12936F;--blue:#2F6FE0;--grape:#5B3FD9}
+html,body{background:var(--bg);color:var(--ink)}
+body{background:radial-gradient(90% 40% at 50% -8%,#E9E2FF 0%,rgba(233,226,255,0) 70%),var(--bg)}
+.top .ttl{color:var(--ink)}
+.hero h1{background:none;-webkit-text-fill-color:currentColor;color:var(--ink);letter-spacing:-.01em}
+.hero p{color:var(--mute)}
+.kick{background:var(--ink);color:#fff}
+.pp,.gm,.ls,.panel,.chat,.emos button{box-shadow:0 1px 0 rgba(25,27,34,.04),0 8px 24px rgba(25,27,34,.06)}
+.panel{border-radius:24px;padding:20px;border-color:transparent}
+.gm small,.note,.sub,.intro .tip{color:var(--mute)}
+.intro p{color:#3A3D4A}
+.intro .no{color:var(--grape)}
+input.in{background:#fff;border-color:rgba(25,27,34,.16);color:var(--ink)}
+.btn{background:#fff;color:var(--ink);box-shadow:0 1px 0 rgba(25,27,34,.05)}
+.btn.pri{background:var(--ink);color:#fff;box-shadow:0 8px 22px rgba(25,27,34,.22)}
+.btn.pri.big2{background:linear-gradient(180deg,#6F53F0,#5B3FD9);box-shadow:0 10px 26px rgba(91,63,217,.32)}
+.btn.gold{background:#fff;color:var(--ink);border:1.5px solid var(--ink)}
+.btn.red{color:#fff}
+.code{color:var(--ink)}
+.seat .nm{color:var(--ink)}.seat .ch{color:var(--gold)}
+.seat.me .av{border-color:var(--ink)}
+.av{color:#191B22}
+.timer{background:rgba(25,27,34,.08);height:6px}
+.timer i{background:linear-gradient(90deg,#12936F,#F2B630,#E2483A)}
+.ph{color:var(--ink)}
+.target small{color:var(--mute)}
+.target b{color:var(--ink);font-size:68px;background:linear-gradient(transparent 68%,#FFE08A 68%);padding:0 10px;border-radius:4px}
+.tile{background:#fff;border:1.5px solid var(--ink);box-shadow:0 3px 0 var(--ink);color:var(--ink)}
+.tile:disabled{box-shadow:none;border-color:rgba(25,27,34,.25)}
+.op{background:#F1EEF9;border-color:transparent;color:var(--grape)}
+.expr{background:#F7F6F2;border-color:rgba(25,27,34,.12);color:var(--ink)}
+.expr em{color:var(--mint)}.expr em.bad{color:var(--coral)}
+.choice{background:#fff;color:var(--ink)}.choice.on{border-color:var(--grape);background:#F1EEFF}
+.bid{background:#fff;color:var(--ink)}.bid.on{border-color:var(--grape);background:#F1EEFF;color:var(--grape)}
+.prize span{background:#fff;color:var(--mute)}.prize span.now{background:var(--ink);color:#fff;border-color:var(--ink)}
+.rr{background:#F7F6F2}.rr.win{background:#FFF6D6;outline:1px solid #F2D37A}
+.rr .v{color:var(--mute)}.rr .g{color:var(--grape)}
+.vbtn{background:#fff;color:var(--ink)}.vbtn.on{border-color:var(--grape);background:#F1EEFF}
+.vs b{color:var(--mute)}
+.mtx td{border-color:rgba(25,27,34,.12);color:var(--mute)}
+.ttv{color:var(--ink)}.ttr{accent-color:#5B3FD9}
+.chat{background:#fff}.chat form input{background:#F7F6F2;color:var(--ink)}.chat form button{background:var(--ink);color:#fff}
+.chat .q button{color:var(--ink)}
+.ls.empty{background:transparent;box-shadow:none}
+.won{color:var(--mute)}
+.warn{color:var(--coral)!important}
+.seat .ch em{color:var(--mint)}
+.foot,.foot a,.top a{color:var(--mute)}
+.elim .big,.big{color:var(--ink)}
 </style>
 </head>
 <body>
@@ -354,7 +405,7 @@ function toTokens(s,nums){ // "(3+(5×2))" → 토큰(카드 번호 맞추기)
 
 /* ---------------- 화면 ---------------- */
 let UI={tok:[],bid:null,pick:null,vc:null,chat:[],screen:"home"};
-function seatsHTML(){const al=G.players.filter(p=>p.alive).sort((a,b)=>b.chips-a.chips),elimNext=ELIM_AFTER.includes(G.ri)&&al.length>=4&&G.phase!=="elim",low=elimNext&&al.length?al[al.length-1].chips:null,top=al.length&&al[0].chips>0?al[0].id:null;return`<div class="seats">${G.players.map(p=>{const d=G.d||{},done=G.phase==="play"&&p.alive&&(d.sub&&d.sub[p.id]!=null),dg=p.alive&&low!=null&&p.chips===low&&G.ri>=0,gain=(G.phase==="reveal"||G.phase==="mid")&&p.last>0;return`<div class="seat ${p.id===ME.id?"me":""} ${p.alive?"":"out"} ${dg?"dg":""}" data-seat="${p.id}"><div class="av" style="background:${p.col}">${esc(trS(p.nick).slice(0,1))}${done?'<span class="ok">✓</span>':""}${p.id===top?'<span class="crown">👑</span>':""}</div><span class="nm">${esc(p.nick)}</span><span class="ch">${p.chips}칩${gain?` <em>+${p.last}</em>`:""}</span>${dg?'<span class="dgt">위기</span>':""}</div>`}).join("")}</div>`}
+function seatsHTML(){const al=G.players.filter(p=>p.alive).sort((a,b)=>b.chips-a.chips),elimNext=ELIM_AFTER.includes(G.ri)&&al.length>=4&&G.phase!=="elim",low=elimNext&&al.length?al[al.length-1].chips:null,top=al.length&&al[0].chips>0?al[0].id:null;return`<div class="seats">${G.players.map(p=>{const d=G.d||{},done=G.phase==="play"&&p.alive&&(d.sub&&d.sub[p.id]!=null),dg=p.alive&&low!=null&&p.chips===low&&G.ri>=0&&al[0].chips>low,gain=(G.phase==="reveal"||G.phase==="mid")&&p.last>0;return`<div class="seat ${p.id===ME.id?"me":""} ${p.alive?"":"out"} ${dg?"dg":""}" data-seat="${p.id}"><div class="av" style="background:${p.col}">${esc(trS(p.nick).slice(0,1))}${done?'<span class="ok">✓</span>':""}${p.id===top?'<span class="crown">👑</span>':""}</div><span class="nm">${esc(p.nick)}</span><span class="ch">${p.chips}칩${gain?` <em>+${p.last}</em>`:""}</span>${dg?'<span class="dgt">위기</span>':""}</div>`}).join("")}</div>`}
 function topHTML(){const R=RR()||{};return`<div class="top"><a href="/" aria-label="틈새 오락실로">‹ 오락실</a><span class="ttl">두뇌 서바이벌</span><span class="rd">${G.ri>=0&&G.phase!=="end"?`${G.ri+1}/${NR} 라운드<br>${esc(R.n)}`:""}</span></div>`}
 function timerHTML(){return`<div class="timer"><i id="tbar"></i></div>`}
 function updTimer(){const e=$("#tbar");if(!e||!G||!G.dl)return;const tot=(G.phase==="intro"?T.intro:G.phase==="play"?(G.d.k==="math"?T.math:G.d.k==="auc"?T.auc:G.d.k==="min"?T.min:G.d.k==="tt"?T.tt:T.vault):G.phase==="elim"?T.elim:7)*1e3;const left=Math.max(0,G.dl-now());e.style.transform=`scaleX(${Math.min(1,left/tot)})`;const s=$("#tsec");if(s)s.textContent=Math.ceil(left/1e3)+"초";const sec=Math.ceil(left/1e3);if(G.phase==="play"&&sec<=5&&sec>0&&updTimer.last!==sec){updTimer.last=sec;sfx(sec<=2?1200:900,.05,"square",.03)}}
