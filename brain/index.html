@@ -545,7 +545,7 @@ function worldTrack(x){if(!WORLD)return;if(x)WORLD.me=Object.assign({},WORLD.me,
 function worldUI(){const e=document.getElementById("wonline");if(!e||!WORLD)return;const n=Math.max(1,WORLD.online),r=WORLD.list.length;e.innerHTML=`<i></i><span>${esc(trS(`지금 ${n}명 접속 중`+(r?` · 열린 방 ${r}개`:"")))}</span>`}
 async function worldPick(){await worldOn();for(let i=0;i<10&&!WORLD.ready;i++)await new Promise(r=>setTimeout(r,250));const now=Date.now();
   return WORLD.list.filter(r=>r.open&&r.n<6&&r.room!==NET.code&&now-r.t<180000).sort((a,b)=>((b.lang===LANG)-(a.lang===LANG))||(b.n-a.n))[0]||null}
-setTimeout(worldOn,600);
+setTimeout(worldOn,600);setInterval(()=>{try{if((NET.solo||NET.local)&&WORLD.ch){NET.sb.removeChannel(WORLD.ch);WORLD.ch=null}}catch(e){}},3000);
 /* ---------------- 다른 언어 (화면 글자를 바꿔 보여 줘요) ---------------- */
 const LANG=(()=>{try{const v=JSON.parse(localStorage.getItem("hanpan.lang")||"null");if(v)return v==="ko"?"ko":"en"}catch(e){}return /^ko/i.test(navigator.language||"ko")?"ko":"en"})();
 const TRK=Object.keys(EN).sort((a,b)=>b.length-a.length);
