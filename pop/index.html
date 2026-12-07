@@ -299,15 +299,15 @@ let lastT=0,sendT=0,inp={dx:0,dy:0},sentInp="";
 function loop(ts){requestAnimationFrame(loop);if(!S)return;const dt=Math.min(.05,(ts-lastT)/1e3||0);lastT=ts;
   const me=S.pl.find(p=>p.id===ME.id);
   if(NET.host||NET.solo){if(me&&!me.bot){me.ix=inp.dx;me.iy=inp.dy}step(dt);for(const p of S.pl){p.rx=p.x;p.ry=p.y}
-    sendT+=dt;if(!NET.solo&&sendT>.08){sendT=0;send(snap())}
+    sendT+=dt;if(!NET.solo&&sendT>.18){sendT=0;send(snap())}
     if(S.end&&!S.shown)showEnd()}
-  else{for(const p of S.pl){p.rx+=(p.x-p.rx)*Math.min(1,dt*18);p.ry+=(p.y-p.ry)*Math.min(1,dt*18)}S.flames.forEach(f=>f.t-=dt);S.fx=S.fx.filter(f=>(f.t+=dt)<1.2);stepDrops(dt);
+  else{for(const p of S.pl){p.rx+=(p.x-p.rx)*Math.min(1,dt*11);p.ry+=(p.y-p.ry)*Math.min(1,dt*11)}S.flames.forEach(f=>f.t-=dt);S.fx=S.fx.filter(f=>(f.t+=dt)<1.2);stepDrops(dt);
     const k=inp.dx+","+inp.dy;if(k!==sentInp||(sendT+=dt)>.5){sentInp=k;sendT=0;send({k:"in",id:ME.id,dx:inp.dx,dy:inp.dy})}
     if(S.end&&!S.shown)showEnd()}
   draw();hud()}
 requestAnimationFrame(loop);
-function snap(){return{k:"s",g:S.grid.join(""),it:S.items,b:S.bombs.map(b=>[b.x,b.y,+b.t.toFixed(2),b.r,b.o]),f:S.flames.map(f=>[f.x,f.y,+f.t.toFixed(2),f.c]),p:S.pl.map(p=>[p.id,+p.x.toFixed(3),+p.y.toFixed(3),p.dir,p.alive,p.walk>0?1:0,p.rng,p.max,p.sh?1:0,p.inv>0?1:0,+p.spd.toFixed(2),p.kick?1:0,p.kills||0,p.nb||0]),l:Math.round(S.left),e:S.end,t:+S.t.toFixed(2)}}
-function applySnap(m){if(!S)return;const prevB=S.bombs.length;S.grid=m.g.split("").map(Number);S.items=m.it||{};S.bombs=m.b.map(a=>({x:a[0],y:a[1],t:a[2],r:a[3]||2,o:a[4]}));
+function snap(){const g=S.grid.join(""),it=JSON.stringify(S.items),full=g!==S._g||it!==S._it||(S._n=(S._n||0)+1)%10===0;S._g=g;S._it=it;return{k:"s",g:full?g:void 0,it:full?S.items:void 0,b:S.bombs.map(b=>[b.x,b.y,+b.t.toFixed(2),b.r,b.o]),f:S.flames.map(f=>[f.x,f.y,+f.t.toFixed(2),f.c]),p:S.pl.map(p=>[p.id,+p.x.toFixed(3),+p.y.toFixed(3),p.dir,p.alive,p.walk>0?1:0,p.rng,p.max,p.sh?1:0,p.inv>0?1:0,+p.spd.toFixed(2),p.kick?1:0,p.kills||0,p.nb||0]),l:Math.round(S.left),e:S.end,t:+S.t.toFixed(2)}}
+function applySnap(m){if(!S)return;const prevB=S.bombs.length;if(m.g){S.grid=m.g.split("").map(Number);S.items=m.it||{}}S.bombs=m.b.map(a=>({x:a[0],y:a[1],t:a[2],r:a[3]||2,o:a[4]}));
   const had=new Set(S.flames.map(f=>f.x+","+f.y)),nf=m.f.filter(a=>!had.has(a[0]+","+a[1])&&a[2]>FLAME*.6);S.flames=m.f.map(a=>({x:a[0],y:a[1],t:a[2],c:a[3]}));if(nf.length){splash(nf.map(a=>[a[0],a[1],a[3]===0]));sfx(240,.32,"sine",.08,-170);buzz(15)}
   for(const a of m.p){const p=S.pl.find(x=>x.id===a[0]);if(!p)continue;if(p.alive&&!a[4]){S.fx.push({x:p.x,y:p.y,t:0,k:"out",id:p.id});splash([[Math.round(p.x),Math.round(p.y),1]])}p.x=a[1];p.y=a[2];p.dir=a[3];p.alive=a[4];p.walk=a[5]?(p.walk||0)+.016:0;p.rng=a[6];p.max=a[7];if(p.id===ME.id){if(a[6]>p.rng)pickMsg("r");if(a[7]>p.max)pickMsg("b");if(a[8]&&!p.sh)pickMsg("h");if(a[11]&&!p.kick)pickMsg("k");if((a[10]||3.6)>p.spd+.01)pickMsg("s")}p.sh=a[8];p.inv=a[9]?.5:0;p.spd=a[10]||3.6;p.kick=a[11];p.kills=a[12]||0;p.nb=a[13]||0}
   S.left=m.l;S.end=m.e;S.t=m.t}
