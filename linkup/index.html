@@ -50,13 +50,13 @@ input.in{min-height:50px;border-radius:14px;border:1px solid var(--line);backgro
 .pst{display:flex;flex-wrap:wrap;gap:6px;justify-content:center;align-items:center;margin:8px 0}.pst span{border:2px solid var(--c);border-radius:999px;padding:3px 10px;font-weight:900;font-size:13px;color:var(--mute)}.pst span.ok{background:var(--c);color:#151325}.pst b{color:var(--mint);font-size:13.5px}
 .tut ol{text-align:left;padding-left:20px;line-height:1.6;font-size:14.5px;color:#DCD6FA}.tut li{margin:8px 0}.tut em{font-style:normal;color:var(--gold);font-weight:900}
 .tag{display:inline-block;font-size:11px;background:#0006;border-radius:6px;padding:1px 6px;color:var(--mute);margin-left:4px}
-.pl .ck{display:block;font-style:normal;font-variant-numeric:tabular-nums;font-weight:800;font-size:13px;opacity:.75;margin-top:2px}.pl.turn .ck{opacity:1}.pl .ck.low{color:#FF6B6B;opacity:1}</style>
+.pl .ck{display:block;font-style:normal;font-variant-numeric:tabular-nums;font-weight:800;font-size:13px;opacity:.75;margin-top:2px}.pl.turn .ck{opacity:1}.pl .ck.low{color:#FF6B6B;opacity:1}.tkb{border:0;background:rgba(255,255,255,.1);color:#fff;width:38px;height:38px;border-radius:50%;font-size:18px;margin-left:8px;flex:none;cursor:pointer}</style>
 </head>
 <body>
 <div class="wrap" id="app"></div>
 <div class="toast" id="toast" role="status"></div>
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.117.2/dist/umd/supabase.min.js" defer></script>
-<script src="/lib/invite.js" defer></script>
+<script src="/lib/invite.js" defer></script><script src="/lib/talk.js" defer></script>
 <script>
 "use strict";
 const SB_URL="https://bbwftbmqrfcnwydlqevm.supabase.co",SB_KEY="sb_publishable_uVa2-JR72UE8IaKQRs1b_g_CdYYLGiK";
@@ -181,8 +181,9 @@ function send(p){if(NET.solo||NET.local||!NET.ch)return;try{NET.ch.send({type:"b
 let LOB=null;// {code,host,players,pub,autoAt,msel}
 function push(){render();if(NET.host&&!NET.solo&&!NET.local)send({k:"st",G,LOB,now:Date.now()});if(LOB&&LOB.pub&&NET.host)worldTrack({room:LOB.code,open:G?0:1,n:LOB.players.length})}
 function act(a){if(NET.host||NET.solo||NET.local)return hostAct(a,meIdx());send({k:"act",id:ME.id,a})}
+addEventListener("load",()=>{if(!window.TALK)return;TALK.mount({send,me:()=>({id:ME.id,nick:ME.nick||"나"}),active:()=>!!G&&!NET.local,anchor:id=>{const i=G?G.players.findIndex(p=>p.id===id):-1;return i>=0?document.querySelectorAll(".pl")[i]:null},bots:()=>G?G.players.filter(p=>p.bot):[],pos:"none"});setInterval(()=>TALK.sync(),700)});
 function hostAct(a,pi){if(a.t==="place")doPlace(pi,a.s);if(a.t==="call")doCall(pi);if(a.t==="prove")doProve(pi,a.p)}
-function onMsg(p){if(!p||typeof p!=="object")return;if(p.k!=="hello")NET.heard=Date.now();
+function onMsg(p){if(!p||typeof p!=="object")return;if(p.k!=="hello")NET.heard=Date.now();if(p.k==="emo"||p.k==="chat"){window.TALK&&TALK.recv(p);return}
   if(NET.host&&!NET.solo&&!NET.local&&LOB&&!G&&p.k==="st"&&p.LOB&&p.LOB.host&&p.LOB.host!==ME.id){if(p.G||p.LOB.host<ME.id){NET.host=false;NET.last=Date.now();NET.lastJ="";G=p.G;LOB=p.LOB;send({k:"hello",id:ME.id,nick:ME.nick});render()}return}
   if(!NET.host){if(p.k==="st"){NET.last=Date.now();NET.off=Date.now()-p.now;const j=JSON.stringify([p.G,p.LOB]);if(j===NET.lastJ)return;NET.lastJ=j;const was=G&&G.phase;G=p.G;LOB=p.LOB;if(G&&was!==G.phase){UI.placed=[];UI.paint=null;if(G.phase==="prove")G.path=G.path||{}}render()}return}
   if(p.k==="hello"){if(!LOB.players.some(x=>x.id===p.id)&&LOB.players.length<2&&!G){LOB.players.push({id:p.id,nick:cleanNick(p.nick)||"손님"});sfx(660,.1);if(LOB.pub)LOB.autoAt=Date.now()+3000}push();return}
@@ -230,7 +231,7 @@ function render(){if(!G){LOB?renderLobby():renderHome();return}
   if(G.phase==="place")msg=myTurn?(G.n===0?"<em>A</em> 돌 하나를 놓으세요":need()===2?"돌 <em>2개</em>를 놓거나, 못 이을 것 같으면 <em>불가능!</em>":need()===1?"돌 <em>1개</em>만 놓을 수 있어요 · 못 이을 것 같으면 <em>불가능!</em>":"놓을 곳이 없어요 · <em>불가능!</em>을 외치세요"):`${esc(p[G.turn].nick)} 차례 · ${G.n===0?"첫 돌을 놓는 중":"돌을 놓는 중"}…`;
   if(G.phase==="prove")msg=proving?"<em>불가능</em>이래요! 같은 글자끼리 모두 이어 증명하세요":`${esc(p[G.prover].nick)}이(가) 잇는 중… 못 이으면 ${esc(p[G.caller].nick)} 승리`;
   const lets=myTurn?allowedLettersWith():[],free=myTurn&&G.n>0;
-  app.innerHTML=`<div class="top"><a href="/linkup/" id="quit">‹ 나가기</a><span class="ttl">잇기 승부</span><span class="st">${esc(R)}</span></div>
+  app.innerHTML=`<div class="top"><a href="/linkup/" id="quit">‹ 나가기</a><span class="ttl">잇기 승부</span><span class="st">${esc(R)}</span>${NET.local?"":`<button type="button" class="tkb" aria-label="이모티콘 · 채팅" onclick="window.TALK&&TALK.toggle()">💬</button>`}</div>
   <div class="pls">${[0,1].map(i=>`<div class="pl ${G.phase==="place"&&G.turn===i?"turn":""}"><b>${esc(p[i].nick)}${i===me&&!NET.local?" (나)":""}</b><small>${i===G.first?"선":"후"}${p[i].bot?" · 컴퓨터":""}</small><em class="ck" id="ck${i}">${fmtC(clkLeft(i))}</em></div>`).join('<span class="vs">VS</span>')}</div>
   <div class="msg">${msg}</div>${G.phase==="prove"?`<div class="timer"><i id="tbar"></i></div><p class="note" style="margin:0"><span id="tsec"></span></p>`:""}
   <div class="boardw"><canvas id="bd"></canvas></div>

@@ -99,7 +99,7 @@ input.in{min-height:50px;border-radius:14px;border:1px solid var(--line);backgro
 <div class="toast" id="toast" role="status"></div>
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.117.2/dist/umd/supabase.min.js" defer></script>
 <script src="/lib/invite.js" defer></script>
-<script src="/lib/rooms.js" defer></script>
+<script src="/lib/rooms.js" defer></script><script src="/lib/talk.js" defer></script>
 <script>
 "use strict";
 const SB_URL="https://bbwftbmqrfcnwydlqevm.supabase.co",SB_KEY="sb_publishable_uVa2-JR72UE8IaKQRs1b_g_CdYYLGiK";
@@ -144,7 +144,7 @@ async function joinChannel(code,key){key=String(key||"").toLowerCase().replace(/
   await new Promise((res,rej)=>{const t=setTimeout(()=>rej(new Error("timeout")),9000);ch.subscribe(s=>{if(s==="SUBSCRIBED"){clearTimeout(t);res()}else if(s==="CHANNEL_ERROR"||s==="TIMED_OUT"){clearTimeout(t);rej(new Error(s))}})});NET.ch=ch}
 function send(p){if(NET.solo||!NET.ch)return;try{NET.ch.send({type:"broadcast",event:"m",payload:p})}catch(e){}}
 function onMsg(p){
-  if(!p||typeof p!=="object")return;if(p.k!=="hello")NET.heard=Date.now();
+  if(!p||typeof p!=="object")return;if(p.k!=="hello")NET.heard=Date.now();if(p.k==="emo"||p.k==="chat"){window.TALK&&TALK.recv(p);return}
   if(NET.host&&!NET.solo&&L&&!S&&p.k==="lob"&&p.L&&p.L.host&&p.L.host!==ME.id){if(p.L.host<ME.id){NET.host=false;L=p.L;NET.last=Date.now();try{worldTrack(ROOM0)}catch(e){}send({k:"hello",id:ME.id,nick:ME.nick});renderLobby()}return}
   if(!NET.host){if(p.k==="bye"&&L&&p.id===L.host){toast("방장이 나갔어요 · 다른 사람이 이어받는 중…");popTakeover(true);return}if(p.k==="lob"){L=p.L;NET.last=Date.now();renderLobby()}else if(p.k==="s"){NET.last=Date.now();applySnap(p)}else if(p.k==="start"){L=p.L;startLocal(p.seed,p.grid)}return}
   if(p.k==="hello")hostJoin(p.id,p.nick);
@@ -153,6 +153,7 @@ function onMsg(p){
   else if(p.k==="pick"){const pl=L.players.find(x=>x.id===p.id),c=p.ch|0;if(pl&&c>=0&&c<NCH&&!L.players.some(x=>x.ch===c&&x!==pl)){pl.ch=c;pushLobby()}}
   else if(p.k==="bye"){const i=L.players.findIndex(x=>x.id===p.id);if(i>=0){if(!S)L.players.splice(i,1);else{L.players[i].bot=1;const pl=S.pl.find(x=>x.id===p.id);if(pl)pl.bot=1}}pushLobby()}
 }
+addEventListener("load",()=>{if(!window.TALK)return;TALK.mount({send,me:()=>({id:ME.id,nick:ME.nick||"나"}),active:()=>!!L,anchor:id=>{if(S&&$("#game").classList.contains("on")){const i=S.pl.findIndex(p=>p.id===id),h=$("#hpl");return i>=0&&h?h.children[i]:null}const i=L?L.players.findIndex(p=>p.id===id):-1;return i>=0?document.querySelectorAll(".lseats .ls")[i]:null},bots:()=>L?L.players.filter(p=>p.bot):[],pos:()=>S&&$("#game").classList.contains("on")?"mid":"top"});setInterval(()=>TALK.sync(),700)});
 function popTakeover(force){if(NET.host||NET.solo||!L)return;const sil=Date.now()-NET.last;if(!force&&sil<5000)return;const humans=L.players.filter(p=>!p.bot&&p.id!==L.host),k=force?0:Math.floor((sil-5000)/4000),c=humans[Math.min(k,humans.length-1)];if(!c||c.id!==ME.id)return;const old=L.host;NET.host=true;L.host=ME.id;if(S){const op=S.pl.find(p=>p.id===old);if(op)op.bot=1;const lp=L.players.find(p=>p.id===old);if(lp)lp.bot=1;S.pl.forEach(p=>{p.ix=0;p.iy=0;p.inv=p.inv||0;p.spd=p.spd||3.6});if(S.end){S.shown=0}}else{L.players=L.players.filter(p=>p.id!==old);pushLobby()}toast("방장이 나가서 내가 이어받았어요")}
 /* ---------------- 대기실 ---------------- */
 let L=null; // {code,host,players:[{id,nick,bot,ch}]}
