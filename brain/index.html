@@ -4,10 +4,10 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>두뇌 서바이벌 — 틈새 오락실</title>
-<meta name="description" content="최대 6명이 방 하나에서 겨루는 두뇌 게임. 셈 탑 · 눈치 경매 · 다수결 함정 · 금고 거래, 라운드마다 꼴찌가 탈락해요. 혼자면 컴퓨터와 함께.">
+<meta name="description" content="최대 6명이 방 하나에서 겨루는 두뇌 게임. 숫자 야구 · 흑백 타일 · 셈 탑 · 금고 거래 같은 추리 게임, 셋 이상이면 꼴찌가 탈락해요. 혼자면 컴퓨터와 함께.">
 <link rel="canonical" href="https://breakpocket.com/brain/">
 <meta property="og:title" content="두뇌 서바이벌 — 틈새 오락실">
-<meta property="og:description" content="최대 6명 · 셈 탑 · 눈치 경매 · 다수결 함정 · 금고 거래 · 꼴찌는 탈락">
+<meta property="og:description" content="최대 6명 · 숫자 야구 · 흑백 타일 · 셈 탑 · 금고 거래 · 꼴찌는 탈락">
 <meta property="og:image" content="https://breakpocket.com/brain/cover.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:type" content="website"><meta property="og:url" content="https://breakpocket.com/brain/"><meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#F5F3EE">
 <link rel="icon" href="/icon-192.png">
@@ -299,6 +299,16 @@ button.rc{border:0;font:inherit;color:inherit;text-align:left;cursor:pointer;dis
 .mv .ml{position:relative;width:116px;height:5px;border-radius:3px;background:#D9D5E8;margin-top:2px}.mv .ml:before,.mv .ml:after{position:absolute;top:9px;font-size:10.5px;color:var(--mute);font-weight:700}.mv .ml:before{content:"0";left:0}.mv .ml:after{content:"100";right:0}
 .mv .ml i{position:absolute;top:-4px;width:13px;height:13px;border-radius:50%;background:#A7A2BE;transform:translateX(-50%)}.mv .ml b{position:absolute;top:-25px;transform:translateX(-50%);font-size:12px;font-weight:900;color:#fff;background:var(--grape);border-radius:7px;padding:1px 5px}.mv .ml b:after{content:"";position:absolute;left:50%;top:100%;width:2px;height:9px;background:var(--grape);transform:translateX(-50%)}
 .intro{padding:12px 4px 6px}.intro h2{margin:4px 0 10px}
+.intro .ex{background:var(--bg2);border:1px solid var(--line);border-radius:14px;padding:11px 14px;margin:4px auto 10px;max-width:360px;font-size:14px;line-height:1.7;color:var(--ink);text-align:left;word-break:keep-all}.intro .ex b{color:var(--grape)}.intro .rdy{max-width:360px;margin:14px auto 0}
+.bbg{display:flex;justify-content:center;gap:4px}.bbg i{font-style:normal;width:26px;height:30px;border-radius:7px;background:var(--bg2);border:1px solid var(--line);display:grid;place-items:center;font-weight:900;font-size:15px}.bbg.slot{margin:6px 0 10px;gap:8px}.bbg.slot i{width:52px;height:60px;font-size:30px;border:2px solid var(--grape);border-radius:12px}.bbg.slot i.e{border-style:dashed;opacity:.6}.bbg.big{margin:10px 0}.bbg.big i{width:56px;height:64px;font-size:32px;background:var(--grape);color:#fff;border:0}
+.tiles.bbp{grid-template-columns:repeat(5,1fr)}.tile.m1{opacity:.4;text-decoration:line-through}.tile.m2{box-shadow:inset 0 0 0 2px var(--gold)}
+.bbl{display:flex;flex-direction:column;gap:5px;margin-top:12px}.bbr{display:flex;align-items:center;gap:10px;padding:6px 10px;border-radius:12px;background:var(--bg2)}.bbh{display:flex;gap:6px;flex-wrap:wrap}.bbh b{font-size:12.5px;padding:2px 8px;border-radius:999px}.bs{background:#E6F6EC;color:#1F7A45}.bl{background:#FFF3D6;color:#8A5A00}.bo{background:#F1EEE4;color:#77716A}.bbw{background:var(--grape);color:#fff}
+.memo{display:flex;align-items:center;gap:8px;margin:12px 0 0;font-size:12.5px;color:var(--mute);font-weight:700}.memo span{display:flex;gap:4px;flex-wrap:wrap}.memo button{width:28px;height:28px;border-radius:8px;border:1px solid var(--line);background:var(--bg2);font-weight:800;font-size:13px}.memo button.m1{text-decoration:line-through;opacity:.4}.memo button.m2{border-color:var(--gold);box-shadow:inset 0 0 0 1.5px var(--gold)}
+.oth{display:flex;flex-wrap:wrap;gap:6px 12px;justify-content:center;font-size:12.5px;color:var(--mute);margin:10px 0 0;line-height:1.6}.oth b{color:var(--ink)}
+.tk{width:30px;height:40px;border-radius:7px;display:inline-grid;place-items:center;font-weight:900;font-size:17px;vertical-align:middle}.tk.b{background:#1E1C26;color:#fff;border:2px solid #1E1C26}.tk.w{background:#fff;color:#1E1C26;border:2px solid #1E1C26}
+.th{display:flex;justify-content:center;gap:4px;margin:12px 0}.th .tk{width:min(40px,12.4vw);height:56px;font-size:21px;box-shadow:0 3px 0 rgba(0,0,0,.25)}.th .tk:disabled{opacity:.18;box-shadow:none}.th .tk.on{transform:translateY(-6px);outline:3px solid var(--gold);outline-offset:2px}
+.tvs{display:flex;justify-content:center;margin:4px 0}.tvs .tk{width:48px;height:64px}
+.tsb{display:flex;align-items:center;justify-content:space-between;font-size:14px;color:var(--mute);margin:2px 0 6px}.tsb b{font-family:"Black Han Sans";font-weight:400;font-size:28px;color:var(--ink);vertical-align:middle;margin:0 4px}.tsb em{font-style:normal;font-size:12.5px;font-weight:800;color:var(--grape)}.tlr .tk{width:22px;height:30px;font-size:13px}
 .intro .one{font-size:17px;font-weight:700;color:var(--ink);margin:0 0 6px;line-height:1.5}
 .intro .warn{background:#FFEBE8;border-radius:14px;padding:10px 12px;margin-top:12px!important}
 .cd{min-height:58px;font-family:"Black Han Sans";font-size:50px;line-height:58px;color:var(--grape);margin-top:6px}.cd.pop{animation:cdp .5s ease}@keyframes cdp{0%{transform:scale(1.9);opacity:0}45%{transform:scale(.94);opacity:1}}
@@ -368,10 +378,18 @@ const ROUNDS=[
  {k:"min",n:"다수결 함정",ic:"🎭",rule:"세 가지 중 하나를 고르세요. 가장 적은 사람이 고른 쪽이 이겨요. 남들이 안 고를 것 같은 쪽을 읽으세요!",tip:"가장 적은 쪽 +3칩 · 둘이 같이 적으면 +1칩씩 · 질문 3개",x:1},
  {k:"vault",n:"금고 거래",ic:"🔐",rule:"짝과 금고를 두고 '나누기' 또는 '독차지'를 몰래 고르세요. 채팅으로 약속할 수 있지만 지킬지는 마음대로!",tip:"둘 다 나누기 +3씩 · 혼자 독차지 +5(상대 0) · 둘 다 독차지 0 · 두 번",x:1},
  {k:"tt",n:"3분의 2 맞히기",ic:"🎯",rule:"0부터 100 사이 숫자를 몰래 고르세요. 모두가 고른 숫자 평균의 3분의 2에 가장 가까운 사람이 이겨요. 남들은 몇을 고를까요?",tip:"가장 가까운 사람 +5칩 · 두 번째 +3칩 · 세 번째 +1칩 · 두 번",x:1},
- {k:"math",n:"셈 탑 결승",ic:"🏆",rule:"마지막 셈 탑! 이번엔 칩이 두 배예요. 역전할 마지막 기회예요.",tip:"딱 맞히면 12칩 · 가장 빨리 맞힌 사람 +4칩",x:2,fin:1}
+ {k:"math",n:"셈 탑 결승",ic:"🏆",rule:"마지막 셈 탑! 이번엔 칩이 두 배예요. 역전할 마지막 기회예요.",tip:"딱 맞히면 12칩 · 가장 빨리 맞힌 사람 +4칩",x:2,fin:1},
+ {k:"bb",n:"숫자 야구",ic:"⚾",rule:"1부터 9까지 서로 다른 숫자 세 개로 된 비밀 번호를 맞히세요. 세 자리를 넣으면 스트라이크(숫자와 자리가 모두 맞음)와 볼(숫자는 있지만 자리가 다름)이 몇 개인지 알려 줘요. 힌트를 모아 범위를 좁혀 가는 추리 게임이에요. 기회는 9번, 각자 자기 속도로 풀어요.",tip:"적게 시도할수록 칩 · 3번 만에 7칩 … 9번 만에 1칩 · 가장 먼저 맞힌 사람 +2칩",x:1},
+ {k:"tile",n:"흑백 타일",ic:"⚫",rule:"둘씩 짝을 지어 0부터 6까지 타일 일곱 장으로 겨뤄요. 먼저 내는 사람이 타일을 몰래 내면, 상대는 그 색만 보고 자기 타일을 내요. 검정은 짝수(0·2·4·6), 하양은 홀수(1·3·5). 큰 수가 그 판을 가져가고, 숫자는 끝날 때까지 공개되지 않아요. 큰 수를 언제 쓰고 언제 버릴지가 승부예요.",tip:"일곱 판 중 더 많이 이긴 사람 +6칩 · 비기면 +3칩씩 · 짝이 없으면 +3칩 · 이긴 사람이 다음 판에 먼저 내요",x:1}
 ];
+const BBMAX=9,BBALL=[];for(let a=1;a<10;a++)for(let b=1;b<10;b++)for(let c=1;c<10;c++)if(a!==b&&b!==c&&a!==c)BBALL.push(""+a+b+c);
+function bbScore(g,sec){let st=0,bl=0;for(let i=0;i<3;i++){if(g[i]===sec[i])st++;else if(sec.includes(g[i]))bl++}return[st,bl]}
+function bbSec(d){return String(d.sx^11615)}
+function tPair(d,id){return(d.pairs||[]).findIndex(pr=>pr.includes(id))}
+function tileAllIn(d){return d.pairs.every((pr,i)=>d.fin[i]||(d.sp==="a"?d.cur[i].a!=null:d.cur[i].b!=null))}
+const EX={math:"예) 카드 3 · 5 · 7 · 25 · 목표 128<br>→ 5 × 25 + 3 = <b>128</b> 딱 맞아요!",bb:"예) 비밀 번호가 4 · 7 · 2 일 때<br>7 · 4 · 9 → <b>0스트라이크 2볼</b> (4와 7은 있지만 자리가 달라요)<br>4 · 1 · 2 → <b>2스트라이크 0볼</b> (4와 2가 제자리)",tile:"예) 상대가 <b>검정</b>을 냈어요 → 0 · 2 · 4 · 6 중 하나<br>내 5를 내면 6만 아니면 이겨요 · 질 것 같으면 0이나 1을 버려요",auc:"예) 셋이 4 · 4 · 3을 걸면 4끼리 무효<br>→ <b>3을 건 사람</b>이 상품을 가져가요",min:"예) 다섯 명이 가 · 가 · 가 · 나 · 다를 고르면<br>→ 한 명씩 고른 <b>나와 다</b>가 +1칩씩",vault:"예) 둘 다 나누기 → <b>+3씩</b><br>나만 독차지 → 나 +5 · 상대 0 · 둘 다 독차지 → 0",tt:"예) 모두의 평균이 45면 목표는 <b>30</b><br>→ 30에 가장 가까운 사람이 이겨요"};
 const ELIM_AFTER=[1,3]; // 라운드 번호(0부터) 뒤에 꼴찌 탈락
-const T={intro:7,math:75,auc:18,min:14,vault:30,tt:20,reveal:7,elim:6};const NR=5;function nr(){return G&&G.one?3:NR}function elimAt(i){return!(G&&G.one)&&ELIM_AFTER.includes(i)}const ONES=[["math","셈 탑"],["auc","눈치 경매"],["min","다수결 함정"],["vault","금고 거래"],["tt","3분의 2 맞히기"]];
+const T={intro:20,math:120,auc:20,min:15,vault:30,tt:25,bb:180,tile:20,reveal:8,elim:6};const NR=5;function nr(){return G&&G.one?3:NR}function elimAt(i){return!(G&&G.one)&&ELIM_AFTER.includes(i)}const ONES=[["bb","숫자 야구"],["tile","흑백 타일"],["math","셈 탑"],["vault","금고 거래"],["auc","눈치 경매"],["min","다수결 함정"],["tt","3분의 2 맞히기"]];
 function RR(){return ROUNDS[G&&G.order?G.order[G.ri]:G.ri]||{}}
 if(/[?&]fast=1/.test(location.search))for(const k in T)T[k]=Math.max(1,Math.round(T[k]/6));
 
@@ -420,18 +438,20 @@ function hostJoin(id,nick){
 }
 function addBots(n){const used=new Set(G.players.map(p=>p.nick));for(let i=0;i<n&&G.players.length<6;i++){let nm=BOTN.find(b=>!used.has(b))||("컴"+i);used.add(nm);G.players.push({id:"bot"+Math.random().toString(36).slice(2,7),nick:nm,bot:1,alive:1,chips:0,last:0,col:COLS[G.players.length%6],skill:.35+Math.random()*.55})}}
 function alive(){return G.players.filter(p=>p.alive)}
-function startGame(){if(G.one){const k=ROUNDS.findIndex(r=>r.k===G.one&&!r.fin);G.order=G.one==="math"?[0,0,5]:[k,k,k]}else G.order=[0].concat(shuffle([1,2,3,4]).slice(0,3),[5]);if(G.players.length<2)addBots(Math.max(0,4-G.players.length));G.players.forEach((p,i)=>p.col=COLS[i%6]);G.ri=-1;nextRound()}
+function startGame(){if(G.players.length<2)addBots(Math.max(0,4-G.players.length));if(G.one){const k=ROUNDS.findIndex(r=>r.k===G.one&&!r.fin);G.order=G.one==="math"?[0,0,5]:[k,k,k]}else G.order=[0].concat(shuffle([6,7,G.players.length>=3?pick([1,2,3,4]):3]),[5]);G.players.forEach((p,i)=>p.col=COLS[i%6]);G.ri=-1;nextRound()}
 function nextRound(){
   G.ri++;if(G.ri>=nr())return endGame();
-  G.phase="intro";G.dl=Date.now()+T.intro*1e3;G.d={};G.players.forEach(p=>p.last=0);push();
+  G.phase="intro";G.dl=Date.now()+T.intro*1e3;G.d={};G.rdy={};G.players.forEach(p=>p.last=0);push();
 }
 function beginPlay(){
   const R=RR();G.phase="play";G.d={k:R.k,sub:{}};
-  if(R.k==="math"){const m=genMath(R.fin,G.ri===0&&!R.fin);Object.assign(G.d,m);G.d.dur=m.easy?Math.max(2,Math.round(T.math*.6)):T.math;G.dl=Date.now()+G.d.dur*1e3;G.d.t0=Date.now()}
+  if(R.k==="math"){const m=genMath(R.fin,false);Object.assign(G.d,m);G.d.dur=T.math+(R.fin?30:0);G.dl=Date.now()+G.d.dur*1e3;G.d.t0=Date.now()}
   if(R.k==="auc"){G.d.lot=0;G.d.prizes=[2,3,5];G.d.coins={};alive().forEach(p=>G.d.coins[p.id]=10);G.d.hist=[];G.dl=Date.now()+T.auc*1e3}
   if(R.k==="min"){G.d.q=0;G.d.qs=shuffle(MINQ).slice(0,3);G.d.hist=[];G.dl=Date.now()+T.min*1e3}
   if(R.k==="tt"){G.d.r=0;G.d.hist=[];G.dl=Date.now()+T.tt*1e3}
   if(R.k==="vault"){G.d.r=0;G.d.hist=[];makePairs();G.dl=Date.now()+T.vault*1e3}
+  if(R.k==="bb"){const dg=shuffle([1,2,3,4,5,6,7,8,9]).slice(0,3).join("");G.d.sx=(+dg)^11615;G.d.hist={};G.d.done={};G.d.t0=Date.now();G.dl=Date.now()+T.bb*1e3}
+  if(R.k==="tile"){makePairs();const d=G.d;d.hand={};d.sc={};alive().forEach(p=>{d.hand[p.id]=[0,1,2,3,4,5,6];d.sc[p.id]=0});d.step=0;d.sp="a";d.cur=d.pairs.map(()=>({}));d.th=d.pairs.map(()=>[]);d.lead=d.pairs.map(pr=>pr[rnd(2)]);d.fin=d.pairs.map(()=>0);G.dl=Date.now()+T.tile*1e3}
   push();scheduleBots();botMood(["🤔","🔥","😈"],.2);
 }
 function easyAll(nums){ // + − × 만, 괄호 없이 만들 수 있는 정수 값 전부 → {값: 식}
@@ -445,19 +465,22 @@ function easyAll(nums){ // + − × 만, 괄호 없이 만들 수 있는 정수 
 function genMath(fin,easy){
   if(easy){for(let t=0;t<40;t++){const nums=[];for(let i=0;i<4;i++)nums.push(1+rnd(10));const all=easyAll(nums),c=Object.keys(all).map(Number).filter(v=>v>=10&&v<=40&&!nums.includes(v));if(c.length>=6)return{nums,target:pick(c),easy:1}}return{nums:[3,4,5,8],target:17,easy:1}}
   for(let tries=0;tries<60;tries++){
-    const nums=[];for(let i=0;i<5;i++)nums.push(1+rnd(9));nums.push(pick(fin?[25,50,75]:[10,20,25]));
-    const target=fin?120+rnd(380):30+rnd(170);
+    const nums=[];for(let i=0;i<5;i++)nums.push(1+rnd(9));nums.push(pick(fin?[25,50,75,100]:[10,25,50]));
+    const target=fin?250+rnd(650):101+rnd(299);
     const s=solveBest(nums,target,4000);if(s&&s.v===target)return{nums:shuffle(nums),target};
   }
-  return{nums:[2,3,5,7,8,25],target:fin?175:60};
+  return{nums:[2,3,5,7,8,25],target:fin?463:187};
 }
 function makePairs(){const a=shuffle(alive().map(p=>p.id));G.d.pairs=[];G.d.rest=null;while(a.length>=2)G.d.pairs.push([a.pop(),a.pop()]);if(a.length)G.d.rest=a[0]}
 function hostAct(a){
   const p=G.players.find(x=>x.id===a.id);if(!p)return;
   if(a.t==="nick"){const n=cleanNick(a.v);if(G.phase==="lobby"&&n.length>=2&&p.nick!==n){p.nick=n;push()}return}
   if(a.t==="chat"){const c={n:p.nick,col:p.col,s:cleanMsg(a.s)};if(c.s){addChat(c);send({k:"chat",c})}return}
+  if(a.t==="ready"){if(G.phase==="intro"&&p.alive){G.rdy=G.rdy||{};G.rdy[p.id]=1;if(alive().filter(x=>!x.bot).every(x=>G.rdy[x.id]))G.dl=Math.min(G.dl,Date.now()+900);push()}return}
   if(G.phase!=="play"||!p.alive)return;
   const d=G.d;
+  if(d.k==="bb"&&a.t==="bb"){const g=String(a.v||"");if(!/^[1-9]{3}$/.test(g)||new Set(g).size!==3)return;const h=d.hist[p.id]=d.hist[p.id]||[];if(d.done[p.id]||h.length>=BBMAX)return;const [st,bl]=bbScore(g,bbSec(d));h.push({g,s:st,b:bl});if(st===3)d.done[p.id]={n:h.length,t:Date.now()-d.t0};push();if(alive().every(x=>d.done[x.id]||(d.hist[x.id]||[]).length>=BBMAX))G.dl=Math.min(G.dl,Date.now()+1500)}
+  if(d.k==="tile"&&a.t==="tile"){const i=tPair(d,p.id);if(i<0||d.fin[i])return;const v=a.v|0;if(!d.hand[p.id].includes(v))return;const c=d.cur[i],ld=d.lead[i];if(d.sp==="a"){if(p.id!==ld||c.a!=null)return;c.a=v}else{if(p.id===ld||c.b!=null)return;c.b=v}push();if(tileAllIn(d))G.dl=Math.min(G.dl,Date.now()+700)}
   if(d.k==="math"&&a.t==="sub"){const v=evalExpr(a.tok||[]);if(v==null)return;const used=(a.tok||[]).filter(t=>t.t==="n").map(t=>t.i);if(new Set(used).size!==used.length||used.some(i=>i<0||i>=d.nums.length||d.nums[i]!==(a.tok.find(t=>t.i===i)||{}).v))return;
     d.sub[p.id]={v,s:a.s,t:Date.now()-d.t0};push();if(alive().every(x=>d.sub[x.id]&&Math.abs(d.sub[x.id].v-d.target)<1e-9))G.dl=Math.min(G.dl,Date.now()+1500)}
   if(d.k==="auc"&&a.t==="bid"){const b=Math.max(0,Math.min(d.coins[p.id]||0,a.v|0));d.sub[p.id]=b;push();if(alive().every(x=>d.sub[x.id]!=null))G.dl=Math.min(G.dl,Date.now()+800)}
@@ -468,6 +491,13 @@ function hostAct(a){
 function award(id,n,why){const p=G.players.find(x=>x.id===id);if(!p)return;p.chips+=n;p.last+=n}
 function resolve(){
   const d=G.d,R=RR(),x=R.x;
+  if(d.k==="bb"){const rows=alive().map(p=>{const dn=d.done[p.id];return{id:p.id,n:dn?dn.n:0,t:dn?dn.t:1e12,tries:(d.hist[p.id]||[]).length,g:dn?Math.max(1,10-dn.n)*x:0}});const ws=rows.filter(r=>r.n).sort((a,b)=>a.t-b.t);if(ws[0]){ws[0].g+=2*x;ws[0].fast=1}rows.forEach(r=>award(r.id,r.g));d.res=rows;d.sec=bbSec(d);finishRound();return}
+  if(d.k==="tile"){
+    if(d.sp==="a"){d.pairs.forEach((pr,i)=>{if(!d.fin[i]&&d.cur[i].a==null)d.cur[i].a=Math.min(...d.hand[d.lead[i]])});d.sp="b";G.dl=Date.now()+T.tile*1e3;push();scheduleBots();return}
+    d.pairs.forEach((pr,i)=>{if(d.fin[i])return;const c=d.cur[i],ld=d.lead[i],fl=pr.find(z=>z!==ld);if(c.b==null)c.b=Math.min(...d.hand[fl]);d.hand[ld]=d.hand[ld].filter(v=>v!==c.a);d.hand[fl]=d.hand[fl].filter(v=>v!==c.b);const w=c.a>c.b?ld:c.b>c.a?fl:null;if(w){d.sc[w]++;d.lead[i]=w}d.th[i].push({l:ld,f:fl,a:c.a,b:c.b,w});d.cur[i]={};const left=d.hand[ld].length;if(!left||Math.abs(d.sc[pr[0]]-d.sc[pr[1]])>left)d.fin[i]=1});
+    d.step++;
+    if(d.fin.every(Boolean)){d.pairs.forEach(([p1,p2])=>{const s1=d.sc[p1],s2=d.sc[p2];if(s1>s2)award(p1,6*x);else if(s2>s1)award(p2,6*x);else{award(p1,3*x);award(p2,3*x)}});if(d.rest)award(d.rest,3*x);d.over=1;finishRound();return}
+    G.phase="mid";G.dl=Date.now()+3e3;push();return}
   if(d.k==="math"){
     const rows=alive().map(p=>{const s=d.sub[p.id];const dist=s?Math.abs(s.v-d.target):1e9;let g=dist<1e-9?6:dist<=2?4:dist<=5?3:dist<=10?2:dist<=20?1:0;return{id:p.id,s,dist,g:g*x}});
     const ex=rows.filter(r=>r.dist<1e-9).sort((a,b)=>a.s.t-b.s.t);if(ex[0])ex[0].g+=2*x,ex[0].fast=1;
@@ -514,7 +544,7 @@ function tick(){
   if(NET.host&&G.phase!=="lobby"&&G.phase!=="end"&&G.dl&&Date.now()>=G.dl){
     if(G.phase==="intro")beginPlay();
     else if(G.phase==="play")resolve();
-    else if(G.phase==="mid"){G.phase="play";const k=G.d.k;G.dl=Date.now()+(k==="auc"?T.auc:k==="min"?T.min:k==="tt"?T.tt:T.vault)*1e3;if(k==="vault")makePairs();push();scheduleBots()}
+    else if(G.phase==="mid"){G.phase="play";const k=G.d.k;G.dl=Date.now()+(T[k]||T.vault)*1e3;if(k==="vault")makePairs();if(k==="tile")G.d.sp="a";push();scheduleBots()}
     else if(G.phase==="reveal")afterReveal();
     else if(G.phase==="elim")NET.solo&&G.d.out===ME.id?endGame():nextRound();
   }
@@ -525,8 +555,12 @@ setInterval(tick,250);setInterval(()=>{if(NET.host&&G&&G.pub&&G.phase==="lobby"&
 setInterval(()=>{if(NET.host&&!NET.solo&&G)send({k:"st",G,now:Date.now()});if(!NET.host&&!NET.solo&&NET.ch&&(!G||!G.players.some(p=>p.id===ME.id)))send({k:"hello",id:ME.id,nick:ME.nick})},2000);
 
 /* ---------------- 컴퓨터 ---------------- */
+function bbBot(b){const go=()=>{if(!G||G.phase!=="play"||G.d.k!=="bb")return;const d=G.d,h=d.hist[b.id]||[];if(d.done[b.id]||h.length>=BBMAX)return;const sk=b.skill||.6,c=BBALL.filter(g=>h.every(r=>{const [s2,b2]=bbScore(g,r.g);return s2===r.s&&b2===r.b}));hostAct({id:b.id,t:"bb",v:Math.random()<sk+.15?pick(c):pick(BBALL)});setTimeout(go,(9+Math.random()*10)*1e3*(1.35-sk*.6))};setTimeout(go,(6+Math.random()*9)*1e3)}
+function tileBots(){const d=G.d;d.pairs.forEach((pr,i)=>{if(d.fin[i])return;const ld=d.lead[i],who=d.sp==="a"?ld:pr.find(z=>z!==ld),b=G.players.find(z=>z.id===who);if(!b||!b.bot)return;const sp=d.sp,st=d.step;setTimeout(()=>{if(!G||G.phase!=="play"||G.d!==d||d.sp!==sp||d.step!==st)return;const hd=d.hand[who].slice().sort((p,q)=>p-q);let v;if(sp==="a")v=Math.random()<.5?hd[Math.floor(hd.length/2)]:pick(hd);else{const odd=d.cur[i].a%2,cs=odd?[1,3,5]:[0,2,4,6],guess=Math.random()<(b.skill||.6)?cs[cs.length-1-rnd(2)]:pick(cs),beat=hd.filter(t=>t>guess);v=beat.length&&(beat[0]-guess<=3||Math.random()<.35)?beat[0]:hd[0]}hostAct({id:who,t:"tile",v})},1500+Math.random()*3000)})}
 function scheduleBots(){
   const d=G.d,dur=Math.max(1,G.dl-Date.now());
+  if(d.k==="bb"){alive().filter(p=>p.bot).forEach(bbBot);return}
+  if(d.k==="tile"){tileBots();return}
   for(const b of alive().filter(p=>p.bot)){
     const delay=dur*(.25+Math.random()*.6);
     setTimeout(()=>{if(!G||G.phase!=="play")return;
@@ -547,17 +581,17 @@ function toTokens(s,nums){ // "(3+(5×2))" → 토큰(카드 번호 맞추기)
 
 /* ---------------- 화면 ---------------- */
 let UI={tok:[],bid:null,pick:null,vc:null,chat:[],screen:"home"};
-function seatsHTML(){const al=G.players.filter(p=>p.alive).sort((a,b)=>b.chips-a.chips),elimNext=elimAt(G.ri)&&al.length>=4&&G.phase!=="elim",low=elimNext&&al.length?al[al.length-1].chips:null,top=al.length&&al[0].chips>0?al[0].id:null;return`<div class="seats${G.phase==="lobby"||G.phase==="end"?"":" sm"}${UI.entNow?" enter":""}">${G.players.map((p,pi)=>{const d=G.d||{},done=G.phase==="play"&&p.alive&&(d.sub&&d.sub[p.id]!=null),dg=p.alive&&low!=null&&p.chips===low&&G.ri>=0&&al[0].chips>low,gain=(G.phase==="reveal"||G.phase==="mid")&&p.last>0;return`<div class="seat ${p.id===ME.id?"me":""} ${p.alive?"":"out"} ${dg?"dg":""}" data-seat="${p.id}" style="--i:${pi}"><div class="av" style="background:${p.col}">${esc(trS(p.nick).slice(0,1))}${done?'<span class="ok">✓</span>':""}${p.id===top?'<span class="crown">👑</span>':""}</div><span class="nm">${esc(p.nick)}</span><span class="ch">${p.chips}칩${gain?` <em>+${p.last}</em>`:""}</span>${dg?'<span class="dgt">위기</span>':""}</div>`}).join("")}</div>`}
+function seatsHTML(){const al=G.players.filter(p=>p.alive).sort((a,b)=>b.chips-a.chips),elimNext=elimAt(G.ri)&&al.length>=4&&G.phase!=="elim",low=elimNext&&al.length?al[al.length-1].chips:null,top=al.length&&al[0].chips>0?al[0].id:null;return`<div class="seats${G.phase==="lobby"||G.phase==="end"?"":" sm"}${UI.entNow?" enter":""}">${G.players.map((p,pi)=>{const d=G.d||{},done=p.alive&&(G.phase==="play"&&(d.sub&&d.sub[p.id]!=null||d.done&&d.done[p.id])||G.phase==="intro"&&G.rdy&&G.rdy[p.id]),dg=p.alive&&low!=null&&p.chips===low&&G.ri>=0&&al[0].chips>low,gain=(G.phase==="reveal"||G.phase==="mid")&&p.last>0;return`<div class="seat ${p.id===ME.id?"me":""} ${p.alive?"":"out"} ${dg?"dg":""}" data-seat="${p.id}" style="--i:${pi}"><div class="av" style="background:${p.col}">${esc(trS(p.nick).slice(0,1))}${done?'<span class="ok">✓</span>':""}${p.id===top?'<span class="crown">👑</span>':""}</div><span class="nm">${esc(p.nick)}</span><span class="ch">${p.chips}칩${gain?` <em>+${p.last}</em>`:""}</span>${dg?'<span class="dgt">위기</span>':""}</div>`}).join("")}</div>`}
 function topHTML(){const R=RR()||{};return`<div class="top"><a href="/" aria-label="틈새 오락실로">‹ 오락실</a><span class="ttl">두뇌 서바이벌</span><span class="rd">${G.ri>=0&&G.phase!=="end"?`${G.ri+1}/${nr()} 라운드<br>${esc(R.n)}`:""}</span></div>`}
 function timerHTML(){return`<div class="timer"><i id="tbar"></i></div>`}
-function updTimer(){const e=$("#tbar");if(!e||!G||!G.dl)return;const tot=(G.phase==="intro"?T.intro:G.phase==="play"?(G.d.k==="math"?(G.d.dur||T.math):G.d.k==="auc"?T.auc:G.d.k==="min"?T.min:G.d.k==="tt"?T.tt:T.vault):G.phase==="elim"?T.elim:7)*1e3;const left=Math.max(0,G.dl-now());e.style.transform=`scaleX(${Math.min(1,left/tot)})`;const s=$("#tsec");if(s)s.textContent=Math.ceil(left/1e3)+"초";const sec=Math.ceil(left/1e3);if(G.phase==="play"&&sec<=5&&sec>0&&updTimer.last!==sec){updTimer.last=sec;sfx(sec<=2?1200:900,.05,"square",.03)}const cd=$("#cd");if(cd&&G.phase==="intro"){const t=sec<=3&&sec>0?String(sec):"";if(cd.textContent!==t){cd.textContent=t;if(t){cd.classList.remove("pop");void cd.offsetWidth;cd.classList.add("pop");sfx(sec===1?880:660,.07)}}}}
+function updTimer(){const e=$("#tbar");if(!e||!G||!G.dl)return;const tot=(G.phase==="intro"?T.intro:G.phase==="play"?(G.d.k==="math"?(G.d.dur||T.math):T[G.d.k]||T.vault):G.phase==="elim"?T.elim:7)*1e3;const left=Math.max(0,G.dl-now());e.style.transform=`scaleX(${Math.min(1,left/tot)})`;const s=$("#tsec");if(s)s.textContent=Math.ceil(left/1e3)+"초";const sec=Math.ceil(left/1e3);if(G.phase==="play"&&sec<=5&&sec>0&&updTimer.last!==sec){updTimer.last=sec;sfx(sec<=2?1200:900,.05,"square",.03)}const cd=$("#cd");if(cd&&G.phase==="intro"){const t=sec<=3&&sec>0?String(sec):"";if(cd.textContent!==t){cd.textContent=t;if(t){cd.classList.remove("pop");void cd.offsetWidth;cd.classList.add("pop");sfx(sec===1?880:660,.07)}}}}
 const meP=()=>G&&G.players.find(p=>p.id===ME.id);
 let lastKey="";
 function render(){
   if(!G){rxBar();renderHome();return}
-  const key=G.phase+"|"+G.ri+"|"+(G.d&&(G.d.lot||G.d.q||G.d.r))+"|"+(G.d&&G.d.target);
-  if(key!==lastKey){lastKey=key;UI.tok=[];UI.bid=null;UI.pick=null;UI.vc=null;UI.tt=null}
-  if(UI.ri!==G.ri){UI.ri=G.ri;UI.chatOpen=null;UI.rule=false}
+  const key=G.phase+"|"+G.ri+"|"+(G.d&&[G.d.lot,G.d.q,G.d.r,G.d.step,G.d.sp].join())+"|"+(G.d&&G.d.target);
+  if(key!==lastKey){lastKey=key;UI.tok=[];UI.bid=null;UI.pick=null;UI.vc=null;UI.tt=null;UI.tl=null}
+  if(UI.ri!==G.ri){UI.ri=G.ri;UI.chatOpen=null;UI.rule=false;UI.bb=[];UI.memo={}}
   if(G.phase==="lobby"||G.phase==="end")UI.ent=0;UI.entNow=G.phase==="intro"&&G.ri===0&&!UI.ent;if(UI.entNow)UI.ent=1;
   const f=document.activeElement,keepChat=f&&f.id==="cin"?f.value:null;if(keepChat)UI.chatOpen=true;
   let h=topHTML();
@@ -576,12 +610,12 @@ function lobbyHTML(){
   return`${rtt}${NET.solo?"":card||`<p class="note" style="margin-bottom:0">방 코드</p><div class="code">${esc(G.code)}</div><div class="row"><button class="btn" data-a="share">🔗 초대 링크 보내기</button></div>`}
   ${G.pub?`<p class="note" style="color:var(--ink)">🌏 전 세계 공개 방 · <b id="autoc">${Math.max(0,Math.ceil((G.autoAt-now())/1e3))}</b>초 뒤 시작<br><small>사람이 더 오면 같이 하고, 빈자리는 컴퓨터가 채워요</small></p>`:NET.solo?"":`<p class="lcnt"><b>${hum}</b>명 모였어요<small>최대 6명 · 모자란 자리는 컴퓨터가 채워요</small></p>`}
   ${inMe||NET.solo?"":`<p class="spec">자리가 꽉 찼어요 · 빈자리가 나면 바로 들어가요<button type="button" data-a="newroom">새 방 열기</button></p>`}<div class="lobbyseats">${seats.join("")}</div>
-  ${isHost?`<div class="row"><button class="btn" data-a="bots" ${G.players.length>=6?"disabled":""}>컴퓨터로 채우기</button><button class="btn pri" data-a="start">${hum>1?`${hum}명이서 시작하기`:"시작하기"}</button></div><div class="onesel"><span>무엇을 할까요</span><div><button type="button" data-a="one:" class="${G.one?"":"on"}">서바이벌</button>${ONES.map(g=>`<button type="button" data-a="one:${g[0]}" class="${G.one===g[0]?"on":""}">${g[1]}</button>`).join("")}</div></div><p class="note">${G.one?"3라운드 약 4분 · 탈락 없이 칩으로 순위":"5라운드 약 10분 · 2·4라운드 뒤 꼴찌 탈락"}</p>`:`<p class="note">${G.one?`이번 판은 ${(ONES.find(g=>g[0]===G.one)||[])[1]||""}만 해요 · `:""}방장이 시작하기를 기다리는 중…</p>`}`;
+  ${isHost?`<div class="row"><button class="btn" data-a="bots" ${G.players.length>=6?"disabled":""}>컴퓨터로 채우기</button><button class="btn pri" data-a="start">${hum>1?`${hum}명이서 시작하기`:"시작하기"}</button></div><div class="onesel"><span>무엇을 할까요</span><div><button type="button" data-a="one:" class="${G.one?"":"on"}">서바이벌</button>${ONES.map(g=>`<button type="button" data-a="one:${g[0]}" class="${G.one===g[0]?"on":""}">${g[1]}</button>`).join("")}</div></div><p class="note">${G.one?"3라운드 · 탈락 없이 칩으로 순위":"5라운드 약 12분 · 둘이면 1:1 두뇌 게임 · 셋 이상이면 2·4라운드 뒤 꼴찌 탈락"}</p>`:`<p class="note">${G.one?`이번 판은 ${(ONES.find(g=>g[0]===G.one)||[])[1]||""}만 해요 · `:""}방장이 시작하기를 기다리는 중…</p>`}`;
 }
 function nameSheet(){const w=document.createElement("div");w.className="shs";w.innerHTML=`<div class="sb" role="dialog"><h3>${esc(trS("내 이름 바꾸기"))}</h3><p>${esc(trS("2~8자 · 이 방 사람들에게 보여요"))}</p><input class="nsi" maxlength="8" autocomplete="off" value="${esc(ME.nick)}"><button class="cl ok" data-s="ok">${esc(trS("이 이름으로"))}</button><button class="cl" data-s="x" style="margin-top:8px">${esc(trS("닫기"))}</button></div>`;document.body.appendChild(w);const i=w.querySelector("input"),ok=()=>{const n=cleanNick(i.value);if(n.length<2)return toast("이름을 2자 이상 적어 주세요");ME.nick=n;lsSet("hanpan.me.nick",n);act({t:"nick",v:n});w.remove()};setTimeout(()=>{i.focus();i.select()},50);i.onkeydown=e=>{if(e.key==="Enter")ok()};w.addEventListener("click",e=>{if(e.target===w)return w.remove();const b=e.target.closest("[data-s]");if(!b)return;b.dataset.s==="ok"?ok():w.remove()})}
 
-const ONE={math:"숫자 카드로 목표 수 만들기",auc:"같은 값을 걸면 둘 다 꽝",min:"가장 적게 고른 쪽이 승리",vault:"나눌까, 독차지할까",tt:"남들이 고를 숫자를 읽어라"};
-const MINI={math:`<span class="mt">3</span><span class="mo">×</span><span class="mt">4</span><span class="mo">+</span><span class="mt">5</span><span class="mo">=</span><b class="mr">17</b>`,
+const ONE={bb:"스트라이크·볼 힌트로 비밀 숫자 추리",tile:"상대 타일의 색만 보고 수를 읽어라",math:"숫자 카드로 목표 수 만들기",auc:"같은 값을 걸면 둘 다 꽝",min:"가장 적게 고른 쪽이 승리",vault:"나눌까, 독차지할까",tt:"남들이 고를 숫자를 읽어라"};
+const MINI={bb:`<span class="mt">4</span><span class="mt">7</span><span class="mt">2</span><span class="mo">→</span><b class="mr">1S 1B</b>`,tile:`<span class="tk b"></span><span class="mo">vs</span><span class="tk w"></span>`,math:`<span class="mt">3</span><span class="mo">×</span><span class="mt">4</span><span class="mo">+</span><span class="mt">5</span><span class="mo">=</span><b class="mr">17</b>`,
  auc:`<span class="mc x">4</span><span class="mc x">4</span><span class="mc ok">3</span>`,
  min:`<div class="mb"><i></i><i></i><i></i></div><div class="mb"><i></i><i></i></div><div class="mb ok"><i></i></div>`,
  vault:`<span class="mvv">🤝<em>+3</em></span><span class="mo">?</span><span class="mvv">💰<em>+5</em></span>`,
@@ -589,7 +623,7 @@ const MINI={math:`<span class="mt">3</span><span class="mo">×</span><span class
 function railHTML(cur,id){let h="";for(let i=0;i<nr();i++){h+=`<i class="${i===cur?"on":i<cur?"done":""}"></i>`;if(elimAt(i))h+="<s>✕</s>"}return`<div class="rail"${id?` id="${id}"`:""}>${h}</div>`}
 function phaseHTML(){
   const R=RR()||{},d=G.d||{},me=meP(),out=!me||!me.alive;
-  if(G.phase==="intro")return`${timerHTML()}<div class="intro">${railHTML(G.ri)}<div class="no">ROUND ${G.ri+1} / ${nr()}</div><h2>${R.ic} ${esc(R.n)}</h2><div class="mv">${MINI[R.k]||""}</div><p class="one">${R.fin?"마지막 셈 탑 · 칩이 두 배":esc(ONE[R.k]||"")}</p><p class="tip">${esc(R.tip)}</p>${G.ri===0&&R.k==="math"&&!R.fin?`<p class="tip">첫 판은 몸풀기 · 카드 4장 · + − × 만 써요</p>`:""}${elimAt(G.ri)&&alive().length>=4?`<p class="warn">⚠️ 이 라운드가 끝나면 칩 꼴찌가 탈락해요</p>`:""}<div class="cd" id="cd" aria-hidden="true"></div></div>`;
+  if(G.phase==="intro")return`${timerHTML()}<div class="intro">${railHTML(G.ri)}<div class="no">ROUND ${G.ri+1} / ${nr()}</div><h2>${R.ic} ${esc(R.n)}</h2><div class="mv">${MINI[R.k]||""}</div><p class="one">${R.fin?"마지막 셈 탑 · 칩이 두 배":esc(ONE[R.k]||"")}</p><div class="ex">${EX[R.k]||""}</div><p class="tip">${esc(R.tip)}</p>${elimAt(G.ri)&&alive().length>=4?`<p class="warn">⚠️ 이 라운드가 끝나면 칩 꼴찌가 탈락해요</p>`:""}${me&&me.alive?(()=>{const hs=alive().filter(x=>!x.bot),n=hs.filter(x=>G.rdy&&G.rdy[x.id]).length,mine=G.rdy&&G.rdy[ME.id];return`<button class="btn pri rdy" data-a="ready" ${mine?"disabled":""}>${mine?(hs.length>1?`다른 사람 기다리는 중 ${n}/${hs.length}`:"곧 시작해요"):"이해했어요 · 시작하기"}</button>`})():""}<div class="cd" id="cd" aria-hidden="true"></div></div>`;
   if(G.phase==="elim"){const o=G.players.find(p=>p.id===d.out)||{};return`${timerHTML()}<div class="elim"><p class="sub">칩이 가장 적은 사람이 떠나요</p><div class="av" style="background:${o.col}">${esc(trS(o.nick||"?").slice(0,1))}</div><div class="big">${esc(o.nick)} 탈락</div><p class="sub">${o.id===ME.id?"아쉬워요! 끝까지 지켜보며 응원할 수 있어요":"살아남았어요! 다음 라운드로"}</p></div>`}
   if(G.phase==="end")return endHTML();
   if(d.k==="math")return mathHTML(R,d,out);
@@ -597,6 +631,8 @@ function phaseHTML(){
   if(d.k==="min")return minHTML(R,d,out);
   if(d.k==="vault")return vaultHTML(R,d,out);
   if(d.k==="tt")return ttHTML(R,d,out);
+  if(d.k==="bb")return bbHTML(R,d,out);
+  if(d.k==="tile")return tileHTML(R,d,out);
   return"";
 }
 function nameOf(id){const p=G.players.find(x=>x.id===id);return p?p.nick:"?"}
@@ -640,6 +676,35 @@ function ttHTML(R,d,out){
   const my=d.sub&&d.sub[ME.id],v=UI.tt==null?(my!=null?my:33):UI.tt;
   return`${timerHTML()}<p class="ph">${d.r+1}차 · 몇을 고를까?</p><p class="todo">0부터 100 중 하나를 고르세요<small>모두가 고른 평균의 3분의 2에 가까울수록 이겨요 · <span id="tsec"></span></small></p>
   ${out?`<p class="sub">탈락했어요. 지켜보는 중</p>`:`<div class="ttv" id="ttv">${v}</div><input type="range" id="ttr" min="0" max="100" value="${v}" class="ttr"><div class="row" style="margin-top:12px"><button class="btn" data-tt="-1">−1</button><button class="btn pri" data-a="ttsub">${my!=null?"다시 내기":"몰래 내기"}</button><button class="btn" data-tt="1">+1</button></div>${my!=null?`<p class="note">${my}을(를) 냈어요 · 남들은 몰라요</p>`:""}`}${hist?`<div class="res">${hist}</div>`:""}${ruleFold(R)}`}
+function bbHTML(R,d,out){
+  const H=d.hist||{},h=H[ME.id]||[],dn=(d.done||{})[ME.id],left=BBMAX-h.length,row=r=>`<div class="bbr"><span class="bbg">${r.g.split("").map(c=>`<i>${c}</i>`).join("")}</span><span class="bbh">${r.s===3?"<b class='bbw'>정답!</b>":r.s||r.b?`<b class="bs">${r.s}스트라이크</b><b class="bl">${r.b}볼</b>`:`<b class="bo">아웃 · 셋 다 없음</b>`}</span></div>`;
+  const others=alive().filter(p=>p.id!==ME.id).map(p=>{const z=(d.done||{})[p.id],n=(H[p.id]||[]).length;return`<span>${esc(nameOf(p.id))} ${z?`<b>${z.n}번 만에 맞힘</b>`:n+"번 시도"}</span>`}).join("");
+  if(G.phase==="reveal"){const rows=(d.res||[]).slice().sort((a,b)=>b.g-a.g||a.t-b.t);return`<p class="ph">${R.ic} 정답 공개</p><div class="bbg big">${String(d.sec||"").split("").map(c=>`<i>${c}</i>`).join("")}</div><div class="res">${rows.map((r,i)=>`<div class="rr ${i===0&&r.g>0?"win":""}"><span class="dot" style="background:${colOf(r.id)}">${esc(trS(nameOf(r.id)).slice(0,1))}</span><span class="n">${esc(nameOf(r.id))}${r.fast?" ⚡":""}<br><small style="color:var(--mute);font-weight:400">${r.n?r.n+"번 만에 맞혔어요":"못 맞혔어요 · "+r.tries+"번 시도"}</small></span><span class="g">+${r.g}</span></div>`).join("")}</div>`}
+  const cur=UI.bb||[],memo=UI.memo||{};
+  return`${timerHTML()}<p class="ph">비밀 번호 세 자리</p><p class="todo">${dn?`맞혔어요! ${dn.n}번 만에`:`서로 다른 숫자 세 개를 넣어 보세요`}<small>남은 기회 ${Math.max(0,left)}번 · <span id="tsec"></span></small></p>
+  ${out?`<p class="sub">탈락했어요. 지켜보는 중</p>`:dn||left<=0?(dn?"":`<p class="sub">기회를 다 썼어요 · 다른 사람을 기다려요</p>`):`<div class="bbg slot">${[0,1,2].map(k=>`<i class="${cur[k]?"":"e"}">${cur[k]||""}</i>`).join("")}</div>
+  <div class="tiles bbp">${[1,2,3,4,5,6,7,8,9].map(n=>`<button class="tile m${memo[n]||0}" data-bd="${n}" ${cur.includes(n)?"disabled":""}>${n}</button>`).join("")}</div>
+  <div class="row" style="margin-top:10px"><button class="btn" data-bd="back">⌫ 지우기</button><button class="btn pri" data-a="bbsub" ${cur.length<3?"disabled":""}>확인하기</button></div>
+  <p class="memo">메모 <span>${[1,2,3,4,5,6,7,8,9].map(n=>`<button data-bm="${n}" class="m${memo[n]||0}">${n}</button>`).join("")}</span></p><p class="note" style="margin:2px 0 0">메모 숫자를 누를 때마다 ✕ 없음 → ○ 있음 → 지움</p>`}
+  ${h.length?`<div class="bbl">${h.map(row).join("")}</div>`:""}${others?`<p class="oth">${others}</p>`:""}${ruleFold(R)}`;
+}
+function tileHTML(R,d,out){
+  const i=tPair(d,ME.id),tk=(v,show)=>`<span class="tk ${v%2?"w":"b"}">${show?v:""}</span>`,nm=id=>esc(nameOf(id));
+  const sum=(d.pairs||[]).map((pr,j)=>`<div class="rr${d.over&&d.sc[pr[0]]!==d.sc[pr[1]]?"":""}"><span class="n">${nm(pr[0])} <b style="color:var(--gold)">${d.sc[pr[0]]} : ${d.sc[pr[1]]}</b> ${nm(pr[1])}${d.over?`<br><small style="color:var(--mute);font-weight:400">${d.th[j].map(r=>{const a=r.l===pr[0]?r.a:r.b,b=r.l===pr[0]?r.b:r.a;return a+":"+b}).join(" · ")}</small>`:""}</span></div>`).join("")+(d.rest?`<div class="rr"><span class="n">${nm(d.rest)} · 짝이 없어 쉬어요 +3</span></div>`:"");
+  if(G.phase==="reveal")return`<p class="ph">${R.ic} 결과 · 숫자 공개</p><div class="res">${sum}</div>`;
+  if(out||i<0)return`${timerHTML()}<p class="ph">${R.ic} ${R.n}</p><p class="sub">${out?"탈락했어요. 지켜보는 중":d.rest===ME.id?"이번엔 짝이 없어 쉬어요 · +3칩":"지켜보는 중"}</p><div class="res">${sum}</div>${ruleFold(R)}`;
+  const pr=d.pairs[i],opp=pr.find(z=>z!==ME.id),ld=d.lead[i],iL=ld===ME.id,c=d.cur[i]||{},th=d.th[i]||[],hand=d.hand[ME.id]||[];
+  const oppPlayed=th.map(r=>r.l===opp?r.a:r.b),ob=4-oppPlayed.filter(v=>v%2===0).length,ow=3-oppPlayed.filter(v=>v%2).length;
+  const last=th[th.length-1],lastTxt=last?`${th.length}번째 판 · 나 ${tk(last.l===ME.id?last.a:last.b,1)} vs 상대 ${tk(last.l===opp?last.a:last.b,0)} → <b>${last.w===ME.id?"내가 이겼어요":last.w?"상대가 이겼어요":"비겼어요"}</b>`:"";
+  if(G.phase==="mid")return`<p class="ph">${R.ic} ${d.sc[ME.id]} : ${d.sc[opp]}</p><p class="todo tlr">${lastTxt}</p><p class="note">다음 판 준비…</p>`;
+  const my=iL?c.a:c.b,turn=!d.fin[i]&&my==null&&(d.sp==="a"?iL:!iL),col=c.a!=null&&d.sp==="b"&&!iL?(c.a%2?"하양":"검정"):null;
+  const msg=d.fin[i]?"우리 짝은 끝났어요 · 다른 짝을 기다려요":d.sp==="a"?(iL?"내가 먼저 내요 · 타일을 몰래 고르세요":"상대가 먼저 고르는 중…"):(iL?`나는 ${c.a}을(를) 냈어요 · 상대가 고르는 중…`:`상대가 <b>${col}</b>을 냈어요 (${col==="검정"?"0 · 2 · 4 · 6":"1 · 3 · 5"} 중 하나) · 이길 타일을 고르세요`);
+  return`${timerHTML()}<div class="tsb"><span>나 <b>${d.sc[ME.id]}</b></span><em>${Math.min(7,d.step+1)}번째 판 / 7</em><span><b>${d.sc[opp]}</b> ${nm(opp)}</span></div>
+  <p class="todo">${msg}<small><span id="tsec"></span></small></p>${d.sp==="b"&&!iL&&c.a!=null?`<div class="tvs">${tk(c.a,0)}</div>`:""}
+  <div class="th">${[0,1,2,3,4,5,6].map(v=>`<button class="tk ${v%2?"w":"b"} ${UI.tl===v?"on":""}" data-tl="${v}" ${!hand.includes(v)||!turn?"disabled":""}>${v}</button>`).join("")}</div>
+  ${turn?`<button class="btn pri" data-a="tlsub" ${UI.tl==null||!hand.includes(UI.tl)?"disabled":""}>${UI.tl==null?"타일을 고르세요":UI.tl+" 내기"}</button>`:my!=null?`<p class="note">${my}을(를) 냈어요</p>`:""}
+  <p class="oth">상대 남은 타일 · 검정 ${ob}장 · 하양 ${ow}장</p>${lastTxt?`<p class="oth">${lastTxt}</p>`:""}${ruleFold(R)}`;
+}
 function vaultHTML(R,d,out){
   const hist=(d.hist||[]).map((h,i)=>`<div class="rr"><span class="n">${i+1}차 · ${h.out.map(o=>`${esc(nameOf(o.a))} ${o.ca==="steal"?"독차지":"나누기"}(+${o.ga}) vs ${esc(nameOf(o.b))} ${o.cb==="steal"?"독차지":"나누기"}(+${o.gb})`).join(" / ")}${h.rest?` · ${esc(nameOf(h.rest))} 쉼 +2`:""}</span></div>`).join("");
   if(G.phase==="reveal"||G.phase==="mid")return`<p class="ph">${R.ic} 금고가 열렸어요</p><div class="res">${hist}</div>${G.phase==="mid"?`<p class="note">짝을 바꿔 한 번 더…</p>`:""}`;
@@ -690,6 +755,9 @@ function bind(){
   app.querySelectorAll("[data-b]").forEach(b=>b.onclick=()=>{UI.bid=+b.dataset.b;render()});
   app.querySelectorAll("[data-p]").forEach(b=>b.onclick=()=>{UI.pick=+b.dataset.p;act({t:"pick",v:UI.pick});sfx(600,.05)});
   const tr=$("#ttr");tr&&(tr.oninput=()=>{UI.tt=+tr.value;$("#ttv").textContent=UI.tt});app.querySelectorAll("[data-tt]").forEach(b=>b.onclick=()=>{UI.tt=Math.max(0,Math.min(100,(UI.tt==null?+$("#ttr").value:UI.tt)+(+b.dataset.tt)));$("#ttr").value=UI.tt;$("#ttv").textContent=UI.tt});
+  app.querySelectorAll("[data-bd]").forEach(b=>b.onclick=()=>{UI.bb=UI.bb||[];const v=b.dataset.bd;if(v==="back")UI.bb.pop();else if(UI.bb.length<3&&!UI.bb.includes(+v))UI.bb.push(+v);sfx(520,.04);render()});
+  app.querySelectorAll("[data-bm]").forEach(b=>b.onclick=()=>{UI.memo=UI.memo||{};const n=+b.dataset.bm;UI.memo[n]=((UI.memo[n]||0)+1)%3;render()});
+  app.querySelectorAll("[data-tl]").forEach(b=>b.onclick=()=>{UI.tl=+b.dataset.tl;sfx(560,.04);render()});
   app.querySelectorAll("[data-v]").forEach(b=>b.onclick=()=>{UI.vc=b.dataset.v;act({t:"vc",v:UI.vc});sfx(600,.05)});
   app.querySelectorAll("[data-q]").forEach(b=>b.onclick=()=>sayChat(b.dataset.q));app.querySelectorAll("[data-emo]").forEach(b=>b.onclick=()=>sendEmo(b.dataset.emo));
   const cf=$("#cf");cf&&(cf.onsubmit=e=>{e.preventDefault();const i=$("#cin");if(i.value.trim()){sayChat(i.value);i.value=""}});
@@ -699,6 +767,9 @@ function bind(){
 function doA(a){
   if(a&&a.indexOf("one:")===0){if(NET.host&&G&&G.phase==="lobby"){const v=a.slice(4);if(v&&ONES.some(g=>g[0]===v))G.one=v;else delete G.one;push()}return}
   if(a==="brag"){const r=G.players.slice().sort((a,b)=>(b.alive-a.alive)||(b.chips-a.chips)),me=meP(),k=r.indexOf(me)+1,t=`두뇌 서바이벌 ${G.players.length}명 중 ${k}위! (${me?me.chips:0}칩) 나랑 붙어 볼래요?`;shareSheet({head:"결과 자랑하기",title:"두뇌 서바이벌",text:t,url:location.origin+"/brain/",img:location.origin+"/brain/cover.jpg",btn:"나도 도전하기"})}
+  if(a==="ready"){act({t:"ready"});sfx(700,.06);return}
+  if(a==="bbsub"){if((UI.bb||[]).length===3){act({t:"bb",v:UI.bb.join("")});UI.bb=[];sfx(700,.06);render()}return}
+  if(a==="tlsub"){if(UI.tl!=null){act({t:"tile",v:UI.tl});UI.tl=null;sfx(700,.06)}return}
   if(a==="ttsub"){const v=UI.tt==null?+$("#ttr").value:UI.tt;act({t:"tt",v});toast(v+"을(를) 냈어요");sfx(700,.06)}
   if(a==="chat"){UI.chatOpen=!chatOpen();if(UI.chatOpen)UI.unread=0;render();if(UI.chatOpen){const e=$(".chat");e&&!e.classList.contains("sheet")&&e.scrollIntoView({block:"nearest"});const m=$("#rxm");m&&m.classList.remove("on")}}
   if(a==="clr"){UI.tok=[];render()}
@@ -765,7 +836,7 @@ function renderHome(){
   ${r?"":`<div id="rooms"><div class="rmh"><b>열린 방</b><small>불러오는 중…</small></div></div>`}
   ${r?"":`<details class="jfold"><summary>방 코드가 있어요 ›</summary>${join}</details>`}
   ${o&&o.g?`<div class="rec"><div><b>${o.g}</b><small>해 본 판</small></div><div><b>${o.w}</b><small>우승</small></div><div><b>${o.best>6?"-":o.best}</b><small>최고 순위</small></div></div>`:""}
-  <p class="rh">종목 하나만 하기<small>서바이벌에는 이 다섯 가지가 섞여 나와요</small></p>
+  <p class="rh">종목 하나만 하기<small>서바이벌에는 이 일곱 가지가 섞여 나와요</small></p>
   <div class="rsc">${ONES.map(g=>`<button type="button" class="rc" data-one="${g[0]}"><div class="mv">${MINI[g[0]]}</div><b>${g[1]}</b><small>${ONE[g[0]]}</small><em>이것만 하기 ›</em></button>`).join("")}</div>
   <p class="note">5라운드 · 2·4라운드 뒤 칩 꼴찌 탈락 · 방 채팅은 저장되지 않아요</p>
   <p class="foot"><a href="/">틈새 오락실</a> · 설치 없이 바로</p>`;
@@ -780,7 +851,7 @@ function renderHome(){
 }
 render();
 const TRX=[[/이번 판은 (.+?)만 해요 · /g,"This game: $1 only · "],[/(\d+)개 · 눌러서 들어가요/g,"$1 · tap to join"],[/비밀번호 (\d{4})/g,"Password $1"],[/(\d+)명이서 시작하기/g,"Start with $1 players"],[/([A-Z0-9]{4}) 방에 들어가는 중…/g,"Joining room $1…"],[/(\d+)명 모였어요/g,"$1 here"],[/(\d+)칩만 더 있었으면 살아남았어요/g,"Just $1 more chips and you'd have survived"],[/숫자 카드와 기호를 눌러 (-?\d+)에 가까운 식을 만드세요/g,"Tap cards and symbols to get as close to $1 as you can"],[/= (-?[\d.]+) · 목표까지 ([\d.]+)/g,"= $1 · $2 away"],[/= (-?[\d.]+) · 딱 맞아요/g,"= $1 · exact!"],[/평균 ([\d.]+) → 목표/g,"avg $1 → target"],[/(\d+)판 · 우승 (\d+)번 · 최고 (\d+)위/g,"$1 games · $2 wins · best #$3"],[/지금 (\d+)명 접속 중/g,"$1 online now"],[/ · 열린 방 (\d+)개/g," · $1 open rooms"],[/(\d+)명 중 (\d+)위!/g,"#$2 of $1!"],[/(\d+)명 중 (\d+)위/g,"#$2 of $1"],[/내 순위 (\d+)위/g,"My rank #$1"],[/(\d+)\/(\d+) 라운드/g,"Round $1/$2"],[/(\d+)번 상품 · (\d+)칩/g,"Lot $1 · $2 chips"],[/(\d+)번 상품 (\d+)칩/g,"Lot $1 · $2"],[/(\d+)번 상품/g,"Lot $1"],[/(\d+)차 금고/g,"Vault round $1"],[/(\d+)차 ·/g,"Round $1 ·"],[/질문 (\d+) \/ 3/g,"Question $1 / 3"],[/(\d+)초/g,"$1s"],[/(\d+)칩/g,"$1 chips"],[/(\d+)개 걸었어요/g,"Bet $1"],[/(\d+)명/g,"$1"]];
-const EN={"종목 하나만 하기":"Play just one game","서바이벌에는 이 다섯 가지가 섞여 나와요":"Survival mixes these five","이것만 하기 ›":"Just this ›","무엇을 할까요":"What to play","서바이벌":"Survival","3라운드 약 4분 · 탈락 없이 칩으로 순위":"3 rounds, about 4 min · no knockouts, ranked by chips","명 모였어요":" here","닫기":"Close","게임 중 · 구경하다 다음 판에 들어가요":"In game · watch, then join the next one","비밀번호 방 · ":"Password · ","전 세계 빠른 방":"Quick world room","비밀번호가 맞지 않아요":"Wrong password","방 목록에 보이는 방":"Listed in open rooms","열린 방":"Open rooms","불러오는 중…":"Loading…","골라서 들어가는 방 목록":"Pick a room and jump in","지금 열린 방이 없어요":"No open rooms right now","방을 만들면 여기에 보여요":"Make one and it shows up here","비밀번호 방":"Password room","👥 방 만들기":"👥 Make a room","방 만들기":"Make a room","친구 초대 · 비밀번호 방":"Invite friends · password room","방을 열고 친구를 부르거나, 목록에서 사람을 기다려요":"Open a room and invite friends, or wait for people from the list","방 이름":"Room name","누구나":"Anyone","방 목록에 보여요":"Shown in the list","아는 사람만 들어와요":"Only those who know it","링크로만":"Link only","목록에 안 보여요":"Hidden from the list","비밀번호 숫자 4자리를 넣어 주세요":"Enter a 4-digit password","방이 방금 닫혔어요":"That room just closed","링크로만 들어오는 방":"Link-only room","대기 중":"Waiting","비밀번호":"Password","다른 사람들이 푸는 걸 지켜봐요":"Watch the others solve it","지켜보는 중":"Watching","최대 6명 · 모자란 자리는 컴퓨터가 채워요":"Up to 6 · bots fill empty seats","나 · 이름 바꾸기":"Me · rename","자리가 꽉 찼어요 · 빈자리가 나면 바로 들어가요":"Room is full · you'll join when a seat opens","새 방 열기":"Open a new room","구경 중 · 이번 판이 끝나면 빈자리에 들어가요":"Watching · you'll join when this game ends","5라운드 약 10분 · 2·4라운드 뒤 꼴찌 탈락":"5 rounds, about 10 min · last place drops out after rounds 2 and 4","내 이름 바꾸기":"Change my name","2~8자 · 이 방 사람들에게 보여요":"2–8 characters · shown to this room","이 이름으로":"Use this name","방을 열었어요 · 같은 링크로 친구가 들어와요":"Room opened · friends can join with the same link","두뇌 서바이벌 같이 해요! 누르면 바로 입장 · 방 코드 ":"Play Brain Survival with me! Tap to join · room code ","동점이었는데 아깝게 밀렸어요":"It was a tie — you lost on the tiebreak","계산 · 눈치 · 배신. 꼴찌부터 한 명씩 떨어져요":"Math · mind games · betrayal. Last place drops out, one by one","컴퓨터 5명과 한 판 · 10분 안쪽":"One game vs 5 bots · under 10 min","바로 시작":"Play now","🌏 전 세계 대결":"🌏 World match","👥 친구랑 하기":"👥 With friends","방 만들고 링크 보내기":"Make a room, send the link","방 코드가 있어요 ›":"I have a room code ›","초대받은 방이 있어요":"You've been invited to a room","내 이름 (2~8자)":"Your name (2–8 chars)","내 이름":"My name","해 본 판":"games","최고 순위":"best rank","이런 판이 섞여 나와요":"Rounds you'll face","5라운드 · 2·4라운드 뒤 칩 꼴찌 탈락 · 방 채팅은 저장되지 않아요":"5 rounds · fewest chips drops out after rounds 2 and 4 · room chat isn't saved","1라운드 · 셈 탑":"Round 1 · Math Tower","2라운드 · 눈치 경매":"Round 2 · Secret Auction","3라운드 · 다수결 함정":"Round 3 · Minority Trap","4라운드 · 금고 거래":"Round 4 · Vault Deal","결승 · 칩이 두 배":"Final · double chips","칩 꼴찌 탈락":"Fewest chips — out","마지막 한 명 · 이번엔 내 차례":"Last one standing · your turn next","마지막 셈 탑 · 칩이 두 배":"Final Math Tower · double chips","반응 보내기":"Send a reaction","숫자 카드로 목표 수에 가장 가까운 식을 만드세요. 카드는 한 번씩만 쓸 수 있고, 다 안 써도 돼요.":"Build an expression as close to the target as you can with the number cards. Each card can be used once — no need to use them all.","숫자 카드로 목표 수 만들기":"Hit the target with number cards","예) 카드 3 · 4 · 5, 목표 17 → 3 × 4 + 5 = 17":"e.g. cards 3 · 4 · 5, target 17 → 3 × 4 + 5 = 17","첫 판은 몸풀기 · 카드 4장 · + − × 만 써요":"Warm-up round · 4 cards · only + − ×","가까울수록 높은 점수":"closer scores higher","여기에 식이 보여요":"Your expression appears here","식을 마저 채워 주세요":"finish the expression","규칙 보기 ›":"Rules ›","💬 채팅":"💬 Chat","채팅 접기":"Hide chat","😀 반응 보내기":"😀 React","접기":"Hide","동전을 몇 개 걸지 고르세요":"Choose how many coins to bid","가장 높게 건 한 명이 가져가요 · 같은 값끼리는 무효":"Highest single bid wins · equal bids cancel","남들이 덜 고를 것 같은 쪽을 고르세요":"Pick what you think the fewest will choose","가장 적은 사람이 고른 쪽이 이겨요 ·":"The least-picked option wins ·","0부터 100 중 하나를 고르세요":"Pick a number from 0 to 100","모두가 고른 평균의 3분의 2에 가까울수록 이겨요 ·":"Closest to 2/3 of the group average wins ·","나누기와 독차지 중 하나를 몰래 고르세요":"Secretly choose Split or Steal","· 채팅으로 약속할 수 있어요":"· you can make a deal in chat","위기":"RISK","⚠️ 이 라운드가 끝나면 칩 꼴찌가 탈락해요":"⚠️ After this round, the player with the fewest chips is out","3분의 2 맞히기":"Guess 2/3","0부터 100 사이 숫자를 몰래 고르세요. 모두가 고른 숫자 평균의 3분의 2에 가장 가까운 사람이 이겨요. 남들은 몇을 고를까요?":"Secretly pick a number from 0 to 100. Closest to 2/3 of everyone's average wins. What will others pick?","가장 가까운 사람 +5칩 · 두 번째 +3칩 · 세 번째 +1칩 · 두 번":"Closest +5 · second +3 · third +1 · twice","평균의 3분의 2에 가장 가까운 사람이 이겨요":"Closest to 2/3 of the average wins","몇을 고를까?":"Pick a number","모두 고른 숫자 평균의":"Closest to","3분의 2":"2/3","에 가장 가까우면 승리":" of everyone's average wins","몰래 내기":"Submit secretly","다시 내기":"Change","을(를) 냈어요 · 남들은 몰라요":" submitted · nobody else knows","을(를) 냈어요":" submitted","한 번 더…":"Once more…","라운드 섞기":"Random round","남들이 고를 숫자를 읽어라":"Read what number others will pick","내 기록":"My record","우승":"wins","최고":"best","6명 중 마지막 1명":"Last one of six","계산 · 눈치 · 배신. 10분 안에 끝나는 두뇌 싸움":"Math, bluffing, betrayal. A 10-minute battle of wits","결승":"Final","탈락":"OUT","접속자 확인 중…":"Checking who's online…","🌏 전 세계 빠른 대결":"🌏 Quick match (worldwide)","👥 친구랑 방 만들기":"👥 Room with friends","숫자 6장으로 목표 수 만들기":"Hit the target with 6 numbers","같은 값을 걸면 둘 다 꽝":"Same bid? Both lose","가장 적게 고른 쪽이 승리":"The least-picked option wins","나눌까, 독차지할까":"Split or steal?","전 세계에서 상대를 찾는 중…":"Finding players worldwide…","🌏 전 세계 공개 방 · ":"🌏 Public room · starts in ","초 뒤 시작":"s","사람이 더 오면 같이 하고, 빈자리는 컴퓨터가 채워요":"More people can join; bots fill empty seats","공유하기":"Share","친구 부르기":"Invite friends","결과 자랑하기":"Share my result","카카오톡":"KakaoTalk","링크 복사":"Copy link","문자":"SMS","다른 앱":"Other apps","같이 하기":"Play together","나도 도전하기":"Challenge me","복사했어요! 카카오톡 대화방에 붙여넣기 하면 돼요":"Copied! Paste it into a chat","방장이 나가서 내가 이어받았어요":"The host left — you are the host now","방장이 나갔어요 · 다른 사람이 이어받는 중…":"The host left · someone is taking over…","두뇌 서바이벌 — 틈새 오락실":"Brain Survival — BREAK Pocket","두뇌 서바이벌":"Brain Survival","틈새 오락실":"BREAK Pocket","‹ 오락실":"‹ Arcade","최대 6명 · 5라운드 · 라운드마다 꼴찌는 탈락":"Up to 6 · 5 rounds · last place is eliminated",
+const EN={"종목 하나만 하기":"Play just one game","서바이벌에는 이 일곱 가지가 섞여 나와요":"Survival mixes these seven","이것만 하기 ›":"Just this ›","무엇을 할까요":"What to play","서바이벌":"Survival","3라운드 약 4분 · 탈락 없이 칩으로 순위":"3 rounds, about 4 min · no knockouts, ranked by chips","명 모였어요":" here","닫기":"Close","게임 중 · 구경하다 다음 판에 들어가요":"In game · watch, then join the next one","비밀번호 방 · ":"Password · ","전 세계 빠른 방":"Quick world room","비밀번호가 맞지 않아요":"Wrong password","방 목록에 보이는 방":"Listed in open rooms","열린 방":"Open rooms","불러오는 중…":"Loading…","골라서 들어가는 방 목록":"Pick a room and jump in","지금 열린 방이 없어요":"No open rooms right now","방을 만들면 여기에 보여요":"Make one and it shows up here","비밀번호 방":"Password room","👥 방 만들기":"👥 Make a room","방 만들기":"Make a room","친구 초대 · 비밀번호 방":"Invite friends · password room","방을 열고 친구를 부르거나, 목록에서 사람을 기다려요":"Open a room and invite friends, or wait for people from the list","방 이름":"Room name","누구나":"Anyone","방 목록에 보여요":"Shown in the list","아는 사람만 들어와요":"Only those who know it","링크로만":"Link only","목록에 안 보여요":"Hidden from the list","비밀번호 숫자 4자리를 넣어 주세요":"Enter a 4-digit password","방이 방금 닫혔어요":"That room just closed","링크로만 들어오는 방":"Link-only room","대기 중":"Waiting","비밀번호":"Password","다른 사람들이 푸는 걸 지켜봐요":"Watch the others solve it","지켜보는 중":"Watching","최대 6명 · 모자란 자리는 컴퓨터가 채워요":"Up to 6 · bots fill empty seats","나 · 이름 바꾸기":"Me · rename","자리가 꽉 찼어요 · 빈자리가 나면 바로 들어가요":"Room is full · you'll join when a seat opens","새 방 열기":"Open a new room","구경 중 · 이번 판이 끝나면 빈자리에 들어가요":"Watching · you'll join when this game ends","5라운드 약 10분 · 2·4라운드 뒤 꼴찌 탈락":"5 rounds, about 10 min · last place drops out after rounds 2 and 4","내 이름 바꾸기":"Change my name","2~8자 · 이 방 사람들에게 보여요":"2–8 characters · shown to this room","이 이름으로":"Use this name","방을 열었어요 · 같은 링크로 친구가 들어와요":"Room opened · friends can join with the same link","두뇌 서바이벌 같이 해요! 누르면 바로 입장 · 방 코드 ":"Play Brain Survival with me! Tap to join · room code ","동점이었는데 아깝게 밀렸어요":"It was a tie — you lost on the tiebreak","계산 · 눈치 · 배신. 꼴찌부터 한 명씩 떨어져요":"Math · mind games · betrayal. Last place drops out, one by one","컴퓨터 5명과 한 판 · 10분 안쪽":"One game vs 5 bots · under 10 min","바로 시작":"Play now","🌏 전 세계 대결":"🌏 World match","👥 친구랑 하기":"👥 With friends","방 만들고 링크 보내기":"Make a room, send the link","방 코드가 있어요 ›":"I have a room code ›","초대받은 방이 있어요":"You've been invited to a room","내 이름 (2~8자)":"Your name (2–8 chars)","내 이름":"My name","해 본 판":"games","최고 순위":"best rank","이런 판이 섞여 나와요":"Rounds you'll face","5라운드 · 2·4라운드 뒤 칩 꼴찌 탈락 · 방 채팅은 저장되지 않아요":"5 rounds · fewest chips drops out after rounds 2 and 4 · room chat isn't saved","1라운드 · 셈 탑":"Round 1 · Math Tower","2라운드 · 눈치 경매":"Round 2 · Secret Auction","3라운드 · 다수결 함정":"Round 3 · Minority Trap","4라운드 · 금고 거래":"Round 4 · Vault Deal","결승 · 칩이 두 배":"Final · double chips","칩 꼴찌 탈락":"Fewest chips — out","마지막 한 명 · 이번엔 내 차례":"Last one standing · your turn next","마지막 셈 탑 · 칩이 두 배":"Final Math Tower · double chips","반응 보내기":"Send a reaction","숫자 카드로 목표 수에 가장 가까운 식을 만드세요. 카드는 한 번씩만 쓸 수 있고, 다 안 써도 돼요.":"Build an expression as close to the target as you can with the number cards. Each card can be used once — no need to use them all.","숫자 카드로 목표 수 만들기":"Hit the target with number cards","예) 카드 3 · 4 · 5, 목표 17 → 3 × 4 + 5 = 17":"e.g. cards 3 · 4 · 5, target 17 → 3 × 4 + 5 = 17","첫 판은 몸풀기 · 카드 4장 · + − × 만 써요":"Warm-up round · 4 cards · only + − ×","가까울수록 높은 점수":"closer scores higher","여기에 식이 보여요":"Your expression appears here","식을 마저 채워 주세요":"finish the expression","규칙 보기 ›":"Rules ›","💬 채팅":"💬 Chat","채팅 접기":"Hide chat","😀 반응 보내기":"😀 React","접기":"Hide","동전을 몇 개 걸지 고르세요":"Choose how many coins to bid","가장 높게 건 한 명이 가져가요 · 같은 값끼리는 무효":"Highest single bid wins · equal bids cancel","남들이 덜 고를 것 같은 쪽을 고르세요":"Pick what you think the fewest will choose","가장 적은 사람이 고른 쪽이 이겨요 ·":"The least-picked option wins ·","0부터 100 중 하나를 고르세요":"Pick a number from 0 to 100","모두가 고른 평균의 3분의 2에 가까울수록 이겨요 ·":"Closest to 2/3 of the group average wins ·","나누기와 독차지 중 하나를 몰래 고르세요":"Secretly choose Split or Steal","· 채팅으로 약속할 수 있어요":"· you can make a deal in chat","위기":"RISK","⚠️ 이 라운드가 끝나면 칩 꼴찌가 탈락해요":"⚠️ After this round, the player with the fewest chips is out","3분의 2 맞히기":"Guess 2/3","0부터 100 사이 숫자를 몰래 고르세요. 모두가 고른 숫자 평균의 3분의 2에 가장 가까운 사람이 이겨요. 남들은 몇을 고를까요?":"Secretly pick a number from 0 to 100. Closest to 2/3 of everyone's average wins. What will others pick?","가장 가까운 사람 +5칩 · 두 번째 +3칩 · 세 번째 +1칩 · 두 번":"Closest +5 · second +3 · third +1 · twice","평균의 3분의 2에 가장 가까운 사람이 이겨요":"Closest to 2/3 of the average wins","몇을 고를까?":"Pick a number","모두 고른 숫자 평균의":"Closest to","3분의 2":"2/3","에 가장 가까우면 승리":" of everyone's average wins","몰래 내기":"Submit secretly","다시 내기":"Change","을(를) 냈어요 · 남들은 몰라요":" submitted · nobody else knows","을(를) 냈어요":" submitted","한 번 더…":"Once more…","라운드 섞기":"Random round","남들이 고를 숫자를 읽어라":"Read what number others will pick","내 기록":"My record","우승":"wins","최고":"best","6명 중 마지막 1명":"Last one of six","계산 · 눈치 · 배신. 10분 안에 끝나는 두뇌 싸움":"Math, bluffing, betrayal. A 10-minute battle of wits","결승":"Final","탈락":"OUT","접속자 확인 중…":"Checking who's online…","🌏 전 세계 빠른 대결":"🌏 Quick match (worldwide)","👥 친구랑 방 만들기":"👥 Room with friends","숫자 6장으로 목표 수 만들기":"Hit the target with 6 numbers","같은 값을 걸면 둘 다 꽝":"Same bid? Both lose","가장 적게 고른 쪽이 승리":"The least-picked option wins","나눌까, 독차지할까":"Split or steal?","전 세계에서 상대를 찾는 중…":"Finding players worldwide…","🌏 전 세계 공개 방 · ":"🌏 Public room · starts in ","초 뒤 시작":"s","사람이 더 오면 같이 하고, 빈자리는 컴퓨터가 채워요":"More people can join; bots fill empty seats","공유하기":"Share","친구 부르기":"Invite friends","결과 자랑하기":"Share my result","카카오톡":"KakaoTalk","링크 복사":"Copy link","문자":"SMS","다른 앱":"Other apps","같이 하기":"Play together","나도 도전하기":"Challenge me","복사했어요! 카카오톡 대화방에 붙여넣기 하면 돼요":"Copied! Paste it into a chat","방장이 나가서 내가 이어받았어요":"The host left — you are the host now","방장이 나갔어요 · 다른 사람이 이어받는 중…":"The host left · someone is taking over…","두뇌 서바이벌 — 틈새 오락실":"Brain Survival — BREAK Pocket","두뇌 서바이벌":"Brain Survival","틈새 오락실":"BREAK Pocket","‹ 오락실":"‹ Arcade","최대 6명 · 5라운드 · 라운드마다 꼴찌는 탈락":"Up to 6 · 5 rounds · last place is eliminated",
 "셈 탑 결승":"Math Tower Final","셈 탑":"Math Tower","눈치 경매":"Secret Auction","다수결 함정":"Minority Trap","금고 거래":"Vault Deal",
 "같은 숫자 카드 6장으로 목표 수를 만드는 식을 세우세요. 카드마다 한 번씩만 쓸 수 있어요.":"Use the 6 shared number cards to build an expression that hits the target. Each card can be used once.",
 "딱 맞히면 6칩 · 가까울수록 칩 · 가장 빨리 맞힌 사람 +2칩":"Exact = 6 chips · closer earns more · fastest exact +2",
