@@ -9,7 +9,7 @@
 <meta property="og:title" content="첨벙 대작전 — 틈새 오락실">
 <meta property="og:description" content="최대 6명 물풍선 대전 · 아이템 · 마지막 한 명이 승리">
 <meta property="og:image" content="https://breakpocket.com/pop/cover.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:type" content="website"><meta property="og:url" content="https://breakpocket.com/pop/"><meta name="twitter:card" content="summary_large_image">
-<meta name="theme-color" content="#123247">
+<meta name="theme-color" content="#F6CF45">
 <link rel="icon" href="/icon-192.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -90,7 +90,51 @@ input.in{min-height:50px;border-radius:14px;border:1px solid var(--line);backgro
 .foot{color:var(--mute);font-size:12px;text-align:center;margin-top:16px}.foot a{color:var(--mute)}
 @media (min-width:900px){.pad{display:none}}
 </style>
-</head>
+<style id="arc">
+:root{--bg:#F6CF45;--card:#fff;--line:#1C2B6E;--ink:#1C2B6E;--mute:#5a628c;--gold:#F7C531;--coral:#e8434e;--ol:#1C2B6E;--az:#2F7DE1}
+html,body{background:#F6CF45}
+body{background:repeating-linear-gradient(135deg,rgba(255,255,255,.16) 0 26px,rgba(255,255,255,0) 26px 52px) #F6CF45}
+.top a{color:var(--ink);font-weight:800}.top .st{color:var(--ink);font-weight:800}
+.hero h1{background:none;-webkit-background-clip:border-box;background-clip:border-box;color:var(--ink);text-shadow:0 4px 0 #fff;letter-spacing:.5px}
+.hero p{color:#2b3463;font-weight:700}
+.how div,.itm-g div,.chc,.rul,.items div,.ls{background:#fff;border:2.5px solid var(--ol);box-shadow:0 3px 0 var(--ol)}
+.how div,.itm-g div,.items div{color:#4a5380}
+.itm-h,.dfr span,.field label{color:var(--ink);font-weight:900}
+.chc h4 small{color:#1f5fc8}.chc .sti{color:var(--ink)}
+.dt i,.chc .lg i{background:#e3e6f2}.dt i.s,.chc .lg i.s{background:var(--gold);box-shadow:inset 0 0 0 1.5px var(--ol)}.dt i.c,.chc .lg i.c{background:#fff;box-shadow:inset 0 0 0 1.5px #9aa0bd;opacity:1}
+.rul summary::after{color:var(--ink)}.rul li span{color:#4a5380}
+input.in{background:#fff;border:2.5px solid var(--ol);color:var(--ink);font-weight:700}
+input.in:focus{outline:0;box-shadow:0 0 0 3px #fff}
+.btn{background:#fff;border:2.5px solid var(--ol);box-shadow:0 4px 0 var(--ol);color:var(--ink)}
+.btn:active{transform:translateY(2px);box-shadow:0 2px 0 var(--ol)}
+.btn.pri{background:var(--az);color:#fff;border:3px solid var(--ol);box-shadow:0 5px 0 var(--ol),inset 0 4px 0 rgba(255,255,255,.3);font-family:"Black Han Sans","Noto Sans KR",sans-serif;font-weight:400;font-size:20px;letter-spacing:.4px}
+.btn.gold{background:var(--gold);color:var(--ink);border:3px solid var(--ol);box-shadow:0 5px 0 var(--ol);font-family:"Black Han Sans","Noto Sans KR",sans-serif;font-weight:400;font-size:19px}
+.note{color:#2b3463;font-weight:600}.won{color:#2b3463;font-weight:800}.won b{color:var(--ink)}
+.dfr button,.maps button{background:#fff;border:2.5px solid var(--ol);color:#5a628c;font-weight:900}
+.dfr button.on,.maps button.on{background:var(--az);border-color:var(--ol);color:#fff;box-shadow:0 3px 0 var(--ol)}
+.chs button{background:#fff;border:2.5px solid var(--ol)}
+.chs button.on{background:var(--gold);border-color:var(--ol);box-shadow:0 3px 0 var(--ol)}
+.code{color:var(--ink);text-shadow:0 3px 0 #fff}
+.ls.empty{border-style:dashed;box-shadow:none;background:rgba(255,255,255,.55);color:#5a628c}.ls small{color:#5a628c}
+.stt th{color:#5a628c}.stt td{border-top:2px solid #e3e6f2}.stt tr.me td{color:#1f5fc8;font-weight:900}
+.foot,.foot a{color:#4a5380;font-weight:600}
+.toast{background:#1C2B6E;color:#fff;border:2.5px solid #0c1238;font-weight:800}
+.pick{background:#fff;color:#1C2B6E;border:2.5px solid #1C2B6E;box-shadow:0 4px 0 #1C2B6E;font-weight:800}
+/* 게임 화면: 남색 오락기 판 */
+#game{--ink:#fff;--mute:#9fb2ea;--card:#0d1640;--line:#0a1030;background:repeating-linear-gradient(135deg,rgba(255,255,255,.05) 0 26px,rgba(255,255,255,0) 26px 52px) #1C2B6E;color:#fff}
+.hud .pl span{background:#0d1640;border:2px solid #0a1030;color:#fff;font-weight:700}
+.hud .tm{color:#F7C531}
+.hud .x{background:#fff;color:#1C2B6E;border:2.5px solid #0a1030;box-shadow:0 3px 0 #0a1030;font-weight:900}
+.mystat span{background:#0d1640;border:2px solid #0a1030;color:#fff}.mystat b{color:#F7C531}
+#cv{box-shadow:0 0 0 4px #F7C531,0 0 0 7px #0a1030,0 7px 0 7px #0a1030;border-radius:10px}
+.joy{background:#0d1640;border:3px solid #0a1030;box-shadow:inset 0 4px 0 rgba(0,0,0,.3)}
+.joy i{background:#e8434e;border:3px solid #0a1030;box-sizing:border-box;box-shadow:inset 0 5px 0 rgba(255,255,255,.35)}
+.boom{background:#F7C531;color:#1C2B6E;border:3.5px solid #0a1030;box-shadow:0 6px 0 #0a1030,inset 0 6px 0 rgba(255,255,255,.45)}
+.boom:active{box-shadow:0 3px 0 #0a1030,inset 0 6px 0 rgba(255,255,255,.45)}
+.cd{text-shadow:0 6px 0 #0a1030}
+.over{background:rgba(12,18,56,.75)}
+.over .box{--ink:#1C2B6E;--mute:#5a628c;--card:#fff;--line:#1C2B6E;background:#fff;color:#1C2B6E;border:3px solid #1C2B6E;box-shadow:0 6px 0 #0a1030}
+</style></head>
 <body>
 <div class="wrap" id="app"></div>
 <div id="game"><div class="hud"><div class="pl" id="hpl"></div><div class="tm" id="htm">3:00</div><button class="x" id="hx" aria-label="나가기">✕</button></div>
