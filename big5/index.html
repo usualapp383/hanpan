@@ -91,7 +91,17 @@ details.fold{margin:14px 0}details.fold summary{list-style:none;cursor:pointer;f
 @media print{.top,.btn,.row,.more,#toast{display:none!important}.fc{display:block!important}body{background:#fff}.card{break-inside:avoid}}
 @media (prefers-reduced-motion:reduce){*{transition:none!important}}
 </style>
-</head>
+<style id="arc">
+:root{--bg:#F4F1E8;--card:#fff;--line:rgba(28,43,110,.22);--ink:#1C2B6E;--mute:#5a628c;--acc:#1f5fc8;--O:#5B3FD9}
+html,body{background:#F4F1E8;color:#1C2B6E}
+.card,.sec{border:2px solid #1C2B6E!important;box-shadow:0 3px 0 #1C2B6E}
+.btn{border:2.5px solid #1C2B6E!important;box-shadow:0 4px 0 #1C2B6E;color:#1C2B6E}
+.btn:active{transform:translateY(2px);box-shadow:0 2px 0 #1C2B6E}
+.btn.pri,.pri{background:#2F7DE1!important;color:#fff!important;border:3px solid #1C2B6E!important;box-shadow:0 5px 0 #1C2B6E,inset 0 4px 0 rgba(255,255,255,.3)!important}
+.kick{border:2px solid #1C2B6E;color:#1C2B6E;background:#FFF1B8}
+.top a{color:#1C2B6E;font-weight:800}
+.toast{background:#1C2B6E!important;color:#fff!important}
+</style></head>
 <body>
 <div class="wrap" id="app"></div>
 <div class="toast" id="toast" role="status"></div>
