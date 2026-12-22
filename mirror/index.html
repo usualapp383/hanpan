@@ -3,11 +3,11 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>친구가 보는 나 — 내가 보는 나와 얼마나 닮았을까 · 틈새 오락실</title>
-<meta name="description" content="내가 보는 나와 친구가 보는 나를 겹쳐 보는 1분 성격 비교. 열 가지 물음에 내가 먼저 답하고, 친구가 같은 물음에 나에 대해 답하면 닮은 곳과 다른 곳이 한눈에 보여요. 가입 없이, 서버 저장 없이.">
+<title>친구가 보는 나 — 내 사용 설명서, 친구는 몇 개나 맞힐까 · 틈새 오락실</title>
+<meta name="description" content="약속 30분 전, 속상한 날, 생일… 스무 가지 장면에 답해 ‘내 사용 설명서’를 만들고, 친구가 몇 장면이나 맞히는지 보는 검사. 서로 맞혀 보면 서로 사용법과 궁합 점수까지. 가입 없이, 서버 저장 없이.">
 <link rel="canonical" href="https://breakpocket.com/mirror/">
-<meta property="og:title" content="친구가 보는 나 — 내가 보는 나와 얼마나 닮았을까">
-<meta property="og:description" content="1분만 답해 줘. 내가 보는 나랑 네가 보는 나, 겹쳐 보자.">
+<meta property="og:title" content="친구가 보는 나 — 내 사용 설명서, 너는 몇 개나 맞힐까">
+<meta property="og:description" content="스무 장면, 3분. “나라면 어떻게 할까?”를 맞혀 봐.">
 <meta property="og:image" content="https://breakpocket.com/mirror/cover.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:type" content="website"><meta property="og:url" content="https://breakpocket.com/mirror/"><meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#F6CF45">
 <link rel="icon" href="/icon-192.png">
@@ -112,6 +112,43 @@ details.how summary{cursor:pointer;font-weight:900;color:var(--ol);list-style:no
 details.how p{margin-top:7px}details.how a{color:var(--ol)}
 .toast{position:fixed;left:50%;bottom:calc(26px + env(safe-area-inset-bottom,0px));transform:translateX(-50%);background:var(--ol);color:#fff;font-weight:800;font-size:14.5px;padding:11px 18px;border-radius:14px;border:2.5px solid #fff;z-index:9;max-width:88vw;text-align:center}
 .foot{text-align:center;margin-top:20px;font-size:12.5px;font-weight:600;color:#3b4580}
+/* 장면 */
+.pg i{height:10px;overflow:hidden;padding:0}.pg u{display:block;height:100%;background:var(--ol);text-decoration:none}
+.qh{display:flex;justify-content:space-between;align-items:center;gap:8px}
+.chp{font-size:12.5px;font-weight:900;border:2px solid var(--ol);border-radius:999px;padding:2px 10px;background:var(--yl)}
+.stem{font-family:"Black Han Sans","Noto Sans KR",sans-serif;font-weight:400;font-size:24px;line-height:1.3;margin:14px 0 6px;text-wrap:balance}
+.asks{font-size:15px;font-weight:900;color:var(--az)}
+.ops{display:flex;flex-direction:column;gap:10px;margin-top:16px}
+.op{display:flex;align-items:center;gap:11px;width:100%;text-align:left;font:inherit;font-weight:800;font-size:16.5px;line-height:1.35;color:var(--ol);background:var(--cr);border:2.5px solid var(--ol);border-radius:16px;padding:13px 13px;box-shadow:0 4px 0 var(--ol);cursor:pointer}
+.op:active{transform:translateY(2px);box-shadow:0 2px 0 var(--ol)}
+.op b{flex:none;width:30px;height:30px;border-radius:50%;background:#fff;border:2.5px solid var(--ol);display:flex;align-items:center;justify-content:center;font-size:13px;font-weight:900;color:var(--ol)}
+.op.on{background:var(--az);color:#fff}.op:focus-visible,.pkb:focus-visible,.rk:focus-visible{outline:3px solid var(--yl);outline-offset:2px}
+.pk{display:grid;grid-template-columns:1fr 1fr;gap:9px;margin-top:14px}
+.pkb{font:inherit;font-weight:800;font-size:15px;line-height:1.3;color:var(--ol);background:var(--cr);border:2.5px solid var(--ol);border-radius:14px;padding:12px 8px;min-height:52px;box-shadow:0 3px 0 var(--ol);cursor:pointer}
+.pkb.on{background:var(--yl)}
+/* 설명서 */
+.chh{font-size:14px;font-weight:900;margin:18px 0 2px;padding:3px 10px;display:inline-block;background:var(--yl);border:2px solid var(--ol);border-radius:999px}
+.ln{padding:11px 0;border-top:2px dashed #d3d7e8}.chh+.ln{border-top:0}
+.ln small,.sm3 small,.dst{display:block;font-size:13px;font-weight:700;color:var(--mu);line-height:1.35}
+.ln>b{display:block;font-size:16px;font-weight:900;line-height:1.35;margin-top:2px}
+.dst{margin:0 0 10px;font-size:14px;color:var(--ol);font-weight:900}
+.tg{display:inline-block;font-style:normal;font-size:12.5px;font-weight:800;line-height:1.35;border-radius:8px;padding:2px 8px;margin-top:6px;border:2px solid var(--ol)}
+.tg.ok{background:var(--mix)}.tg.no{background:#fff}.tg.nw{background:var(--yl)}
+.more{font-size:13.5px;font-weight:700;color:var(--mu);margin-top:10px;text-align:center}
+.capb{font-size:15px;font-weight:700;color:#3b4580}
+.stcs{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
+.stc{font-size:15px;font-weight:900;border:2.5px solid var(--ol);border-radius:999px;padding:6px 13px;background:var(--cr);box-shadow:0 3px 0 var(--ol)}
+.stc.s{background:var(--mix)}.stc.n{background:var(--yl)}.stc em{font-style:normal;font-size:12.5px;margin-left:5px}
+.stc.mini{display:inline-block;width:14px;height:14px;padding:0;box-shadow:none;border-width:2px;vertical-align:-2px;margin-right:5px}
+.msg{margin-top:12px;background:#fff;border:2.5px solid var(--ol);border-radius:16px 16px 16px 4px;padding:11px 13px;font-size:16px;font-weight:800;line-height:1.45}
+.msg b{display:block;font-size:12.5px;font-weight:900;color:var(--mu);margin-bottom:2px}
+.rk{display:flex;align-items:center;gap:10px;width:100%;font:inherit;color:var(--ol);background:var(--cr);border:2.5px solid var(--ol);border-radius:14px;padding:9px 12px;margin-top:9px;cursor:pointer;text-align:left}
+.rk>b{flex:none;font-size:20px;width:22px;text-align:center}.rk span{flex:1;min-width:0;font-size:15px;font-weight:900}
+.rk i{display:block;height:9px;margin-top:5px;border-radius:5px;background:#fff;border:2px solid var(--ol);overflow:hidden}.rk u{display:block;height:100%;background:var(--az)}
+.rk em{flex:none;font-style:normal;font-family:"Black Han Sans","Noto Sans KR",sans-serif;font-size:22px}
+.sm3 div>span{min-width:0}
+.vs:last-child{margin-bottom:0}
+.st3 div{text-wrap:balance}
 @media(min-width:700px){body{padding-top:28px}h1{font-size:40px}}
 @media(max-width:345px){.dot.d1,.dot.d5{width:54px;height:54px}.dot.d2,.dot.d4{width:46px;height:46px}.dot.d3{width:38px;height:38px}h1{font-size:30px}}
 @media(prefers-reduced-motion:reduce){.dot.on{animation:none}}
@@ -124,188 +161,199 @@ details.how p{margin-top:7px}details.how a{color:var(--ol)}
 (()=>{"use strict";
 const LANG=(()=>{try{const v=JSON.parse(localStorage.getItem("hanpan.lang")||"null");if(v)return v==="ko"?"ko":"en"}catch(e){}return /^ko/i.test(navigator.language||"ko")?"ko":"en"})();
 const KO=LANG==="ko",L=(k,e)=>KO?k:e;document.documentElement.lang=LANG;
-// [ key, inner(속마음: 본인이 더 잘 아는 쪽), 왼쪽, 오른쪽 ]
-const Q=[
-["E",0,L("조용히 듣는 편","Quiet listener"),L("분위기를 띄우는 편","Life of the party")],
-["E",1,L("혼자 있어야 충전되는 편","Recharges alone"),L("사람을 만나야 충전되는 편","Recharges with people")],
-["A",0,L("할 말은 하는 편","Says it straight"),L("웬만하면 맞춰 주는 편","Goes along")],
-["A",0,L("일단 따져 보는 편","Checks first"),L("일단 믿어 주는 편","Trusts first")],
-["C",0,L("그때그때 즉흥으로","Spontaneous"),L("미리미리 계획대로","Plans ahead")],
-["C",0,L("닥쳐야 시작하는 편","Starts at the deadline"),L("바로 해치우는 편","Gets it done early")],
-["N",1,L("웬만한 일엔 무던한 편","Easygoing"),L("작은 일도 걱정되는 편","Worries easily")],
-["N",1,L("금방 털어내는 편","Shakes it off fast"),L("오래 마음에 두는 편","Dwells on it")],
-["O",0,L("익숙한 게 편한 편","Likes the familiar"),L("새로운 걸 찾는 편","Seeks the new")],
-["O",0,L("현실적인 편","Down-to-earth"),L("상상이 많은 편","Imaginative")]];
-const N=Q.length,OK=new RegExp("^[1-5]{"+N+"}$");
+const CH=[L("약속과 모임","Plans & people"),L("할 일과 선택","Tasks & choices"),L("마음이 움직일 때","When feelings move"),L("이럴 땐 이렇게","Handle with care"),L("우리 사이","Between us")];
+// [장, 사용법(1), 장면, 보기 넷]
+const SC=[
+[0,0,L("약속 시간 30분 전","30 minutes before meeting up"),[L("이미 근처에 와 있다","Already nearby"),L("딱 맞게 도착하게 출발한다","Leaving to arrive right on time"),L("이제 막 준비를 시작한다","Just starting to get ready"),L("“조금 늦어”를 쓰고 있다","Typing “running a bit late”")]],
+[0,0,L("모임에서 처음 보는 사람이 옆에 앉았다","A stranger sits down next to them"),[L("먼저 말을 건다","Starts the conversation"),L("말을 걸어 오면 잘 받아 준다","Chats happily if spoken to"),L("조용히 듣고 웃어 준다","Listens quietly and smiles"),L("아는 사람 쪽으로 슬쩍 옮긴다","Drifts toward familiar faces")]],
+[0,0,L("단톡방에 “주말에 뭐 할까?”가 올라왔다","“What should we do this weekend?” lands in the group chat"),[L("장소·시간까지 정리해 올린다","Posts a plan with time and place"),L("재밌는 아이디어를 하나 던진다","Tosses in a fun idea"),L("“난 다 좋아!”를 보낸다","Sends “I'm good with anything!”"),L("읽어 두고, 정해지면 따라간다","Reads it and follows the decision")]],
+[0,0,L("주말 약속이 갑자기 취소됐다","Weekend plans suddenly get cancelled"),[L("오히려 좋아, 집에서 푹 쉰다","Secretly glad — rests at home"),L("바로 다른 사람에게 연락한다","Calls someone else right away"),L("혼자서라도 나간다","Goes out alone anyway"),L("밀린 일을 해치운다","Catches up on chores")]],
+[1,0,L("마감이 일주일 남은 일이 생겼다","A task is due in a week"),[L("오늘 바로 시작한다","Starts today"),L("계획표부터 짠다","Makes a schedule first"),L("생각날 때 조금씩 한다","Does a bit whenever it comes to mind"),L("전날 몰아서 끝낸다","Finishes it all the night before")]],
+[1,0,L("여행을 가기로 했다","A trip is coming up"),[L("시간표·맛집까지 다 짠다","Plans every hour and meal"),L("숙소와 큰 줄기만 정한다","Books the stay, sketches the rest"),L("가서 정한다","Decides once there"),L("잘 짜는 친구를 믿고 따라간다","Trusts the friend who plans well")]],
+[1,0,L("식당에서 메뉴를 고를 때","Choosing from the menu"),[L("늘 먹던 걸 시킨다","Orders the usual"),L("처음 보는 메뉴에 도전한다","Tries something new"),L("후기·추천 메뉴를 찾아본다","Looks up reviews first"),L("한참 고민하다 옆 사람을 따라 시킨다","Agonizes, then copies someone")]],
+[1,0,L("갖고 싶던 물건이 할인 중이다","Something they wanted is on sale"),[L("바로 산다","Buys it right away"),L("더 싼 곳이 있나 비교한다","Compares prices elsewhere"),L("며칠 더 고민한다","Thinks about it for days"),L("꼭 필요한지 따져 보고 참는다","Asks “do I need it?” and holds off")]],
+[2,0,L("작은 실수를 한 날 밤","The night after a small mistake"),[L("금방 잊고 잔다","Forgets it and sleeps"),L("자꾸 생각나서 뒤척인다","Keeps replaying it in bed"),L("누군가에게 털어놓는다","Talks it out with someone"),L("다음엔 어떻게 할지 정리한다","Works out what to do next time")]],
+[2,0,L("의견에 반대하는 사람이 있다","Someone disagrees with their opinion"),[L("왜 그렇게 생각하는지 묻는다","Asks why they think so"),L("생각을 다시 차근차근 설명한다","Explains the point again, step by step"),L("좋은 점이 있으면 바로 받아들인다","Takes the good part on board"),L("그 자리에선 일단 넘어간다","Lets it go for the moment")]],
+[2,0,L("칭찬을 들었다","Receiving a compliment"),[L("“고마워!” 하고 기분 좋게 받는다","Says “thanks!” and enjoys it"),L("“아니야~” 하고 손사래 친다","Waves it off with “oh, no”"),L("겉으론 담담, 속으론 하루 종일 좋다","Calm outside, glowing inside all day"),L("바로 상대를 칭찬해 준다","Compliments them right back")]],
+[2,0,L("화가 났을 때","When angry"),[L("그 자리에서 바로 말한다","Says it on the spot"),L("말은 안 해도 표정에 다 드러난다","Says nothing, but the face says it all"),L("혼자 삭이고 티를 안 낸다","Swallows it and hides it"),L("시간이 지난 뒤 차분히 말한다","Brings it up calmly later")]],
+[3,1,L("속상해 보일 때 제일 고마운 건","When they look upset, what helps most"),[L("말없이 옆에 있어 주기","Just staying close, no words"),L("무슨 일인지 물어봐 주기","Asking what happened"),L("맛있는 걸 사 주기","Treating them to good food"),L("혼자 있게 두기","Giving them space")]],
+[3,1,L("고민을 털어놓을 때 바라는 건","When sharing a worry, they want"),[L("끝까지 들어 주기","To be heard all the way"),L("해결 방법을 같이 찾기","To find a fix together"),L("무조건 편 들어 주기","Someone firmly on their side"),L("솔직하게 말해 주기","Honest feedback")]],
+[3,1,L("힘이 나는 한마디","Words that lift them up"),[L("“잘하고 있어”","“You're doing great”"),L("“네 편이야”","“I'm on your side”"),L("“같이 하자”","“Let's do it together”"),L("“쉬어도 돼”","“It's okay to rest”")]],
+[3,1,L("서운한 일이 생기면","When something hurts their feelings"),[L("그 자리에서 바로 말한다","Says so right there"),L("며칠 생각한 뒤 말한다","Thinks for days, then says it"),L("말 안 하고 혼자 푼다","Gets over it alone, silently"),L("알아채 주길 기다린다","Waits for it to be noticed")]],
+[4,1,L("연락은","Staying in touch"),[L("용건 없어도 자주 하는 게 좋다","Often, even without a reason"),L("용건 있을 때만 해도 충분하다","Only when there's something to say"),L("답은 늦어도 마음은 그대로다","Slow to reply, heart unchanged"),L("글보다 전화·만남이 좋다","Calls and meetups over texts")]],
+[4,1,L("생일에 제일 기쁜 건","Best thing on a birthday"),[L("마음 담긴 편지·긴 글","A heartfelt letter"),L("갖고 싶던 선물","The gift they wanted"),L("같이 보내는 시간","Time spent together"),L("자정에 맞춘 축하 연락","A message right at midnight")]],
+[4,0,L("친구와 놀 때 제일 좋은 건","Favorite way to hang out"),[L("맛있는 걸 먹으며 수다","Good food and long talks"),L("안 가 본 곳·안 해 본 것","New places, new things"),L("집에서 각자 편하게 뒹굴기","Lounging at home, side by side"),L("같이 뭔가에 몰두하기","Getting absorbed in something together")]],
+[4,0,L("곤란한 부탁을 받았다","Asked an awkward favor"),[L("어렵다고 솔직하게 말한다","Honestly says it's hard"),L("되는 만큼만 돕겠다고 한다","Offers to help as far as possible"),L("일단 들어주고 나중에 힘들어한다","Says yes, struggles later"),L("미안해서 답을 미룬다","Feels bad and delays answering")]]];
+const ST=[L("잘 들어 줘요","A great listener"),L("같이 있으면 편해요","Easy to be around"),L("믿음직해요","Dependable"),L("웃음을 줘요","Makes people laugh"),L("꼼꼼해요","Thorough"),L("추진력이 있어요","Gets things moving"),L("다정해요","Warm"),L("솔직해요","Honest"),L("아이디어가 많아요","Full of ideas"),L("끈기가 있어요","Persistent"),L("분위기를 살려요","Lifts the mood"),L("배려가 깊어요","Considerate")];
+const N=SC.length,OKA=new RegExp("^[1-4]{"+N+"}$"),OKP=/^[a-l]{1,3}$/,okA=v=>OKA.test(v||""),okP=v=>OKP.test(v||"");
 const $=s=>document.querySelector(s),app=$("#app");
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const nm=s=>String(s||"").replace(/[\u0000-\u001f<>]/g,"").trim().slice(0,12);
-const KEY="hanpan.mirror";
-const load=()=>{try{const d=JSON.parse(localStorage.getItem(KEY)||"null");if(d&&OK.test(d.s)&&d.n)return{n:nm(d.n),s:d.s,fr:(d.fr||[]).filter(f=>f&&OK.test(f.a)).map(f=>{const o={n:nm(f.n)||L("친구","Friend"),a:f.a};OK.test(f.fs||"")&&(o.fs=f.fs,OK.test(f.g||"")&&(o.g=f.g));return o})}}catch(e){}return null};
+const mg=s=>String(s||"").replace(/[\u0000-\u001f<>]/g," ").trim().slice(0,40);
+const KEY="hanpan.mirror2";
+const cleanF=f=>{if(!f||!okA(f.a))return null;const o={n:nm(f.n)||L("친구","Friend"),a:f.a};okP(f.p)&&(o.p=f.p);mg(f.m)&&(o.m=mg(f.m));
+ if(okA(f.fs)){o.fs=f.fs;okP(f.fq)&&(o.fq=f.fq);if(okA(f.g)){o.g=f.g;okP(f.gp)&&(o.gp=f.gp);mg(f.gm)&&(o.gm=mg(f.gm))}}return o};
+const load=()=>{try{const d=JSON.parse(localStorage.getItem(KEY)||"null");if(d&&okA(d.s)&&nm(d.n)){const o={n:nm(d.n),s:d.s,fr:(d.fr||[]).map(cleanF).filter(Boolean)};okP(d.p)&&(o.p=d.p);return o}}catch(e){}return null};
 const save=d=>{try{localStorage.setItem(KEY,JSON.stringify(d))}catch(e){}};
-const P=new URLSearchParams(location.search);
-const U={n:nm(P.get("n")),s:P.get("s")||"",fn:nm(P.get("fn")),f:P.get("f")||"",fs:P.get("fs")||"",g:P.get("g")||""};
-if(!OK.test(U.s)||!U.n){U.s="";U.f=""}if(!OK.test(U.f))U.f="";if(!U.f||!OK.test(U.fs))U.fs="";if(!U.fs||!OK.test(U.g))U.g="";
-const base=location.origin+"/mirror/";
-const inviteUrl=d=>base+"?n="+encodeURIComponent(d.n)+"&s="+d.s;
-const backUrl=(n,s,fn,f,fs,g)=>base+"?n="+encodeURIComponent(n)+"&s="+s+"&fn="+encodeURIComponent(fn)+"&f="+f+(fs?"&fs="+fs+(g?"&g="+g:""):"");
+const P=new URLSearchParams(location.search),G=k=>P.get(k)||"";
+const UD=okA(G("s"))&&nm(G("n"))?{n:nm(G("n")),s:G("s"),p:okP(G("sp"))?G("sp"):"",fr:[]}:null;
+const UF=UD?cleanF({n:G("fn"),a:G("f"),p:G("fp"),m:G("fm"),fs:G("fs"),fq:G("fq"),g:G("g"),gp:G("gp"),gm:G("gm")}):null;
+const base=location.origin+"/mirror/",E=encodeURIComponent;
+const link=(d,f)=>base+"?n="+E(d.n)+"&s="+d.s+(d.p?"&sp="+d.p:"")+(f?"&fn="+E(f.n)+"&f="+f.a+(f.p?"&fp="+f.p:"")+(f.m?"&fm="+E(f.m):"")+(f.fs?"&fs="+f.fs+(f.fq?"&fq="+f.fq:"")+(f.g?"&g="+f.g+(f.gp?"&gp="+f.gp:"")+(f.gm?"&gm="+E(f.gm):""):""):""):"");
+const setUrl=u=>{try{history.replaceState(null,"",u)}catch(e){}};
 let toastT;const toast=t=>{let e=$(".toast");if(!e){e=document.createElement("div");e.className="toast";e.setAttribute("role","status");document.body.appendChild(e)}e.textContent=t;clearTimeout(toastT);toastT=setTimeout(()=>e.remove(),2200)};
 async function copy(url){try{await navigator.clipboard.writeText(url);toast(L("링크를 복사했어요","Link copied"))}catch(e){prompt(L("이 링크를 복사해 보내세요","Copy this link"),url)}}
 async function share(text,url){if(navigator.share){try{await navigator.share({title:L("친구가 보는 나","How friends see me"),text,url});return}catch(e){if(e&&e.name==="AbortError")return}}copy(url)}
-
-/* 그림 */
-function venn(pct,small,na,nb){const d=pct==null?64:Math.round(18+(100-pct)*1.25),r=58,cx1=150-d/2,cx2=150+d/2;
-return `<svg class="${small?"hero":"venn"}" viewBox="0 0 300 ${na?176:150}" role="img" aria-label="${L("내가 보는 나와 친구가 보는 나가 겹친 그림","Two overlapping circles: how I see me, how friends see me")}">
-<defs><clipPath id="vc"><circle cx="${cx1}" cy="72" r="${r}"/></clipPath></defs>
+const CK='<svg viewBox="0 0 24 24" width="26" height="26" aria-hidden="true"><circle cx="12" cy="12" r="10.5" fill="#7FD08A" stroke="#1C2B6E" stroke-width="2.5"/><path d="M7.2 12.4l3.1 3.1 6.4-6.6" fill="none" stroke="#1C2B6E" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/></svg>';
+function venn(pct,small){const d=pct==null?64:Math.round(18+(100-pct)*1.25),r=58,cx1=150-d/2,cx2=150+d/2;
+return `<svg class="${small?"hero":"venn"}" viewBox="0 0 300 150" aria-hidden="true"><defs><clipPath id="vc"><circle cx="${cx1}" cy="72" r="${r}"/></clipPath></defs>
 <circle cx="${cx1}" cy="78" r="${r}" fill="#1C2B6E"/><circle cx="${cx2}" cy="78" r="${r}" fill="#1C2B6E"/>
-<circle cx="${cx1}" cy="72" r="${r}" fill="#F7C531" stroke="#1C2B6E" stroke-width="5"/>
-<circle cx="${cx2}" cy="72" r="${r}" fill="#2F7DE1" stroke="#1C2B6E" stroke-width="5"/>
-<g clip-path="url(#vc)"><circle cx="${cx2}" cy="72" r="${r}" fill="#7FD08A" stroke="#1C2B6E" stroke-width="5"/></g>
-<circle cx="${cx1}" cy="72" r="${r}" fill="none" stroke="#1C2B6E" stroke-width="5"/>
+<circle cx="${cx1}" cy="72" r="${r}" fill="#F7C531" stroke="#1C2B6E" stroke-width="5"/><circle cx="${cx2}" cy="72" r="${r}" fill="#2F7DE1" stroke="#1C2B6E" stroke-width="5"/>
+<g clip-path="url(#vc)"><circle cx="${cx2}" cy="72" r="${r}" fill="#7FD08A" stroke="#1C2B6E" stroke-width="5"/></g><circle cx="${cx1}" cy="72" r="${r}" fill="none" stroke="#1C2B6E" stroke-width="5"/>
 <path d="M${cx1-r+16} 50a44 44 0 0 1 22-26" fill="none" stroke="#fff" stroke-width="6" stroke-linecap="round" opacity=".7"/>
-<path d="M22 22l4 9 9 4-9 4-4 9-4-9-9-4 9-4zM276 104l3 6 6 3-6 3-3 6-3-6-6-3 6-3z" fill="#fff" stroke="#1C2B6E" stroke-width="3" stroke-linejoin="round"/>${na?`<g font-family="Black Han Sans,Noto Sans KR,sans-serif" font-size="15" fill="#1C2B6E"><text x="${Math.min(cx1-22,108)}" y="166" text-anchor="middle">${na}</text><text x="${Math.max(cx2+22,192)}" y="166" text-anchor="middle">${nb}</text></g>`:""}</svg>`}
+<path d="M22 22l4 9 9 4-9 4-4 9-4-9-9-4 9-4zM276 104l3 6 6 3-6 3-3 6-3-6-6-3 6-3z" fill="#fff" stroke="#1C2B6E" stroke-width="3" stroke-linejoin="round"/></svg>`}
 
-/* 계산 */
-const arr=s=>s.split("").map(Number);
-function avg(list){const o=new Array(N).fill(0);list.forEach(a=>arr(a).forEach((v,i)=>o[i]+=v));return o.map(v=>v/list.length)}
-const dgw=v=>v===1||v===5?L("확실히","clearly"):L("살짝","a bit");
-const deg=(i,v)=>v===3?L("딱 중간","Right in the middle"):Q[i][v<3?2:3]+" · "+dgw(v);
-const degH=(i,v)=>v===3?L("딱 중간","Right in the middle"):`${Q[i][v<3?2:3]}<em class="dg">${dgw(v)}</em>`;
-const zone=v=>v<3?0:v>3?2:1;
-function calc(s,fa){const a=arr(s),f=fa.map(v=>Math.min(5,Math.max(1,Math.round(v)))),d=a.map((v,i)=>Math.abs(v-fa[i])),m=d.reduce((x,y)=>x+y,0)/N;
-const pct=Math.round(100*(1-m/4)),idx=[...Array(N).keys()];
-const same=idx.filter(i=>a[i]===f[i]).sort((x,y)=>Math.abs(a[y]-3)-Math.abs(a[x]-3));
-const gap=i=>Math.abs(a[i]-f[i]),diff=idx.filter(i=>gap(i)>=2).sort((x,y)=>gap(y)-gap(x));
-return{a,f,pct,same,diff,near:idx.filter(i=>gap(i)===1).length}}
-const title=p=>p>=88?L("유리처럼 투명한 사람","Clear as glass"):p>=75?L("보이는 그대로인 사람","What you see is what you get"):p>=60?L("알수록 새로운 사람","More than meets the eye"):L("반전 매력의 소유자","Full of surprises");
-const sub=p=>p>=88?L("속과 겉이 거의 같아요. 친구가 본 모습이 곧 본인이 아는 모습이에요.","Inside and outside nearly match."):p>=75?L("큰 그림은 같고, 몇 군데만 살짝 달라요.","The big picture matches; a few spots differ."):p>=60?L("닮은 곳도 많지만, 친구가 몰랐던 면이 꽤 있어요.","Lots in common, with a few sides friends hadn't seen."):L("본인이 아는 나와 친구가 아는 나가 꽤 달라요. 이야기해 볼 거리가 많아요.","Quite different views — plenty to talk about.");
+/* 셈 */
+const IDX=[...Array(N).keys()],op=(i,s)=>SC[i][3][+s[i]-1],eq=(a,b,i)=>a[i]===b[i];
+const hit=(a,b)=>IDX.filter(i=>eq(a,b,i)).length;
+const care1=(x,y)=>SC[y][1]-SC[x][1]||x-y;
+const picks=p=>(p||"").split("").map(c=>c.charCodeAt(0)-97);
+const ttl=k=>k>=16?L("거의 본인이 쓴 설명서","Practically wrote the manual"):k>=12?L("찐친 인증","Certified close friend"):k>=8?L("아는 듯 모르는 듯","Knows you… sort of"):L("이제부터 알아가는 사이","Just getting to know you");
 
-/* 화면: 시작 */
-function vIntro(){const fr=!!U.s;const who=esc(U.n);
-app.innerHTML=`<h1 class="dsp">${fr?L(`${who}님은<br>어떤 사람인가요?`,`What is<br>${who} like?`):L("친구가 보는 나","How friends<br>see me")}</h1>
-<p class="lead">${fr?L(`${who}님이 스스로 고른 답은 이미 봉투에 들어 있어요. 내가 본 ${who}님을 알려 주면 바로 겹쳐서 보여 드려요.`,`${who}'s own answers are sealed. Tell us how you see ${who} and we'll overlay the two right away.`):L("내가 보는 나와 친구가 보는 나, 얼마나 닮았을까요? 겹쳐 보면 보여요.","How close is the me I see to the me my friends see? Overlay them and find out.")}</p>
+/* 시작 */
+function vIntro(){const fr=!!UD,who=fr?esc(UD.n):"";
+app.innerHTML=`<h1 class="dsp">${fr?L(`${who}님을<br>얼마나 알고 있나요?`,`How well do you<br>know ${who}?`):L("친구가 보는 나","How friends<br>see me")}</h1>
+<p class="lead">${fr?L(`${who}님이 스무 가지 장면에 미리 답해 뒀어요. “${who}님이라면?”을 맞혀 보세요. 끝나면 정답과 바로 맞춰 봐요.`,`${who} has already answered twenty everyday scenes. Guess what ${who} would do — then check against the real answers.`):L("약속 30분 전, 속상한 날, 생일… 스무 가지 장면에 답하면 ‘내 사용 설명서’가 돼요. 친구는 몇 장면이나 맞힐까요?","Thirty minutes before meeting up, a rough day, a birthday… Answer twenty scenes to make your own “user manual”. How many will your friends get right?")}</p>
 <div class="card" style="margin-top:16px">${venn(null,1)}
-<div class="steps"><div><b class="dsp">1</b>${fr?L("열 가지에 답하기","Answer ten"):L("내가 먼저 답하기","I answer first")}</div><div><b class="dsp">2</b>${fr?L("바로 겹쳐 보기","See the overlay"):L("친구에게 보내기","Send to friends")}</div><div><b class="dsp">3</b>${fr?L("결과 돌려주기","Send it back"):L("겹쳐 보기","Overlay")}</div></div>
+<div class="steps"><div><b class="dsp">1</b>${fr?L("스무 장면 맞히기","Guess twenty scenes"):L("스무 장면에 답하기","Answer twenty scenes")}</div><div><b class="dsp">2</b>${fr?L("장점 골라 주기","Pick their strengths"):L("친구에게 보내기","Send to friends")}</div><div><b class="dsp">3</b>${fr?L("정답과 맞춰 보기","Check the answers"):L("누가 날 제일 잘 알까","See who knows you best")}</div></div>
 <label class="f" for="nm">${fr?L("내 별명 (결과에 표시돼요)","Your nickname (shown on the result)"):L("내 별명","My nickname")}</label>
 <input class="in" id="nm" maxlength="12" autocomplete="nickname" placeholder="${fr?L("예: 수아","e.g. Sam"):L("예: 지민","e.g. Alex")}">
 <div class="row"><button class="btn pri" id="go" disabled>${L("시작하기","Start")}</button></div>
-<p class="sm" style="text-align:center;margin-top:12px">${L("10문항 · 1분 · 가입 없음 · 좋고 나쁜 답은 없어요","10 questions · 1 min · no sign-up · no right answers")}</p></div>`;
+<p class="sm" style="text-align:center;margin-top:12px">${L("20장면 · 3분쯤 · 가입 없음 · 정답은 없어요","20 scenes · about 3 min · no sign-up · no right answers")}</p></div>`;
 const i=$("#nm"),g=$("#go");i.oninput=()=>g.disabled=!nm(i.value);
-g.onclick=()=>vQuiz(nm(i.value),fr)}
+g.onclick=()=>{const me=nm(i.value);fr?vQuiz(UD.n,a=>vPicks(UD.n,1,(p,m)=>{const f=cleanF({n:me,a,p,m});UD.fr=[f];setUrl(link(UD,f));vResult(UD,"friend")}))
+ :vQuiz(null,s=>vPicks(null,0,p=>{const d={n:me,s,p,fr:[]};save(d);vHub(d)}))}}
 
-/* 화면: 문항 */
-function vQuiz(me,fr,cb,who2){const ans=[];let k=0;const who=who2||(fr?U.n:me);
-const draw=()=>{const q=Q[k];app.innerHTML=`<div class="pg" aria-hidden="true">${Q.map((_,i)=>`<i class="${i<=k?"on":""}"></i>`).join("")}</div>
-<div class="card"><p class="sm qs" style="margin-bottom:2px">${k+1} / ${N}</p><h2 class="q dsp">${fr?L(`${esc(who)}님은 어느 쪽?`,`Which is ${esc(who)}?`):L("나는 어느 쪽?","Which am I?")}</h2>
-<p class="sm qs">${fr?L("내 눈에 보이는 대로 골라 주세요","Pick what you actually see"):L("되고 싶은 나 말고, 평소의 나로","The usual me, not the ideal me")}</p>
-<div class="poles"><div>${q[2]}</div><div>${q[3]}</div></div>
-<div class="dots" role="radiogroup" aria-label="${esc(q[2])} ↔ ${esc(q[3])}">${[1,2,3,4,5].map(v=>`<button class="dot d${v}${ans[k]===v?" on":""}" role="radio" aria-checked="${ans[k]===v}" data-v="${v}" aria-label="${v<3?esc(q[2]):v>3?esc(q[3]):L("중간","Middle")} ${v===1||v===5?L("확실히","strongly"):v===3?"":L("살짝","slightly")}"></button>`).join("")}</div>
-<div class="hint"><span>${L("확실히","Strongly")}</span><span>${L("중간","Middle")}</span><span>${L("확실히","Strongly")}</span></div></div>
+/* 장면 고르기: who 가 없으면 나, 있으면 그 사람 */
+function vQuiz(who,cb){const ans=[];let k=0;topBtn(null);
+const draw=()=>{const q=SC[k],c=q[0];app.innerHTML=`<div class="pg" aria-hidden="true">${CH.map((_,j)=>`<i><u style="width:${j<c?100:j>c?0:(k%4)*25+12}%"></u></i>`).join("")}</div>
+<div class="card"><div class="qh"><span class="chp">${c+1}. ${CH[c]}</span><span class="sm">${k+1} / ${N}</span></div>
+<h2 class="stem">${q[2]}</h2><p class="asks">${who?L(`${esc(who)}님이라면?`,`What would ${esc(who)} do?`):L("나라면?","What would I do?")}</p>
+<div class="ops" role="radiogroup">${q[3].map((t,j)=>`<button class="op${ans[k]===j+1?" on":""}" role="radio" aria-checked="${ans[k]===j+1}" data-v="${j+1}"><b>${"ABCD"[j]}</b><span>${t}</span></button>`).join("")}</div></div>
 <div class="row"><button class="btn" id="pv" style="flex:0 0 96px"${k?"":" disabled"}>‹ ${L("이전","Back")}</button><span style="flex:1"></span></div>`;
-app.querySelectorAll(".dot").forEach(b=>b.onclick=()=>{if(app.dataset.lock)return;app.dataset.lock=1;ans[k]=+b.dataset.v;app.querySelectorAll(".dot").forEach(x=>x.classList.toggle("on",x===b));setTimeout(()=>{delete app.dataset.lock;if(++k<N)draw();else done()},230)});
-$("#pv").onclick=()=>{if(k){k--;draw()}};window.scrollTo(0,0)};
-const done=()=>{const a=ans.join("");if(cb)return cb(a);if(fr){try{history.replaceState(null,"",backUrl(U.n,U.s,me,a))}catch(e){}U.fn=me;U.f=a;vResult({n:U.n,s:U.s,fr:[{n:me,a}]},"friend")}else{const d={n:me,s:a,fr:[]};save(d);vHub(d)}};
-draw()}
+app.querySelectorAll(".op").forEach(b=>b.onclick=()=>{if(app.dataset.lock)return;app.dataset.lock=1;ans[k]=+b.dataset.v;app.querySelectorAll(".op").forEach(x=>x.classList.toggle("on",x===b));setTimeout(()=>{delete app.dataset.lock;++k<N?draw():cb(ans.join(""))},220)});
+$("#pv").onclick=()=>{if(k){k--;draw()}};window.scrollTo(0,0)};draw()}
 
-/* 내 답만 (친구 기다리는 중) */
-function cells(i,a,f,lb){const x=a[i],y=f?f[i]:0;
-return `<div class="c5" role="img" aria-label="${lb[0]}: ${esc(deg(i,x))}${f?` / ${lb[1]}: ${esc(deg(i,y))}`:""}">${[1,2,3,4,5].map(v=>v===x&&v===y?`<i class="s">${L("같음","Same")}</i>`:v===x?`<i class="a">${lb[0]}</i>`:v===y?`<i class="b">${lb[1]}</i>`:"<i></i>").join("")}</div>`}
-const item=(i,a,f,lb)=>`<div class="it"><div class="pl"><span>${Q[i][2]}</span><span>${Q[i][3]}</span></div>${cells(i,a,f,lb)}</div>`;
-const sendInvite=d=>share(L(`「${d.n}」 어떤 사람 같아? 1분만 답해 줘 — 내가 보는 나랑 겹쳐 볼 거야`,`What is ${d.n} like? Take 1 minute — I'll overlay it with how I see myself`),inviteUrl(d));
+/* 장점 고르기 (+ 한마디) */
+function vPicks(who,msg,cb){const sel=[];app.innerHTML=`<div class="card"><h2 class="stem" style="margin-top:0">${who?L(`${esc(who)}님의 가장 좋은 점은?`,`What's best about ${esc(who)}?`):L("내가 생각하는 내 장점은?","What do I think my strengths are?")}</h2>
+<p class="asks">${L("세 개까지 골라 주세요","Pick up to three")}</p><div class="pk">${ST.map((t,j)=>`<button class="pkb" data-j="${j}" aria-pressed="false">${t}</button>`).join("")}</div>
+${msg?`<label class="f" for="ms">${L(`${esc(who)}님에게 한마디 (선택)`,`A word for ${esc(who)} (optional)`)}</label><input class="in" id="ms" maxlength="40" placeholder="${L("예: 네 덕분에 많이 웃어","e.g. You always make me laugh")}">`:""}
+<div class="row"><button class="btn pri" id="ok" disabled>${L("다 골랐어요","Done")}</button></div></div>`;
+app.querySelectorAll(".pkb").forEach(b=>b.onclick=()=>{const j=+b.dataset.j,x=sel.indexOf(j);if(x>=0)sel.splice(x,1);else{if(sel.length>=3)return toast(L("세 개까지 고를 수 있어요","Up to three"));sel.push(j)}b.classList.toggle("on",x<0);b.setAttribute("aria-pressed",x<0);$("#ok").disabled=!sel.length});
+$("#ok").onclick=()=>cb(sel.slice().sort((a,b)=>a-b).map(j=>String.fromCharCode(97+j)).join(""),msg?mg($("#ms").value):"");window.scrollTo(0,0)}
+
+/* 조각들 */
+const line=(i,s,extra)=>`<div class="ln"><small>${SC[i][2]}</small><b>${op(i,s)}</b>${extra||""}</div>`;
+function manual(s,mark){return CH.map((c,j)=>`<h3 class="chh">${j+1}. ${c}</h3>${IDX.filter(i=>SC[i][0]===j).map(i=>line(i,s,mark?mark(i):"")).join("")}`).join("")}
+const chips=(p,mineP,star)=>picks(p).map(j=>`<span class="stc${mineP&&picks(mineP).includes(j)?" s":star?" n":""}">${ST[j]}</span>`).join("");
+const bubble=(n,m)=>m?`<div class="msg"><b>${esc(n)}</b>${esc(m)}</div>`:"";
+const sendInvite=d=>share(L(`「${d.n}」 사용 설명서, 너는 몇 개나 맞힐까? 스무 장면 3분이면 돼`,`How well do you know ${d.n}? Twenty scenes, about three minutes`),link(d));
 function topBtn(d){const r=$("#rs");r.hidden=!d;if(d){r.textContent=L("처음부터 다시","Start over");r.onclick=()=>{if(confirm(L("내 답과 모은 친구 답을 지우고 처음부터 할까요?","Erase your answers and friends' answers and start over?"))){try{localStorage.removeItem(KEY)}catch(e){}location.href=base}}}}
-function vHub(d){topBtn(d);if(d.fr.length)return vResult(d,"owner");
-app.innerHTML=`<h1 class="dsp">${L("이제 친구 차례!","Now, your friends!")}</h1><p class="lead">${L("링크를 보내면 친구가 같은 열 가지에 나에 대해 답해요.","Send the link — friends answer the same ten about you.")}</p>
-<div class="card" style="margin-top:16px"><div class="slots" aria-hidden="true"><i>?</i><i>?</i><i>?</i></div>
-<p class="sm cap" style="margin-bottom:14px">${L("친구가 답하면 결과 링크를 보내 줘요. 그 링크를 열면 여기에 쌓여요. 세 명쯤 모이면 평균이 믿을 만해져요.","When a friend answers, they send back a result link. Open it and it stacks up here. Three or so makes the average reliable.")}</p>
-<button class="btn pri" id="sh">${L("친구에게 보내기","Send to friends")}</button><div class="row"><button class="btn" id="cp">${L("링크 복사","Copy link")}</button></div></div>
-<div class="card"><h2 class="dsp">${L("내가 보는 나","How I see me")}</h2><p class="secp">${L("친구가 답하면 이 칸들에 친구 표시가 겹쳐져요","Friend marks will appear on these cells")}</p>${Q.map((_,i)=>item(i,arr(d.s),null,[L("나","Me")])).join("")}</div>`;
-$("#sh").onclick=()=>sendInvite(d);$("#cp").onclick=()=>copy(inviteUrl(d));window.scrollTo(0,0)}
 
-/* 결과: mode = friend(방금 답한 친구) | owner(내 기기) | view(링크로 본 사람) */
-const CK='<svg viewBox="0 0 24 24" width="26" height="26" aria-hidden="true"><circle cx="12" cy="12" r="10.5" fill="#7FD08A" stroke="#1C2B6E" stroke-width="2.5"/><path d="M7.2 12.4l3.1 3.1 6.4-6.6" fill="none" stroke="#1C2B6E" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/></svg>';
-function vResult(d,mode,pick,back){const list=d.fr,one=pick!=null?list[pick]:list.length===1?list[0]:null;
-const fa=one?arr(one.a):avg(list.map(f=>f.a)),R=calc(d.s,fa),who=esc(d.n);
-const frName=one?esc(one.n):L(`친구 ${list.length}명 평균`,`Average of ${list.length} friends`);
-const lb=mode==="owner"?[L("나","Me"),L("친구","Friend")]:mode==="friend"?[L("본인","Self"),L("나","Me")]:[L("본인","Self"),L("친구","Friend")];
-const ck=CK;
+/* 친구 기다리는 중 */
+function vHub(d){topBtn(d);if(d.fr.length)return vResult(d,"owner");
+app.innerHTML=`<h1 class="dsp">${L("이제 친구 차례!","Now, your friends!")}</h1><p class="lead">${L("링크를 보내면 친구가 같은 스무 장면에서 “나라면 어떻게 할지”를 맞혀요.","Send the link — friends guess what you would do in the same twenty scenes.")}</p>
+<div class="card" style="margin-top:16px"><div class="slots" aria-hidden="true"><i>?</i><i>?</i><i>?</i></div>
+<p class="sm cap" style="margin-bottom:14px">${L("친구가 답하면 결과 링크를 보내 줘요. 그 링크를 열면 여기에 쌓이고, 누가 나를 제일 잘 아는지 순위가 생겨요.","When a friend answers, they send back a result link. Open it and it stacks up here — with a ranking of who knows you best.")}</p>
+<button class="btn pri" id="sh">${L("친구에게 보내기","Send to friends")}</button><div class="row"><button class="btn" id="cp">${L("링크 복사","Copy link")}</button></div></div>
+<details class="card all"><summary>${L("내 사용 설명서 미리 보기","Preview my manual")}</summary>${d.p?`<div class="stcs" style="margin:4px 0 6px">${chips(d.p)}</div>`:""}${manual(d.s)}</details>`;
+$("#sh").onclick=()=>sendInvite(d);$("#cp").onclick=()=>copy(link(d));window.scrollTo(0,0)}
+
+/* 결과: friend(방금 맞힌 친구) | owner(내 기기) | view(링크로 본 사람) */
+function vResult(d,mode,pick,back){const list=d.fr,one=pick!=null?list[pick]:list.length===1?list[0]:null,who=esc(d.n),nF=list.length;
+const lb=mode==="owner"?[L("나","Me"),L("친구","Friend")]:mode==="friend"?[L("정답","Answer"),L("나","Me")]:[L("정답","Answer"),L("친구","Friend")];
+const cnt=IDX.map(i=>list.filter(f=>eq(d.s,f.a,i)).length),sc=list.map(f=>hit(d.s,f.a));
+const k=one?hit(d.s,one.a):0,avg=sc.reduce((a,b)=>a+b,0)/nF;
+const hits=one?IDX.filter(i=>eq(d.s,one.a,i)).sort(care1):IDX.filter(i=>cnt[i]===nF).sort(care1);
+const miss=one?IDX.filter(i=>!eq(d.s,one.a,i)).sort(care1):IDX.filter(i=>cnt[i]*2<=nF).sort((x,y)=>cnt[x]-cnt[y]||care1(x,y));
+const src=one?[one]:list,tally={};src.forEach(f=>picks(f.p).forEach(j=>tally[j]=(tally[j]||0)+1));const tk=Object.keys(tally).map(Number).sort((a,b)=>tally[b]-tally[a]||a-b),mine=picks(d.p);
+const stCard=tk.length?`<div class="card"><h2 class="sec dsp">${mode==="owner"?L("친구가 봐 준 내 장점","Strengths my friends see"):mode==="friend"?L(`내가 꼽은 ${who}님의 장점`,`What I love about ${who}`):L(`${esc(one?one.n:"")}님이 꼽은 장점`,`Strengths ${esc(one?one.n:"")} picked`)}</h2>
+<div class="stcs">${tk.map(j=>`<span class="stc${mine.includes(j)?" s":" n"}">${ST[j]}${tally[j]>1?`<em>×${tally[j]}</em>`:""}</span>`).join("")}</div>
+${d.p?`<p class="secp" style="margin:10px 0 0"><span class="stc s mini"></span>${L(mode==="owner"?"나도 고른 장점":"본인도 고른 장점",mode==="owner"?"I picked it too":"They picked it too")} <span class="stc n mini" style="margin-left:8px"></span>${L(mode==="owner"?"나는 몰랐는데 친구가 봐 준 장점":"본인은 고르지 않은 장점",mode==="owner"?"Only my friends saw it":"They didn't pick it themselves")}</p>`:""}
+${src.map(f=>bubble(f.n,f.m)).join("")}</div>`:"";
 const pc=(()=>{if(mode!=="owner"||back)return"";const rows=(one?[list.indexOf(one)]:list.map((_,i)=>i)).filter(i=>list[i].fs);if(!rows.length)return"";
-return `<div class="card promo"><h2 class="sec dsp">${L("서로 얼마나 잘 알까?","How well do you know each other?")}</h2><p class="secp" style="color:#3b4580;margin-bottom:6px">${L("친구가 자기 답도 담아 보냈어요. 이번엔 내가 친구를 맞혀 보면, 서로 아는 정도와 궁합 점수가 나와요.","Your friend sent their own answers too. Now guess them to see how well you know each other.")}</p>${rows.map(i=>`<button class="btn${list[i].g?"":" gold"}" data-pair="${i}" style="margin-top:10px">${list[i].g?L(`${esc(list[i].n)}님과의 궁합 보기`,`Match with ${esc(list[i].n)}`):L(`${esc(list[i].n)}님 맞혀 보기 · 1분`,`Guess ${esc(list[i].n)} · 1 min`)}</button>`).join("")}</div>`})();
+return `<div class="card promo"><h2 class="sec dsp">${L("이번엔 내가 맞힐 차례","Now it's my turn to guess")}</h2><p class="secp" style="color:#3b4580;margin-bottom:6px">${L("친구가 자기 설명서도 담아 보냈어요. 내가 맞혀 보면 서로 얼마나 아는지, 서로 사용법, 궁합 점수가 나와요.","Your friend sent their own manual too. Guess it to see how well you know each other, how to treat each other, and your match score.")}</p>${rows.map(i=>`<button class="btn${list[i].g?"":" gold"}" data-pair="${i}" style="margin-top:10px">${list[i].g?L(`${esc(list[i].n)}님과의 궁합 보기`,`Match with ${esc(list[i].n)}`):L(`${esc(list[i].n)}님 맞혀 보기 · 3분`,`Guess ${esc(list[i].n)} · 3 min`)}</button>`).join("")}</div>`})();
 const cl=mode==="view"&&!back?`<div class="card promo"><h2 class="sec dsp" style="font-size:20px">${L(`${who}님 본인이신가요?`,`Are you ${who}?`)}</h2><p class="secp" style="color:#3b4580">${L("카카오톡처럼 다른 앱 안에서 열면 전에 한 기록이 안 보일 수 있어요. 본인이면 눌러 주세요. 여기서 이어서 모아 드려요.","Opened inside another app (like KakaoTalk), your earlier record may not show. Tap if this is you and we will continue here.")}</p><button class="btn gold" id="b4">${L("네, 제 결과예요","Yes, this is mine")}</button></div>`:"";
-const fp=mode!=="friend"||back?"":one.fs?`<div class="card promo"><div class="sm3"><div style="background:#fff">${CK}<span>${L("내 답도 담겼어요","Your own answers are in")}</span></div></div><p class="secp" style="color:#3b4580;margin:10px 0 0">${L(`이제 결과를 보내면 ${who}님이 나를 맞혀 보고, 둘의 궁합 점수가 나와요.`,`Send it and ${who} will guess you — then you both get a score.`)}</p></div>`
-:`<div class="card promo"><h2 class="sec dsp">${L("궁합도 볼까요?","Want a match score too?")}</h2><p class="secp" style="color:#3b4580">${L(`내 답 열 가지를 담아 보내면 ${who}님이 나를 맞혀 봐요. 서로 얼마나 잘 아는지와 궁합 점수가 나와요.`,`Add your own ten answers and ${who} will guess you. You'll both see how well you know each other.`)}</p><button class="btn gold" id="b5">${load()?L("내 답 담기 (전에 한 답 그대로)","Add my answers (reuse mine)"):L("내 답도 담기 · 1분","Add my answers · 1 min")}</button></div>`;
-const sm=R.same.slice(0,3),df=R.diff.slice(0,3);
-const dfBox=i=>{const inn=Q[i][1];return `<div class="df"><span class="kind">${inn?(mode==="owner"?L("나만 아는 나","Only I know"):L("본인만 아는 모습","Only they know")):(mode==="owner"?L("친구 눈에 보이는 나","What friends see"):L("곁에서 보이는 모습","Seen from outside"))}</span>
-<div class="vs"><i class="who a">${lb[0]}</i><b>${degH(i,R.a[i])}</b><i class="who b">${lb[1]}</i><b>${degH(i,R.f[i])}</b></div>${cells(i,R.a,R.f,lb)}
-<p class="why">${inn?L("걱정이나 속마음처럼 겉으로 잘 안 드러나는 면은 본인이 더 정확하게 안다는 연구가 있어요.","Research suggests the self knows low-visibility sides like worry better."):L("행동으로 드러나는 면이라 곁에 있는 사람 눈에도 잘 보여요. 왜 그렇게 봤는지 물어볼 만한 곳이에요.","This side shows in behavior, so people nearby see it too. Worth asking why they saw it that way.")}</p></div>`};
-app.innerHTML=`<h1 class="dsp" style="font-size:28px;text-align:center">${mode==="owner"?L("친구가 보는 나","How friends see me"):L(`${esc(one?one.n:"")}님이 본 ${who}`,`${who}, as seen by ${esc(one?one.n:"")}`)}</h1>
-${mode==="owner"&&list.length>1?`<div class="chips">${`<button class="chip${pick==null?" on":""}" data-p="">${L("전체 평균","Average")}</button>`+list.map((f,i)=>`<button class="chip${pick===i?" on":""}" data-p="${i}">${esc(f.n)}</button>`).join("")}</div>`:""}
-<div class="card">${venn(R.pct)}<div class="pct dsp"><small>${L("닮음","Match")}</small>${R.pct}%</div><h2 class="ttl dsp">${title(R.pct)}</h2><p class="cap" style="font-size:15px;font-weight:600;color:var(--mu)">${sub(R.pct)}</p>
-<div class="st3"><div class="s"><b>${R.same.length}</b>${L("똑같이 봄","Same")}</div><div><b>${R.near}</b>${L("한 칸 차이","One apart")}</div><div class="d"><b>${R.diff.length}</b>${L("다르게 봄","Different")}</div></div>
-<div class="lg"><span><i class="who a">${lb[0]}</i>${mode==="owner"?L("내가 본 나","My own view"):L(`${who}님이 본 자신`,`${who}'s own view`)}</span><span><i class="who b">${lb[1]}</i>${mode==="friend"?L(`내가 본 ${who}님`,`My view of ${who}`):frName}</span></div></div>
-${pc}${cl}<div class="card"><h2 class="sec dsp">${L("닮은 곳","Where you match")}<small>${L(`열 가지 중 ${R.same.length}`,`${R.same.length} of 10`)}</small></h2><p class="secp">${L("둘이 똑같은 칸을 골랐어요","You both picked the very same cell")}</p>
-${sm.length?`<div class="sm3">${sm.map(i=>`<div>${ck}<span>${degH(i,R.a[i])}</span></div>`).join("")}</div>`:`<p class="none">${L("똑같은 칸을 고른 곳은 없어요. 아래 「열 가지 전부 보기」에서 얼마나 가까운지 볼 수 있어요.","No identical picks. Open “See all ten” below to see how close you are.")}</p>`}</div>
-<div class="card"><h2 class="sec dsp">${L("다르게 본 곳","Where you differ")}<small>${L(`열 가지 중 ${R.diff.length}`,`${R.diff.length} of 10`)}</small></h2><p class="secp">${R.diff.length>3?L("두 칸 넘게 벌어진 곳 · 차이가 큰 세 곳 먼저","Two or more cells apart · biggest three first"):L("두 칸 넘게 벌어진 곳 · 틀린 게 아니라 서로 못 본 곳이에요","Two or more cells apart · not errors, just unseen sides")}</p>
-${df.length?df.map(dfBox).join(""):`<p class="none">${L("두 칸 넘게 벌어진 곳이 없어요. 겉과 속이 거의 같은 사람이에요.","Nothing two cells apart. Inside and outside nearly match.")}</p>`}</div>
-<details class="card all"><summary>${L("열 가지 전부 보기","See all ten")}</summary>${Q.map((_,i)=>item(i,R.a,R.f,lb)).join("")}</details>
-<details class="how"><summary>${L("이 비교, 어떻게 읽나요","How to read this")}</summary><p>${L("성격 연구에서 걱정·불안처럼 겉으로 잘 안 드러나는 면은 본인이, 지적인 면처럼 평가가 섞이는 면은 가까운 친구가 더 정확하게 본다는 결과가 있어요(Vazire, 2010). 그래서 다른 곳은 틀린 곳이 아니라 서로 못 본 곳이에요.","Research finds the self judges low-visibility traits like worry more accurately, while close friends judge evaluative traits like intellect more accurately (Vazire, 2010). A gap is not an error — it is a side one of you hasn't seen.")} <a href="https://doi.org/10.1037/a0017908" target="_blank" rel="noopener">doi:10.1037/a0017908</a></p><p>${L("열 가지 물음은 성격 5요인 틀을 빌려 만든 재미용 비교예요. 진단이나 검증된 검사가 아니에요. 답은 서버에 저장하지 않고 링크와 이 기기에만 담겨요."+(one?"":" 친구가 여럿이면 평균을 가장 가까운 칸에 표시해요."),"The ten questions borrow the Big Five frame for fun. This is not a diagnosis or a validated test. Answers live only in the link and on this device, not on a server."+(one?"":" With several friends, the average is shown in the nearest cell."))}</p></details>
+const fp=mode!=="friend"||back?"":one.fs?`<div class="card promo"><div class="sm3"><div style="background:#fff">${CK}<span>${L("내 설명서도 담겼어요","Your own manual is in")}</span></div></div><p class="secp" style="color:#3b4580;margin:10px 0 0">${L(`이제 결과를 보내면 ${who}님이 나를 맞혀 보고, 서로 사용법과 궁합 점수가 나와요.`,`Send it and ${who} will guess you — then you both get a care guide and a match score.`)}</p></div>`
+:`<div class="card promo"><h2 class="sec dsp">${L("나도 맞혀 보라고 할까요?","Let them guess you, too?")}</h2><p class="secp" style="color:#3b4580">${L(`내 설명서를 담아 보내면 ${who}님이 나를 맞혀 봐요. 서로 얼마나 아는지, 서로 사용법, 궁합 점수가 나와요.`,`Add your own manual and ${who} will guess you. You'll see how well you know each other, a care guide, and a match score.`)}</p><button class="btn gold" id="b5">${load()?L("내 설명서 담기 (전에 한 답 그대로)","Add my manual (reuse mine)"):L("내 설명서도 담기 · 3분","Add my manual · 3 min")}</button></div>`;
+const missBox=i=>`<div class="df"><span class="kind">${SC[i][1]?L("기억해 두면 좋은 사용법","A care tip worth remembering"):CH[SC[i][0]]}</span><p class="dst">${SC[i][2]}</p><div class="vs"><i class="who a">${lb[0]}</i><b>${op(i,d.s)}</b>${one?`<i class="who b">${lb[1]}</i><b>${op(i,one.a)}</b>`:""}</div>${one?"":`<p class="why" style="margin-top:0">${L(`친구 ${nF}명 중 ${cnt[i]}명이 맞혔어요`,`${cnt[i]} of ${nF} friends got it`)}</p>`}</div>`;
+app.innerHTML=`<h1 class="dsp" style="font-size:28px;text-align:center">${mode==="owner"?L("친구가 보는 나","How friends see me"):L(`${esc(one.n)}님이 맞힌 ${who}`,`${esc(one.n)}'s guesses about ${who}`)}</h1>
+${mode==="owner"&&nF>1?`<div class="chips">${`<button class="chip${pick==null?" on":""}" data-p="">${L("모두","Everyone")}</button>`+list.map((f,i)=>`<button class="chip${pick===i?" on":""}" data-p="${i}">${esc(f.n)}</button>`).join("")}</div>`:""}
+<div class="card">${one?`${venn(k*5)}<div class="pct dsp">${k}<small style="margin:0 0 0 6px">/ ${N} ${L("장면","scenes")}</small></div><h2 class="ttl dsp">${ttl(k)}</h2><p class="cap capb">${mode==="owner"?L(`${esc(one.n)}님이 내 사용 설명서 스무 장면 중 ${k}개를 맞혔어요.`,`${esc(one.n)} got ${k} of your twenty scenes right.`):mode==="friend"?L(`${who}님 사용 설명서 스무 장면 중 ${k}개를 맞혔어요.`,`You got ${k} of ${who}'s twenty scenes right.`):L(`${who}님 사용 설명서 스무 장면 중 ${k}개를 맞혔어요.`,`Got ${k} of ${who}'s twenty scenes right.`)}</p>`
+:`<h2 class="sec dsp" style="justify-content:center">${L("누가 나를 제일 잘 알까","Who knows me best")}</h2><p class="secp" style="text-align:center">${L(`친구 ${nF}명 평균 ${avg.toFixed(1)}개 / ${N}장면`,`${nF} friends · average ${avg.toFixed(1)} of ${N}`)}</p>
+${list.map((f,i)=>[sc[i],i]).sort((a,b)=>b[0]-a[0]).map(([s,i],r)=>`<button class="rk" data-p="${i}"><b class="dsp">${r+1}</b><span>${esc(list[i].n)}<i><u style="width:${s*5}%"></u></i></span><em>${s}</em></button>`).join("")}`}</div>
+${pc}${cl}${stCard}
+<div class="card"><h2 class="sec dsp">${one?L("딱 맞힌 장면","Spot on"):L("모두가 아는 나","What everyone knows")}<small>${hits.length}</small></h2><p class="secp">${one?L("정답과 똑같이 고른 장면이에요","Scenes guessed exactly right"):L("친구 모두가 맞힌 장면이에요","Scenes every friend got right")}</p>
+${hits.length?`<div class="sm3">${hits.slice(0,4).map(i=>`<div>${CK}<span><small>${SC[i][2]}</small>${op(i,d.s)}</span></div>`).join("")}</div>${hits.length>4?`<p class="more">${L(`나머지 ${hits.length-4}개는 아래 전체 보기에 있어요`,`${hits.length-4} more in the full list below`)}</p>`:""}`:`<p class="none">${one?L("똑같이 맞힌 장면이 아직 없어요. 그만큼 새로 알게 될 게 많아요.","No exact hits yet — plenty to discover."):L("모두가 맞힌 장면은 아직 없어요.","No scene everyone got right yet.")}</p>`}</div>
+<div class="card"><h2 class="sec dsp">${one?L("빗나간 장면","Missed"):L("나만 아는 나","Only I know")}<small>${miss.length}</small></h2><p class="secp">${one?L("틀렸다기보다 새로 알게 된 모습이에요","Not wrong — just newly learned"):L("친구 절반 이상이 못 맞힌 장면이에요","Scenes most friends missed")}</p>
+${miss.length?miss.slice(0,4).map(missBox).join("")+(miss.length>4?`<p class="more">${L(`나머지 ${miss.length-4}개는 아래 전체 보기에 있어요`,`${miss.length-4} more in the full list below`)}</p>`:""):`<p class="none">${one?L("빗나간 장면이 없어요. 전부 맞혔어요!","Nothing missed. A perfect score!"):L("친구들이 거의 다 맞혔어요.","Your friends got nearly everything.")}</p>`}</div>
+<details class="card all"><summary>${L(`${who}님 사용 설명서 전체 (${N}장면)`,`${who}'s full manual (${N} scenes)`)}</summary>${manual(d.s,i=>one?(eq(d.s,one.a,i)?`<em class="tg ok">${L("맞힘","Hit")}</em>`:`<em class="tg no">${lb[1]}: ${op(i,one.a)}</em>`):`<em class="tg ${cnt[i]*2>nF?"ok":"no"}">${L(`${nF}명 중 ${cnt[i]}명 맞힘`,`${cnt[i]} of ${nF} hit`)}</em>`)}</details>
+<details class="how"><summary>${L("왜 성격 유형이 아니라 장면을 묻나요","Why scenes instead of types")}</summary><p>${L("사람의 성격은 ‘어떤 유형이다’보다 ‘이런 상황에서는 이렇게 한다’는 묶음으로 더 잘 드러난다는 이론이 있어요(Mischel & Shoda, 1995). 그래서 알파벳 유형 대신 스무 가지 장면을 물어요.","One influential theory holds that personality shows up less as a fixed type and more as “in situation A they do X, in situation B they do Y” (Mischel & Shoda, 1995). So we ask about twenty scenes instead of letter types.")} <a href="https://doi.org/10.1037/0033-295x.102.2.246" target="_blank" rel="noopener">doi:10.1037/0033-295x.102.2.246</a></p><p>${L("재미로 보는 비교이고, 진단이나 검증된 검사가 아니에요. 답은 서버에 저장하지 않고 링크와 이 기기에만 담겨요.","This is a comparison for fun, not a diagnosis or a validated test. Answers live only in the link and on this device, not on a server.")}</p></details>
 ${fp}${back?`<button class="btn" id="bk2">‹ ${L("궁합 결과로 돌아가기","Back to the match")}</button>`:mode==="friend"?`<button class="btn pri" id="b1">${L(`${who}님에게 결과 보내기`,`Send the result to ${who}`)}</button><div class="row"><button class="btn gold" id="b2">${L("나도 해 보기","Try mine")}</button></div>`
 :mode==="owner"?`<button class="btn pri" id="b1">${L("친구 더 모으기","Ask more friends")}</button><div class="row"><button class="btn" id="b3">${L("이 결과 공유","Share this result")}</button></div>`
 :`<button class="btn pri" id="b2">${L("나도 해 보기","Try mine")}</button>`}`;
-app.querySelectorAll(".chip").forEach(c=>c.onclick=()=>vResult(d,mode,c.dataset.p===""?null:+c.dataset.p));
-const f0=one||list[0],url=backUrl(d.n,d.s,f0.n,f0.a,f0.fs,f0.g),on=(id,fn)=>{const e=$(id);if(e)e.onclick=fn};
-on("#b1",()=>mode==="friend"?share(L(`${f0.n}의 눈에 비친 ${d.n} 도착! 닮음 ${R.pct}%${f0.fs?" — 내 답도 담았어, 이번엔 네가 나를 맞혀 봐":" — 눌러서 겹쳐 봐"}`,`${f0.n}'s view of ${d.n} is in! ${R.pct}% match — tap to see the overlay`),url):sendInvite(d));
+app.querySelectorAll(".chip,.rk").forEach(c=>c.onclick=()=>vResult(d,mode,c.dataset.p===""?null:+c.dataset.p));
+const f0=one||list[0],url=link(d,f0),on=(id,fn)=>{const e=$(id);if(e)e.onclick=fn},k0=hit(d.s,f0.a);
+on("#b1",()=>mode==="friend"?share(L(`${f0.n}가 「${d.n}」 사용 설명서 ${k0}/${N} 맞힘!${f0.fs?" 내 것도 담았어, 이번엔 네가 맞혀 봐":" 눌러서 확인해 봐"}`,`${f0.n} got ${k0}/${N} on ${d.n}'s manual!${f0.fs?" Mine is in too — your turn to guess":" Tap to see"}`),url):sendInvite(d));
 on("#b2",()=>{location.href=base+"?new=1"});
-on("#b3",()=>share(L(`내가 보는 나 vs 친구가 보는 나 — 닮음 ${R.pct}%`,`Me vs. how friends see me — ${R.pct}% match`),url));
-on("#b4",()=>{const m=load();if(m&&(m.s!==d.s||m.n!==d.n)&&!confirm(L(`이 기기에는 「${m.n}」님의 기록이 있어요. 「${d.n}」님 것으로 바꿀까요?`,`This device has a record for ${m.n}. Replace it with ${d.n}?`)))return;const x={n:d.n,s:d.s,fr:list.slice()};save(x);try{history.replaceState(null,"",base)}catch(e){}toast(L("이 기기에 모아 둘게요","Saved on this device"));vHub(x)});
+on("#b3",()=>share(L(`내 사용 설명서, ${f0.n}는 ${k0}/${N} 맞혔어`,`${f0.n} got ${k0}/${N} on my manual`),url));
+on("#b4",()=>{const m=load();if(m&&(m.s!==d.s||m.n!==d.n)&&!confirm(L(`이 기기에는 「${m.n}」님의 기록이 있어요. 「${d.n}」님 것으로 바꿀까요?`,`This device has a record for ${m.n}. Replace it with ${d.n}?`)))return;const x={n:d.n,s:d.s,p:d.p,fr:list.slice()};save(x);setUrl(base);toast(L("이 기기에 모아 둘게요","Saved on this device"));vHub(x)});
 on("#bk2",back);
-on("#b5",()=>{const put=s2=>{one.fs=s2;if(!load())save({n:one.n,s:s2,fr:[]});try{history.replaceState(null,"",backUrl(d.n,d.s,one.n,one.a,s2))}catch(e){}U.fs=s2;vResult(d,"friend")},m=load();m?put(m.s):vQuiz(one.n,!1,put)});
-app.querySelectorAll("[data-pair]").forEach(b=>b.onclick=()=>{const i=+b.dataset.pair,f=list[i];f.g?vPair(d,i,"owner"):vQuiz(d.n,!0,g=>{f.g=g;save(d);vPair(d,i,"owner")},f.n)});
-if(pick===undefined)window.scrollTo(0,0)}
+on("#b5",()=>{const put=(s2,p2)=>{one.fs=s2;p2&&(one.fq=p2);if(!load())save({n:one.n,s:s2,p:p2,fr:[]});setUrl(link(d,one));vResult(d,"friend")},m=load();m?put(m.s,m.p):vQuiz(null,s2=>vPicks(null,0,p2=>put(s2,p2)))});
+app.querySelectorAll("[data-pair]").forEach(b=>b.onclick=()=>{const i=+b.dataset.pair,f=list[i];f.g?vPair(d,i,"owner"):vQuiz(f.n,g=>vPicks(f.n,1,(gp,gm)=>{f.g=g;gp&&(f.gp=gp);gm&&(f.gm=gm);save(d);vPair(d,i,"owner")}))});
+if(!back)topBtn(mode==="owner"?d:null);if(pick===undefined)window.scrollTo(0,0)}
 
-/* 둘 사이: 서로 얼마나 아나 · 궁합 */
-const kn=(self,guess)=>Math.round(100*(1-arr(self).reduce((t,v,i)=>t+Math.abs(v-+guess[i]),0)/N/4));
-const abbr=s=>esc(String(s).slice(0,2));
+/* 둘 사이 */
 const ptitle=p=>p>=85?L("말 안 해도 아는 사이","You just get each other"):p>=70?L("척하면 척인 사이","Right in sync"):p>=55?L("알아갈수록 재미있는 사이","Still discovering each other"):L("서로가 신기한 사이","Fascinatingly different");
-const psub=p=>p>=85?L("서로를 잘 알고, 결도 많이 닮았어요.","You know each other well and have a lot in common."):p>=70?L("큰 줄기는 서로 잘 알아요. 몇 군데만 맞춰 보면 돼요.","You know the big picture. A few spots to compare."):p>=55?L("아는 곳도, 처음 듣는 곳도 있어요. 이야깃거리가 많아요.","Some known, some new — plenty to talk about."):L("서로 다르게 보고 있는 곳이 많아요. 그래서 물어볼 게 많아요.","You see each other quite differently — lots to ask.");
-function vPair(d,i,mode){topBtn(mode==="owner"?d:null);const f=d.fr[i],A=esc(d.n),B=esc(f.n),sA=arr(d.s),sB=arr(f.fs),gA=arr(f.g),gB=arr(f.a);
-const kBA=kn(d.s,f.a),kAB=kn(f.fs,f.g),know=Math.round((kAB+kBA)/2),sim=kn(d.s,f.fs),score=Math.round(.6*know+.4*sim),idx=[...Array(N).keys()];
-const miss=(self,guess)=>{const m=idx.map(k=>[Math.abs(self[k]-guess[k]),k]).sort((x,y)=>y[0]-x[0])[0];return m[0]>=2?m[1]:-1};
-const alike=idx.filter(k=>zone(sA[k])===zone(sB[k])&&sA[k]!==3).sort((x,y)=>Math.abs(sA[y]-3)+Math.abs(sB[y]-3)-Math.abs(sA[x]-3)-Math.abs(sB[x]-3)).slice(0,3);
-const opp=idx.filter(k=>Math.abs(zone(sA[k])-zone(sB[k]))===2).sort((x,y)=>Math.abs(sA[y]-sB[y])-Math.abs(sA[x]-sB[x])).slice(0,3);
-const lb=mode==="owner"?[L("나","Me"),L("친구","Friend")]:[abbr(d.n),abbr(f.n)],gl=[L("본인","Self"),L("짐작","Guess")];
-const bar=(from,to,p,y)=>`<div class="kb${y?" y":""}"><div class="kl"><span>${L(`${from}님이 아는 ${to}님`,`${from} knows ${to}`)}</span><span>${p}%</span></div><div class="kt"><i style="width:${p}%"></i></div></div>`;
-const missBox=(k,self,guess,from,to)=>k<0?`<p class="none" style="margin-top:12px">${L(`${from}님은 ${to}님을 크게 빗나간 곳 없이 맞혔어요.`,`${from} had no big misses about ${to}.`)}</p>`:`<div class="df" style="margin-top:12px"><span class="kind">${L(`${from}님이 본 ${to}님 · 가장 빗나간 곳`,`${from} on ${to} · biggest miss`)}</span><div class="vs"><i class="who a">${gl[0]}</i><b>${degH(k,self[k])}</b><i class="who b">${gl[1]}</i><b>${degH(k,guess[k])}</b></div>${cells(k,self,guess,gl)}</div>`;
-const verdict=Math.abs(kBA-kAB)<5?L("서로 비슷하게 잘 알아요.","You know each other about equally."):kBA>kAB?L(`${B}님이 ${A}님을 조금 더 잘 알아요.`,`${B} knows ${A} a bit better.`):L(`${A}님이 ${B}님을 조금 더 잘 알아요.`,`${A} knows ${B} a bit better.`);
+function vPair(d,i,mode){topBtn(mode==="owner"?d:null);const f=d.fr[i],A=esc(d.n),B=esc(f.n),sA=d.s,sB=f.fs,gA=f.g,gB=f.a;
+const kBA=hit(sA,gB),kAB=hit(sB,gA),same=hit(sA,sB),score=Math.round(100*(.7*Math.min(1,(kBA+kAB)/32)+.3*Math.min(1,same/12)));
+const ab=s=>esc(String(s).slice(0,2)),lb=mode==="owner"?[L("나","Me"),L("친구","Friend")]:[ab(d.n),ab(f.n)];
+const cares=IDX.filter(j=>SC[j][1]),sameI=IDX.filter(j=>eq(sA,sB,j)).sort(care1),diffI=IDX.filter(j=>!eq(sA,sB,j)).sort(care1);
+const bar=(from,to,p,y)=>`<div class="kb${y?" y":""}"><div class="kl"><span>${L(`${from}님이 맞힌 ${to}님`,`${from} on ${to}`)}</span><span>${p} / ${N}</span></div><div class="kt"><i style="width:${p*5}%"></i></div></div>`;
+const guide=(name,self,guess,other)=>`<h3 class="chh" style="margin-top:14px">${L(`${name}님에게는 이렇게`,`How to treat ${name}`)}</h3>${cares.slice().sort((x,y)=>eq(self,guess,x)-eq(self,guess,y)||x-y).map(j=>line(j,self,`<em class="tg ${eq(self,guess,j)?"ok":"nw"}">${eq(self,guess,j)?L(`${other}님은 알고 있었어요`,`${other} already knew`):L(`${other}님이 새로 알게 된 것`,`New to ${other}`)}</em>`)).join("")}`;
+const verdict=kBA===kAB?L("서로 똑같이 잘 알아요.","You know each other equally well."):kBA>kAB?L(`${B}님이 ${A}님을 조금 더 잘 알아요.`,`${B} knows ${A} a bit better.`):L(`${A}님이 ${B}님을 조금 더 잘 알아요.`,`${A} knows ${B} a bit better.`);
+const gift=(from,to,p,m,own)=>p||m?`<h3 class="chh" style="margin-top:14px">${L(`${from}님이 꼽은 ${to}님`,`${from} on ${to}`)}</h3>${p?`<div class="stcs">${chips(p,own,1)}</div>`:""}${bubble(from,m)}`:"";
+const gifts=gift(f.n,d.n,f.p,f.m,d.p)+gift(d.n,f.n,f.gp,f.gm,f.fq);
 app.innerHTML=`<h1 class="dsp" style="font-size:28px;text-align:center">${A} × ${B}</h1>
-<div class="card">${venn(score)}<div class="pct dsp"><small>${L("궁합","Match")}</small>${score}<small style="margin:0 0 0 5px">${L("점","pts")}</small></div><h2 class="ttl dsp">${ptitle(score)}</h2><p class="cap" style="font-size:15px;font-weight:600;color:var(--mu)">${psub(score)}</p>
-<div class="st3" style="grid-template-columns:1fr 1fr"><div class="d"><b>${know}%</b>${L("서로 아는 정도","How well you know each other")}</div><div class="s"><b>${sim}%</b>${L("닮은 정도","How alike you are")}</div></div></div>
-<div class="card"><h2 class="sec dsp">${L("서로 얼마나 잘 알까","How well you know each other")}</h2><p class="secp">${L("상대가 고른 답을 얼마나 가깝게 맞혔는지예요","How closely each guessed the other's own answers")}</p>
-${bar(B,A,kBA)}${bar(A,B,kAB,1)}<p style="font-size:16px;font-weight:900;margin-top:4px">${verdict}</p>${missBox(miss(sA,gB),sA,gB,B,A)}${missBox(miss(sB,gA),sB,gA,A,B)}</div>
-<div class="card"><h2 class="sec dsp">${L("둘이 닮은 곳","Where you're alike")}</h2><p class="secp">${L("둘 다 스스로 같은 쪽이라고 답했어요","You both put yourselves on the same side")}</p>
-${alike.length?`<div class="sm3">${alike.map(k=>`<div>${CK}<span>${Q[k][sA[k]<3?2:3]}</span></div>`).join("")}</div>`:`<p class="none">${L("뚜렷하게 같은 쪽인 곳은 없어요.","No clearly shared sides.")}</p>`}</div>
-<div class="card"><h2 class="sec dsp">${L("둘이 다른 곳","Where you differ")}</h2><p class="secp">${L("반대쪽이라 서로 채워 줄 수 있는 곳이에요","Opposite sides — where you can balance each other")}</p>
-${opp.length?opp.map(k=>`<div class="df"><div class="vs"><i class="who a">${lb[0]}</i><b>${degH(k,sA[k])}</b><i class="who b">${lb[1]}</i><b>${degH(k,sB[k])}</b></div>${cells(k,sA,sB,lb)}</div>`).join(""):`<p class="none">${L("정반대로 갈린 곳이 없어요.","No opposite sides.")}</p>`}</div>
-<details class="card all"><summary>${L("두 사람의 열 가지 전부 보기","See both of your ten")}</summary><div class="lg" style="margin:0 0 6px"><span><i class="who a">${lb[0]}</i>${A}</span><span><i class="who b">${lb[1]}</i>${B}</span></div>${idx.map(k=>item(k,sA,sB,lb)).join("")}</details>
-<details class="how"><summary>${L("궁합 점수는 어떻게 나오나요","How is the score made")}</summary><p>${L("궁합 점수 = 서로 아는 정도 60% + 닮은 정도 40%. 서로 아는 정도는 상대가 스스로 고른 칸과 내가 짐작한 칸이 얼마나 가까운지, 닮은 정도는 두 사람이 스스로 고른 칸이 얼마나 가까운지예요.","Score = 60% how well you know each other + 40% how alike you are. Knowing = how close your guesses are to the other's own picks; alike = how close your own picks are.")}</p><p>${L("재미로 정한 계산이에요. 관계를 판단하는 검증된 지표가 아니고, 점수가 낮다고 안 맞는 사이라는 뜻도 아니에요.","This is a just-for-fun formula, not a validated measure, and a low score does not mean a poor match.")}</p></details>
-${mode==="owner"?`<button class="btn pri" id="p1">${L(`${B}님에게 궁합 결과 보내기`,`Send this to ${B}`)}</button><div class="row"><button class="btn" id="p2">${L(`내가 본 ${B}님`,`My view of ${B}`)}</button><button class="btn" id="p3">${L("내 결과로","My result")}</button></div>`
-:`<button class="btn pri" id="p4">${L("나도 해 보기","Try mine")}</button><div class="row"><button class="btn" id="p2">${L(`${A}님이 본 ${B}님`,`${A}'s view of ${B}`)}</button></div>`}`;
-const on=(id,fn)=>{const e=$(id);if(e)e.onclick=fn},url=backUrl(d.n,d.s,f.n,f.a,f.fs,f.g);
-on("#p1",()=>share(L(`${d.n} × ${f.n} 궁합 ${score}점 — 서로 얼마나 아는지 나왔어`,`${d.n} × ${f.n}: ${score} pts — see how well we know each other`),url));
-on("#p2",()=>vResult({n:f.n,s:f.fs,fr:[{n:d.n,a:f.g}]},mode==="owner"?"friend":"view",undefined,()=>vPair(d,i,mode)));
+<div class="card">${venn(score)}<div class="pct dsp"><small>${L("궁합","Match")}</small>${score}<small style="margin:0 0 0 5px">${L("점","pts")}</small></div><h2 class="ttl dsp">${ptitle(score)}</h2>
+<div class="st3"><div class="d"><b>${kBA}</b>${L(`${B}님이 맞힌 장면`,`${B} got right`)}</div><div class="d"><b>${kAB}</b>${L(`${A}님이 맞힌 장면`,`${A} got right`)}</div><div class="s"><b>${same}</b>${L("둘이 같은 선택","Same choices")}</div></div></div>
+<div class="card"><h2 class="sec dsp">${L("서로 얼마나 잘 알까","How well you know each other")}</h2><p class="secp">${L("스무 장면 중 상대의 답을 맞힌 개수예요","Scenes guessed right, out of twenty")}</p>${bar(B,A,kBA)}${bar(A,B,kAB,1)}<p style="font-size:16px;font-weight:900;margin-top:4px">${verdict}</p></div>
+<div class="card"><h2 class="sec dsp">${L("서로 사용법","How to treat each other")}</h2><p class="secp">${L("기운이 필요할 때, 서로 이렇게 해 주세요","For the days one of you needs a lift")}</p>${guide(A,sA,gB,B)}${guide(B,sB,gA,A)}</div>
+${gifts?`<div class="card"><h2 class="sec dsp">${L("서로 꼽은 장점","What you love about each other")}</h2>${gifts}</div>`:""}
+<div class="card"><h2 class="sec dsp">${L("둘이 똑같은 장면","Where you're the same")}<small>${sameI.length}</small></h2><p class="secp">${L("같은 상황에서 같은 선택을 해요","Same scene, same choice")}</p>
+${sameI.length?`<div class="sm3">${sameI.slice(0,4).map(j=>`<div>${CK}<span><small>${SC[j][2]}</small>${op(j,sA)}</span></div>`).join("")}</div>`:`<p class="none">${L("똑같이 고른 장면이 없어요. 그래서 서로가 더 신기해요.","No identical choices — which makes each other all the more interesting.")}</p>`}</div>
+<div class="card"><h2 class="sec dsp">${L("둘이 다른 장면","Where you differ")}<small>${diffI.length}</small></h2><p class="secp">${L("달라서 서로 채워 줄 수 있는 곳이에요","Different — so you can balance each other")}</p>
+${diffI.slice(0,4).map(j=>`<div class="df"><p class="dst">${SC[j][2]}</p><div class="vs" style="margin-bottom:0"><i class="who a">${lb[0]}</i><b>${op(j,sA)}</b><i class="who b">${lb[1]}</i><b>${op(j,sB)}</b></div></div>`).join("")||`<p class="none">${L("전부 같은 선택이에요!","Every choice the same!")}</p>`}</div>
+<details class="card all"><summary>${L("두 사람의 스무 장면 전부 보기","See all twenty for both")}</summary>${CH.map((c,x)=>`<h3 class="chh">${x+1}. ${c}</h3>${IDX.filter(j=>SC[j][0]===x).map(j=>`<div class="ln"><small>${SC[j][2]}</small>${eq(sA,sB,j)?`<b>${op(j,sA)}</b><em class="tg ok">${L("둘 다","Both")}</em>`:`<div class="vs" style="margin:4px 0 0"><i class="who a">${lb[0]}</i><b>${op(j,sA)}</b><i class="who b">${lb[1]}</i><b>${op(j,sB)}</b></div>`}</div>`).join("")}`).join("")}</details>
+<details class="how"><summary>${L("궁합 점수는 어떻게 나오나요","How is the score made")}</summary><p>${L("궁합 점수 = 서로 아는 정도 70% + 같은 선택 30%. 스무 장면 중 서로 평균 16개를 맞히면 아는 정도 만점, 12개가 같으면 같은 선택 만점으로 셈해요.","Score = 70% how well you know each other + 30% same choices. Averaging 16 of 20 right counts as full marks for knowing; 12 identical choices counts as full marks for sameness.")}</p><p>${L("재미로 정한 계산이에요. 관계를 판단하는 검증된 지표가 아니고, 점수가 낮다고 안 맞는 사이라는 뜻도 아니에요.","This is a just-for-fun formula, not a validated measure, and a low score does not mean a poor match.")}</p></details>
+${mode==="owner"?`<button class="btn pri" id="p1">${L(`${B}님에게 궁합 결과 보내기`,`Send this to ${B}`)}</button><div class="row"><button class="btn" id="p2">${L(`내가 맞힌 ${B}님`,`My guesses about ${B}`)}</button><button class="btn" id="p3">${L("내 결과로","My result")}</button></div>`
+:`<button class="btn pri" id="p4">${L("나도 해 보기","Try mine")}</button><div class="row"><button class="btn" id="p2">${L(`${A}님이 맞힌 ${B}님`,`${A}'s guesses about ${B}`)}</button></div>`}`;
+const on=(id,fn)=>{const e=$(id);if(e)e.onclick=fn};
+on("#p1",()=>share(L(`${d.n} × ${f.n} 궁합 ${score}점 — 서로 사용법까지 나왔어`,`${d.n} × ${f.n}: ${score} pts — with a care guide for each other`),link(d,f)));
+on("#p2",()=>vResult({n:f.n,s:f.fs,p:f.fq,fr:[cleanF({n:d.n,a:f.g,p:f.gp,m:f.gm})]},mode==="owner"?"friend":"view",undefined,()=>vPair(d,i,mode)));
 on("#p3",()=>vHub(d));on("#p4",()=>{location.href=base+"?new=1"});window.scrollTo(0,0)}
 
-
 /* 길 찾기 */
-$("#bk").textContent=L("‹ 오락실","‹ Arcade");$("#ft").textContent=L("틈새 오락실 · 재미로 보는 성격 비교","BREAK Pocket · a personality comparison for fun");
+$("#bk").textContent=L("‹ 오락실","‹ Arcade");$("#ft").textContent=L("틈새 오락실 · 재미로 보는 사용 설명서","BREAK Pocket · a just-for-fun user manual");
 if(!KO)document.title="How friends see me — BREAK Pocket";
 const mine=load();
-if(P.get("new")){try{history.replaceState(null,"",base)}catch(e){}U.s="";U.f="";mine?vHub(mine):vIntro()}
-else if(U.s&&U.f){const f={n:U.fn||L("친구","Friend"),a:U.f};U.fs&&(f.fs=U.fs,U.g&&(f.g=U.g));
- const put=(d,r)=>{let k=d.fr.findIndex(x=>x.n===r.n&&x.a===r.a);if(k<0){d.fr.push(r);k=d.fr.length-1;toast(L(`${r.n}님의 답이 도착했어요`,`${r.n}'s answers arrived`))}else{const x=d.fr[k];r.fs&&(x.fs=r.fs);r.g&&(x.g=r.g)}save(d);try{history.replaceState(null,"",base)}catch(e){}return k};
- if(mine&&mine.s===U.s&&mine.n===U.n){const k=put(mine,f);mine.fr[k].fs&&mine.fr[k].g&&f.g?vPair(mine,k,"owner"):vHub(mine)}
- else if(mine&&f.g&&mine.s===f.fs){const k=put(mine,{n:U.n,a:f.g,fs:U.s,g:f.a});vPair(mine,k,"owner")}
- else f.g?vPair({n:U.n,s:U.s,fr:[f]},0,"view"):vResult({n:U.n,s:U.s,fr:[f]},"view")}
-else if(U.s){mine&&mine.s===U.s&&mine.n===U.n?vHub(mine):vIntro()}
+const put=(d,r)=>{let k=d.fr.findIndex(x=>x.n===r.n&&x.a===r.a);if(k<0){d.fr.push(r);k=d.fr.length-1;toast(L(`${r.n}님의 답이 도착했어요`,`${r.n}'s answers arrived`))}else Object.assign(d.fr[k],r);save(d);setUrl(base);return k};
+if(P.get("new")){setUrl(base);mine?vHub(mine):vIntro()}
+else if(UD&&UF){
+ if(mine&&mine.s===UD.s&&mine.n===UD.n){const k=put(mine,UF);UF.g?vPair(mine,k,"owner"):vHub(mine)}
+ else if(mine&&UF.g&&mine.s===UF.fs){const k=put(mine,cleanF({n:UD.n,a:UF.g,p:UF.gp,m:UF.gm,fs:UD.s,fq:UD.p,g:UF.a,gp:UF.p,gm:UF.m}));vPair(mine,k,"owner")}
+ else{UD.fr=[UF];UF.g?vPair(UD,0,"view"):vResult(UD,"view")}}
+else if(UD){mine&&mine.s===UD.s&&mine.n===UD.n?vHub(mine):vIntro()}
 else mine?vHub(mine):vIntro();
 })();
 </script>
