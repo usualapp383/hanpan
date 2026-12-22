@@ -366,7 +366,7 @@
       else label = t2 === my ? T_("내 차례") : T_("컴퓨터가 생각 중");
       ctx.fillStyle = "rgba(0,0,0,.4)"; rr(ctx, W / 2 - 86, yy - 17, 172, 30, 15); ctx.fill();
       this.disc(ctx, W / 2 - 68, yy - 2, 9, t2);
-      ctx.fillStyle = P.ink; ctx.font = `700 14px ${KR}`; ctx.fillText(label, W / 2 + 9, yy + 3);
+      ctx.fillStyle = "#F3F1EA"; ctx.font = `700 14px ${KR}`; ctx.fillText(label, W / 2 + 9, yy + 3);
     }
     /* 아래 줄 */
     ctx.font = `600 12px ${KR}`; ctx.fillStyle = "rgba(243,241,234,.72)";
@@ -376,7 +376,7 @@
     for (const b of this.btns()) {
       ctx.fillStyle = "rgba(255,255,255,.10)"; rr(ctx, b.x, b.y, b.w, b.h, 12); ctx.fill();
       ctx.strokeStyle = "rgba(255,255,255,.18)"; ctx.lineWidth = 1.5; rr(ctx, b.x, b.y, b.w, b.h, 12); ctx.stroke();
-      ctx.fillStyle = P.ink; ctx.font = `700 14px ${KR}`; ctx.fillText(b.t, b.x + b.w / 2, b.y + b.h / 2 + 5);
+      ctx.fillStyle = "#F3F1EA"; ctx.font = `700 14px ${KR}`; ctx.fillText(b.t, b.x + b.w / 2, b.y + b.h / 2 + 5);
     }
     /* 알림 */
     if (this.msgT > 0 && this.msg) {
