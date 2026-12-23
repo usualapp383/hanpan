@@ -13,3 +13,14 @@ self.addEventListener('fetch',e=>{ const u=new URL(e.request.url); if(e.request.
   const fb=()=>caches.match(e.request,{ignoreSearch:nav}).then(r=>r||(nav?caches.match('./index.html'):null));
   e.respondWith(new Promise(res=>{ let done=0; const tm=setTimeout(()=>fb().then(r=>{ if(r&&!done){ done=1; res(r); } }),nav?7000:8000);
     net.then(r=>{ if(!done){ done=1; clearTimeout(tm); res(r); } }).catch(()=>fb().then(r=>{ if(!done){ done=1; clearTimeout(tm); res(r||Response.error()); } })); })); });
+
+// 미리 받기: 페이지가 'warm' 을 보내면 index.html 에 적힌 게임 조각과 그림을 전부 받아 둔다(데이터 없이도 열리게). 더는 안 쓰는 옛 조각은 지운다
+async function warm(){ let t=''; try{ const r=await fetch('./index.html',{cache:'no-cache'}); if(r.ok) t=await r.text(); }catch(e){}
+  if(!t){ const h=await caches.match('./index.html'); if(!h) return; t=await h.text(); }
+  const abs=u=>new URL(u,self.registration.scope).href, uniq=re=>[...new Set((t.match(re)||[]).map(abs))];
+  const js=uniq(/js\/[a-z0-9_-]+\.[0-9a-f]{10}\.js/g), img=uniq(/img\/[0-9a-f]{12}\.webp/g); if(!js.length) return;
+  const cj=await caches.open('hanpanjs'), have=new Set((await cj.keys()).map(q=>q.url));
+  for(const u of js){ if(have.has(u)) continue; try{ const r=await fetch(u); if(r.ok) await cj.put(u,r); }catch(e){ return; } }
+  const want=new Set(js); for(const u of have){ if(!want.has(u)) await cj.delete(u); }
+  const ci=await caches.open(V); for(const u of img){ if(await ci.match(u)) continue; try{ const r=await fetch(u); if(r.ok) await ci.put(u,r); }catch(e){ return; } } }
+self.addEventListener('message',e=>{ if(e.data==='warm') e.waitUntil(warm()); });
