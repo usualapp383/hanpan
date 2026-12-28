@@ -17,6 +17,7 @@ self.addEventListener('fetch',e=>{ const u=new URL(e.request.url); if(e.request.
 // 미리 받기: 페이지가 'warm' 을 보내면 index.html 에 적힌 게임 조각과 그림을 전부 받아 둔다(데이터 없이도 열리게). 더는 안 쓰는 옛 조각은 지운다
 async function warm(){ let t=''; try{ const r=await fetch('./index.html',{cache:'no-cache'}); if(r.ok) t=await r.text(); }catch(e){}
   if(!t){ const h=await caches.match('./index.html'); if(!h) return; t=await h.text(); }
+  const cq=/js\/cold\.[0-9a-f]{10}\.js/.exec(t); if(cq) try{ const r=await fetch(new URL(cq[0],self.registration.scope).href); if(r.ok) t+=await r.text(); }catch(e){}
   const abs=u=>new URL(u,self.registration.scope).href, uniq=re=>[...new Set((t.match(re)||[]).map(abs))];
   const js=uniq(/js\/[a-z0-9_-]+\.[0-9a-f]{10}\.js/g), img=uniq(/img\/[0-9a-f]{12}\.webp/g); if(!js.length) return;
   const cj=await caches.open('hanpanjs'), have=new Set((await cj.keys()).map(q=>q.url));
