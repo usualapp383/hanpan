@@ -25,3 +25,12 @@ async function warm(){ let t=''; try{ const r=await fetch('./index.html',{cache:
   const want=new Set(js); for(const u of have){ if(!want.has(u)) await cj.delete(u); }
   const ci=await caches.open(V); for(const u of img){ if(await ci.match(u)) continue; try{ const r=await fetch(u); if(r.ok) await ci.put(u,r); }catch(e){ return; } } }
 self.addEventListener('message',e=>{ if(e.data==='warm') e.waitUntil(warm()); });
+// 알림(p533): 켠 사람에게만 · 서버 없이. 출석이 아직인 날(마지막으로 들어온 다음 날) 낮에 한 번.
+self.addEventListener('periodicsync',e=>{ if(e.tag==='bp-att') e.waitUntil(attNote()); });
+async function attNote(){ try{ const c=await caches.open('hanpankv'), r=await c.match('/__kv/nt'); if(!r) return; const d=await r.json(); if(!d||!d.att) return;
+  const n=new Date(), day=Math.floor(Date.UTC(n.getFullYear(),n.getMonth(),n.getDate())/864e5), h=n.getHours();
+  if(day!==d.last+1||d.noted===day||h<(d.h0==null?10:d.h0)||h>=(d.h1==null?21:d.h1)) return;
+  const cs=await self.clients.matchAll({type:'window'}); if(cs.some(x=>x.visibilityState==='visible')) return;
+  d.noted=day; await c.put('/__kv/nt',new Response(JSON.stringify(d),{headers:{'Content-Type':'application/json'}}));
+  await self.registration.showNotification(d.t||'BREAK Pocket',{body:d.b||'',icon:'./icon-192.png',tag:'bp-att'}); }catch(_){ } }
+self.addEventListener('notificationclick',e=>{ e.notification.close(); e.waitUntil(self.clients.matchAll({type:'window',includeUncontrolled:true}).then(cs=>{ const c=cs.find(x=>'focus' in x); return c?c.focus():self.clients.openWindow('./'); })); });
